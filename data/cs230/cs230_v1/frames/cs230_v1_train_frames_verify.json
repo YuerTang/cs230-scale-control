@@ -1,0 +1,8 @@
+{
+ "split": "train",
+ "n": 1393,
+ "n_ok": 1393,
+ "wall_s": 845.21360039711,
+ "failures": {},
+ "n_series_compared": 18
+}

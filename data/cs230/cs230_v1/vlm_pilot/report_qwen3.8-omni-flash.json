@@ -1,0 +1,379 @@
+{
+ "model": "qwen3.8-omni-flash",
+ "simulated": false,
+ "mean_tokens_per_pair_call_in_out": [
+  296.0,
+  15.95
+ ],
+ "mean_tokens_per_abs_call_in_out": [
+  230.0,
+  17.18225806451613
+ ],
+ "A": {
+  "overall": {
+   "direct_score_pairs": 300,
+   "direct_score_accuracy": 0.64,
+   "direct_score_tie_rate": 0.17,
+   "direct_score_accuracy_when_not_tied": 0.7710843373493976,
+   "n_pairs": 300,
+   "single_call_accuracy": 0.67,
+   "single_call_accuracy_vs_openness_at_frame": 0.6766666666666666,
+   "tie_rate": 0.043333333333333335,
+   "picked_second_rate": 0.615,
+   "both_orders_agree_rate": 0.6233333333333333,
+   "accuracy_when_both_orders_agree": 0.8021390374331551
+  },
+  "by_gap": {
+   "<0.05": {
+    "direct_score_pairs": 60,
+    "direct_score_accuracy": 0.4,
+    "direct_score_tie_rate": 0.26666666666666666,
+    "direct_score_accuracy_when_not_tied": 0.5454545454545454,
+    "n_pairs": 60,
+    "single_call_accuracy": 0.35,
+    "single_call_accuracy_vs_openness_at_frame": 0.375,
+    "tie_rate": 0.175,
+    "picked_second_rate": 0.5916666666666667,
+    "both_orders_agree_rate": 0.36666666666666664,
+    "accuracy_when_both_orders_agree": 0.2727272727272727
+   },
+   "0.05-0.10": {
+    "direct_score_pairs": 60,
+    "direct_score_accuracy": 0.48333333333333334,
+    "direct_score_tie_rate": 0.25,
+    "direct_score_accuracy_when_not_tied": 0.6444444444444445,
+    "n_pairs": 60,
+    "single_call_accuracy": 0.5,
+    "single_call_accuracy_vs_openness_at_frame": 0.5083333333333333,
+    "tie_rate": 0.041666666666666664,
+    "picked_second_rate": 0.65,
+    "both_orders_agree_rate": 0.5166666666666667,
+    "accuracy_when_both_orders_agree": 0.5483870967741935
+   },
+   "0.10-0.20": {
+    "direct_score_pairs": 60,
+    "direct_score_accuracy": 0.6,
+    "direct_score_tie_rate": 0.2,
+    "direct_score_accuracy_when_not_tied": 0.75,
+    "n_pairs": 60,
+    "single_call_accuracy": 0.6333333333333333,
+    "single_call_accuracy_vs_openness_at_frame": 0.6333333333333333,
+    "tie_rate": 0.0,
+    "picked_second_rate": 0.7333333333333333,
+    "both_orders_agree_rate": 0.4666666666666667,
+    "accuracy_when_both_orders_agree": 0.7857142857142857
+   },
+   "0.20-0.40": {
+    "direct_score_pairs": 60,
+    "direct_score_accuracy": 0.75,
+    "direct_score_tie_rate": 0.11666666666666667,
+    "direct_score_accuracy_when_not_tied": 0.8490566037735849,
+    "n_pairs": 60,
+    "single_call_accuracy": 0.8666666666666667,
+    "single_call_accuracy_vs_openness_at_frame": 0.8666666666666667,
+    "tie_rate": 0.0,
+    "picked_second_rate": 0.6,
+    "both_orders_agree_rate": 0.7666666666666667,
+    "accuracy_when_both_orders_agree": 0.9782608695652174
+   },
+   ">=0.40": {
+    "direct_score_pairs": 60,
+    "direct_score_accuracy": 0.9666666666666667,
+    "direct_score_tie_rate": 0.016666666666666666,
+    "direct_score_accuracy_when_not_tied": 0.9830508474576272,
+    "n_pairs": 60,
+    "single_call_accuracy": 1.0,
+    "single_call_accuracy_vs_openness_at_frame": 1.0,
+    "tie_rate": 0.0,
+    "picked_second_rate": 0.5,
+    "both_orders_agree_rate": 1.0,
+    "accuracy_when_both_orders_agree": 1.0
+   }
+  },
+  "same_door": {
+   "direct_score_pairs": 150,
+   "direct_score_accuracy": 0.62,
+   "direct_score_tie_rate": 0.16,
+   "direct_score_accuracy_when_not_tied": 0.7380952380952381,
+   "n_pairs": 150,
+   "single_call_accuracy": 0.65,
+   "single_call_accuracy_vs_openness_at_frame": 0.6566666666666666,
+   "tie_rate": 0.08666666666666667,
+   "picked_second_rate": 0.58,
+   "both_orders_agree_rate": 0.5733333333333334,
+   "accuracy_when_both_orders_agree": 0.8255813953488372
+  },
+  "different_door": {
+   "direct_score_pairs": 150,
+   "direct_score_accuracy": 0.66,
+   "direct_score_tie_rate": 0.18,
+   "direct_score_accuracy_when_not_tied": 0.8048780487804879,
+   "n_pairs": 150,
+   "single_call_accuracy": 0.69,
+   "single_call_accuracy_vs_openness_at_frame": 0.6966666666666667,
+   "tie_rate": 0.0,
+   "picked_second_rate": 0.65,
+   "both_orders_agree_rate": 0.6733333333333333,
+   "accuracy_when_both_orders_agree": 0.7821782178217822
+  },
+  "by_gap_and_door": {
+   "<0.05 same": {
+    "direct_score_pairs": 30,
+    "direct_score_accuracy": 0.36666666666666664,
+    "direct_score_tie_rate": 0.26666666666666666,
+    "direct_score_accuracy_when_not_tied": 0.5,
+    "n_pairs": 30,
+    "single_call_accuracy": 0.31666666666666665,
+    "single_call_accuracy_vs_openness_at_frame": 0.3333333333333333,
+    "tie_rate": 0.35,
+    "picked_second_rate": 0.4666666666666667,
+    "both_orders_agree_rate": 0.16666666666666666,
+    "accuracy_when_both_orders_agree": 0.2
+   },
+   "<0.05 different": {
+    "direct_score_pairs": 30,
+    "direct_score_accuracy": 0.43333333333333335,
+    "direct_score_tie_rate": 0.26666666666666666,
+    "direct_score_accuracy_when_not_tied": 0.5909090909090909,
+    "n_pairs": 30,
+    "single_call_accuracy": 0.38333333333333336,
+    "single_call_accuracy_vs_openness_at_frame": 0.4166666666666667,
+    "tie_rate": 0.0,
+    "picked_second_rate": 0.7166666666666667,
+    "both_orders_agree_rate": 0.5666666666666667,
+    "accuracy_when_both_orders_agree": 0.29411764705882354
+   },
+   "0.05-0.10 same": {
+    "direct_score_pairs": 30,
+    "direct_score_accuracy": 0.5,
+    "direct_score_tie_rate": 0.23333333333333334,
+    "direct_score_accuracy_when_not_tied": 0.6521739130434783,
+    "n_pairs": 30,
+    "single_call_accuracy": 0.45,
+    "single_call_accuracy_vs_openness_at_frame": 0.4666666666666667,
+    "tie_rate": 0.08333333333333333,
+    "picked_second_rate": 0.65,
+    "both_orders_agree_rate": 0.4,
+    "accuracy_when_both_orders_agree": 0.5
+   },
+   "0.05-0.10 different": {
+    "direct_score_pairs": 30,
+    "direct_score_accuracy": 0.4666666666666667,
+    "direct_score_tie_rate": 0.26666666666666666,
+    "direct_score_accuracy_when_not_tied": 0.6363636363636364,
+    "n_pairs": 30,
+    "single_call_accuracy": 0.55,
+    "single_call_accuracy_vs_openness_at_frame": 0.55,
+    "tie_rate": 0.0,
+    "picked_second_rate": 0.65,
+    "both_orders_agree_rate": 0.6333333333333333,
+    "accuracy_when_both_orders_agree": 0.5789473684210527
+   },
+   "0.10-0.20 same": {
+    "direct_score_pairs": 30,
+    "direct_score_accuracy": 0.6,
+    "direct_score_tie_rate": 0.2,
+    "direct_score_accuracy_when_not_tied": 0.75,
+    "n_pairs": 30,
+    "single_call_accuracy": 0.65,
+    "single_call_accuracy_vs_openness_at_frame": 0.65,
+    "tie_rate": 0.0,
+    "picked_second_rate": 0.6833333333333333,
+    "both_orders_agree_rate": 0.5666666666666667,
+    "accuracy_when_both_orders_agree": 0.7647058823529411
+   },
+   "0.10-0.20 different": {
+    "direct_score_pairs": 30,
+    "direct_score_accuracy": 0.6,
+    "direct_score_tie_rate": 0.2,
+    "direct_score_accuracy_when_not_tied": 0.75,
+    "n_pairs": 30,
+    "single_call_accuracy": 0.6166666666666667,
+    "single_call_accuracy_vs_openness_at_frame": 0.6166666666666667,
+    "tie_rate": 0.0,
+    "picked_second_rate": 0.7833333333333333,
+    "both_orders_agree_rate": 0.36666666666666664,
+    "accuracy_when_both_orders_agree": 0.8181818181818182
+   },
+   "0.20-0.40 same": {
+    "direct_score_pairs": 30,
+    "direct_score_accuracy": 0.6666666666666666,
+    "direct_score_tie_rate": 0.1,
+    "direct_score_accuracy_when_not_tied": 0.7407407407407407,
+    "n_pairs": 30,
+    "single_call_accuracy": 0.8333333333333334,
+    "single_call_accuracy_vs_openness_at_frame": 0.8333333333333334,
+    "tie_rate": 0.0,
+    "picked_second_rate": 0.6,
+    "both_orders_agree_rate": 0.7333333333333333,
+    "accuracy_when_both_orders_agree": 0.9545454545454546
+   },
+   "0.20-0.40 different": {
+    "direct_score_pairs": 30,
+    "direct_score_accuracy": 0.8333333333333334,
+    "direct_score_tie_rate": 0.13333333333333333,
+    "direct_score_accuracy_when_not_tied": 0.9615384615384616,
+    "n_pairs": 30,
+    "single_call_accuracy": 0.9,
+    "single_call_accuracy_vs_openness_at_frame": 0.9,
+    "tie_rate": 0.0,
+    "picked_second_rate": 0.6,
+    "both_orders_agree_rate": 0.8,
+    "accuracy_when_both_orders_agree": 1.0
+   },
+   ">=0.40 same": {
+    "direct_score_pairs": 30,
+    "direct_score_accuracy": 0.9666666666666667,
+    "direct_score_tie_rate": 0.0,
+    "direct_score_accuracy_when_not_tied": 0.9666666666666667,
+    "n_pairs": 30,
+    "single_call_accuracy": 1.0,
+    "single_call_accuracy_vs_openness_at_frame": 1.0,
+    "tie_rate": 0.0,
+    "picked_second_rate": 0.5,
+    "both_orders_agree_rate": 1.0,
+    "accuracy_when_both_orders_agree": 1.0
+   },
+   ">=0.40 different": {
+    "direct_score_pairs": 30,
+    "direct_score_accuracy": 0.9666666666666667,
+    "direct_score_tie_rate": 0.03333333333333333,
+    "direct_score_accuracy_when_not_tied": 1.0,
+    "n_pairs": 30,
+    "single_call_accuracy": 1.0,
+    "single_call_accuracy_vs_openness_at_frame": 1.0,
+    "tie_rate": 0.0,
+    "picked_second_rate": 0.5,
+    "both_orders_agree_rate": 1.0,
+    "accuracy_when_both_orders_agree": 1.0
+   }
+  },
+  "note": "overall pools a gap-balanced design; it is not the accuracy on random pairs",
+  "pairs_excluded_for_unparsed_answer": 0,
+  "pairs_whose_order_differs_between_frame_and_settled": 16
+ },
+ "B": {
+  "spearman": 0.8152542290432351,
+  "pearson": 0.8457393599994929,
+  "mae_normalized_score": 0.1442693583471333,
+  "mae_quantile_mapped": 0.13372768947542646,
+  "mae_direct_number": 0.15055825642677956,
+  "bias_direct_number": -0.07396678626383654,
+  "n": 200,
+  "distinct_score_values": 19,
+  "spearman_vs_openness_at_frame": 0.8144330231490267,
+  "by_openness": {
+   "0.00-0.20": {
+    "n": 60,
+    "bias": 0.0026195434780480957,
+    "mae": 0.08697182310729597
+   },
+   "0.20-0.40": {
+    "n": 30,
+    "bias": -0.035252860784530646,
+    "mae": 0.19013152281443282
+   },
+   "0.40-0.60": {
+    "n": 26,
+    "bias": -0.03994638461333056,
+    "mae": 0.19280231319941005
+   },
+   "0.60-0.80": {
+    "n": 21,
+    "bias": -0.08397938523973737,
+    "mae": 0.13963555154346283
+   },
+   "0.80-1.01": {
+    "n": 63,
+    "bias": -0.176043983300527,
+    "mae": 0.17847919823631408
+   }
+  },
+  "by_door": {
+   "Refrigerator033": {
+    "n": 14,
+    "bias": -0.03481132858565875,
+    "mae": 0.09895611790674075,
+    "spearman": 0.8272886701040707
+   },
+   "Refrigerator035": {
+    "n": 15,
+    "bias": -0.07822215003768604,
+    "mae": 0.23105265858769417,
+    "spearman": 0.6019885457782865
+   },
+   "Refrigerator046": {
+    "n": 14,
+    "bias": -0.08209034192774976,
+    "mae": 0.10811010853520463,
+    "spearman": 0.8783356570659799
+   },
+   "Refrigerator061": {
+    "n": 14,
+    "bias": -0.0016656647037182576,
+    "mae": 0.16818393455552202,
+    "spearman": 0.5826604155949872
+   },
+   "Refrigerator065": {
+    "n": 14,
+    "bias": -0.08631695892129627,
+    "mae": 0.17513195829732076,
+    "spearman": 0.7822327734684299
+   },
+   "Refrigerator068": {
+    "n": 14,
+    "bias": -0.08483396313020163,
+    "mae": 0.16683213740587233,
+    "spearman": 0.7791731684249257
+   },
+   "Refrigerator077": {
+    "n": 15,
+    "bias": -0.042942518385748064,
+    "mae": 0.09569329340507589,
+    "spearman": 0.8948562227879454
+   },
+   "Refrigerator078": {
+    "n": 15,
+    "bias": -0.11431205727159979,
+    "mae": 0.12543430777887504,
+    "spearman": 0.8613897137094824
+   },
+   "Refrigerator079": {
+    "n": 14,
+    "bias": -0.12170228208814349,
+    "mae": 0.17640826608453475,
+    "spearman": 0.8729414997735312
+   },
+   "Refrigerator082": {
+    "n": 14,
+    "bias": -0.05622674423669066,
+    "mae": 0.16343644947877958,
+    "spearman": 0.7865028140327366
+   },
+   "Refrigerator083": {
+    "n": 14,
+    "bias": -0.08752320909074375,
+    "mae": 0.12965934180787633,
+    "spearman": 0.8746175552381145
+   },
+   "Refrigerator084": {
+    "n": 15,
+    "bias": -0.10493648921449979,
+    "mae": 0.18537549435098966,
+    "spearman": 0.7928249671720919
+   },
+   "Refrigerator086": {
+    "n": 14,
+    "bias": -0.036080177199494634,
+    "mae": 0.10382170959442323,
+    "spearman": 0.8933884824727094
+   },
+   "Refrigerator087": {
+    "n": 14,
+    "bias": -0.10068926076803889,
+    "mae": 0.17719676015632493,
+    "spearman": 0.6725811861180906
+   }
+  }
+ }
+}

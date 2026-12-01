@@ -14,7 +14,7 @@ All reported numbers are physical executions in simulation with the same tracker
 | `scripts/robocasa/cs230/` | data generation, dataset build, training, physical evaluation, baselines, labelling |
 | `scripts/launchers/` | shell launchers that reproduce each experiment group |
 | `configs/robocasa/cs230/` | flat YAML configs: experiment definition, door split, one file per trained model (`final_v1/`) |
-| `data/cs230/cs230_v1/` | processed dataset (50 × 7 rows), normalisation statistics, label files, per-rollout records |
+| `data/cs230/cs230_v1/` | processed dataset (50 × 7 rows), normalisation statistics, label files, raw rollouts (`raw/`: per-rollout record and per-step series), frozen image features for the image-input ablation |
 | `analysis/` | aggregated results (`results_all.json`, `.md`), figure scripts, figures (`figs/`) |
 
 ## Setup
@@ -44,6 +44,8 @@ python analysis/fig_main.py; python analysis/fig_sweep.py; python analysis/fig_d
 ```
 
 `analysis/fig_curves.py` needs the training logs written by step 3 (`outputs/`), which are not stored here. Model checkpoints are not stored either; step 3 recreates them.
+
+The rendered camera frames (905 MB) are not stored. `python scripts/robocasa/cs230/render_anchor_frames.py --splits train,val_seen,unseen_val` re-executes the stored rollouts and regenerates them; they are needed only to relabel with the vision-language model or to redraw image figures.
 
 Vision-language labels are included as files (`data/cs230/cs230_v1/visual_labels/`), so no API access is needed. To relabel, set `DASHSCOPE_API_KEY` in the environment and run `scripts/robocasa/cs230/vlm_label_full.py`.
 

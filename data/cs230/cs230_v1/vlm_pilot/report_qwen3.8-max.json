@@ -1,0 +1,756 @@
+{
+ "model": "qwen3.8-max",
+ "simulated": false,
+ "mean_tokens_per_pair_call_in_out": [
+  339.0,
+  15.535745047372954
+ ],
+ "mean_tokens_per_abs_call_in_out": [
+  258.0,
+  17.48709677419355
+ ],
+ "A": {
+  "overall": {
+   "direct_score_pairs": 300,
+   "direct_score_accuracy": 0.6133333333333333,
+   "direct_score_tie_rate": 0.31333333333333335,
+   "direct_score_accuracy_when_not_tied": 0.8932038834951457,
+   "n_pairs": 300,
+   "single_call_accuracy": 0.6533333333333333,
+   "single_call_accuracy_vs_openness_at_frame": 0.6516666666666666,
+   "tie_rate": 0.19,
+   "picked_second_rate": 0.44,
+   "both_orders_agree_rate": 0.6833333333333333,
+   "accuracy_when_both_orders_agree": 0.8585365853658536
+  },
+  "by_gap": {
+   "<0.05": {
+    "direct_score_pairs": 60,
+    "direct_score_accuracy": 0.23333333333333334,
+    "direct_score_tie_rate": 0.5666666666666667,
+    "direct_score_accuracy_when_not_tied": 0.5384615384615384,
+    "n_pairs": 60,
+    "single_call_accuracy": 0.275,
+    "single_call_accuracy_vs_openness_at_frame": 0.26666666666666666,
+    "tie_rate": 0.5083333333333333,
+    "picked_second_rate": 0.2833333333333333,
+    "both_orders_agree_rate": 0.36666666666666664,
+    "accuracy_when_both_orders_agree": 0.5454545454545454
+   },
+   "0.05-0.10": {
+    "direct_score_pairs": 60,
+    "direct_score_accuracy": 0.36666666666666664,
+    "direct_score_tie_rate": 0.48333333333333334,
+    "direct_score_accuracy_when_not_tied": 0.7096774193548387,
+    "n_pairs": 60,
+    "single_call_accuracy": 0.3333333333333333,
+    "single_call_accuracy_vs_openness_at_frame": 0.3333333333333333,
+    "tie_rate": 0.30833333333333335,
+    "picked_second_rate": 0.38333333333333336,
+    "both_orders_agree_rate": 0.4,
+    "accuracy_when_both_orders_agree": 0.5
+   },
+   "0.10-0.20": {
+    "direct_score_pairs": 60,
+    "direct_score_accuracy": 0.6166666666666667,
+    "direct_score_tie_rate": 0.36666666666666664,
+    "direct_score_accuracy_when_not_tied": 0.9736842105263158,
+    "n_pairs": 60,
+    "single_call_accuracy": 0.725,
+    "single_call_accuracy_vs_openness_at_frame": 0.725,
+    "tie_rate": 0.13333333333333333,
+    "picked_second_rate": 0.5,
+    "both_orders_agree_rate": 0.7166666666666667,
+    "accuracy_when_both_orders_agree": 0.8837209302325582
+   },
+   "0.20-0.40": {
+    "direct_score_pairs": 60,
+    "direct_score_accuracy": 0.8666666666666667,
+    "direct_score_tie_rate": 0.13333333333333333,
+    "direct_score_accuracy_when_not_tied": 1.0,
+    "n_pairs": 60,
+    "single_call_accuracy": 0.9333333333333333,
+    "single_call_accuracy_vs_openness_at_frame": 0.9333333333333333,
+    "tie_rate": 0.0,
+    "picked_second_rate": 0.5333333333333333,
+    "both_orders_agree_rate": 0.9333333333333333,
+    "accuracy_when_both_orders_agree": 0.9642857142857143
+   },
+   ">=0.40": {
+    "direct_score_pairs": 60,
+    "direct_score_accuracy": 0.9833333333333333,
+    "direct_score_tie_rate": 0.016666666666666666,
+    "direct_score_accuracy_when_not_tied": 1.0,
+    "n_pairs": 60,
+    "single_call_accuracy": 1.0,
+    "single_call_accuracy_vs_openness_at_frame": 1.0,
+    "tie_rate": 0.0,
+    "picked_second_rate": 0.5,
+    "both_orders_agree_rate": 1.0,
+    "accuracy_when_both_orders_agree": 1.0
+   }
+  },
+  "same_door": {
+   "direct_score_pairs": 150,
+   "direct_score_accuracy": 0.6333333333333333,
+   "direct_score_tie_rate": 0.32666666666666666,
+   "direct_score_accuracy_when_not_tied": 0.9405940594059405,
+   "n_pairs": 150,
+   "single_call_accuracy": 0.6366666666666667,
+   "single_call_accuracy_vs_openness_at_frame": 0.6266666666666667,
+   "tie_rate": 0.26,
+   "picked_second_rate": 0.37333333333333335,
+   "both_orders_agree_rate": 0.6533333333333333,
+   "accuracy_when_both_orders_agree": 0.8979591836734694
+  },
+  "different_door": {
+   "direct_score_pairs": 150,
+   "direct_score_accuracy": 0.5933333333333334,
+   "direct_score_tie_rate": 0.3,
+   "direct_score_accuracy_when_not_tied": 0.8476190476190476,
+   "n_pairs": 150,
+   "single_call_accuracy": 0.67,
+   "single_call_accuracy_vs_openness_at_frame": 0.6766666666666666,
+   "tie_rate": 0.12,
+   "picked_second_rate": 0.5066666666666667,
+   "both_orders_agree_rate": 0.7133333333333334,
+   "accuracy_when_both_orders_agree": 0.822429906542056
+  },
+  "by_gap_and_door": {
+   "<0.05 same": {
+    "direct_score_pairs": 30,
+    "direct_score_accuracy": 0.16666666666666666,
+    "direct_score_tie_rate": 0.6666666666666666,
+    "direct_score_accuracy_when_not_tied": 0.5,
+    "n_pairs": 30,
+    "single_call_accuracy": 0.16666666666666666,
+    "single_call_accuracy_vs_openness_at_frame": 0.11666666666666667,
+    "tie_rate": 0.7166666666666667,
+    "picked_second_rate": 0.15,
+    "both_orders_agree_rate": 0.16666666666666666,
+    "accuracy_when_both_orders_agree": 0.4
+   },
+   "<0.05 different": {
+    "direct_score_pairs": 30,
+    "direct_score_accuracy": 0.3,
+    "direct_score_tie_rate": 0.4666666666666667,
+    "direct_score_accuracy_when_not_tied": 0.5625,
+    "n_pairs": 30,
+    "single_call_accuracy": 0.38333333333333336,
+    "single_call_accuracy_vs_openness_at_frame": 0.4166666666666667,
+    "tie_rate": 0.3,
+    "picked_second_rate": 0.4166666666666667,
+    "both_orders_agree_rate": 0.5666666666666667,
+    "accuracy_when_both_orders_agree": 0.5882352941176471
+   },
+   "0.05-0.10 same": {
+    "direct_score_pairs": 30,
+    "direct_score_accuracy": 0.4,
+    "direct_score_tie_rate": 0.5666666666666667,
+    "direct_score_accuracy_when_not_tied": 0.9230769230769231,
+    "n_pairs": 30,
+    "single_call_accuracy": 0.25,
+    "single_call_accuracy_vs_openness_at_frame": 0.25,
+    "tie_rate": 0.4666666666666667,
+    "picked_second_rate": 0.21666666666666667,
+    "both_orders_agree_rate": 0.3333333333333333,
+    "accuracy_when_both_orders_agree": 0.5
+   },
+   "0.05-0.10 different": {
+    "direct_score_pairs": 30,
+    "direct_score_accuracy": 0.3333333333333333,
+    "direct_score_tie_rate": 0.4,
+    "direct_score_accuracy_when_not_tied": 0.5555555555555556,
+    "n_pairs": 30,
+    "single_call_accuracy": 0.4166666666666667,
+    "single_call_accuracy_vs_openness_at_frame": 0.4166666666666667,
+    "tie_rate": 0.15,
+    "picked_second_rate": 0.55,
+    "both_orders_agree_rate": 0.4666666666666667,
+    "accuracy_when_both_orders_agree": 0.5
+   },
+   "0.10-0.20 same": {
+    "direct_score_pairs": 30,
+    "direct_score_accuracy": 0.7333333333333333,
+    "direct_score_tie_rate": 0.26666666666666666,
+    "direct_score_accuracy_when_not_tied": 1.0,
+    "n_pairs": 30,
+    "single_call_accuracy": 0.8666666666666667,
+    "single_call_accuracy_vs_openness_at_frame": 0.8666666666666667,
+    "tie_rate": 0.11666666666666667,
+    "picked_second_rate": 0.4666666666666667,
+    "both_orders_agree_rate": 0.8333333333333334,
+    "accuracy_when_both_orders_agree": 1.0
+   },
+   "0.10-0.20 different": {
+    "direct_score_pairs": 30,
+    "direct_score_accuracy": 0.5,
+    "direct_score_tie_rate": 0.4666666666666667,
+    "direct_score_accuracy_when_not_tied": 0.9375,
+    "n_pairs": 30,
+    "single_call_accuracy": 0.5833333333333334,
+    "single_call_accuracy_vs_openness_at_frame": 0.5833333333333334,
+    "tie_rate": 0.15,
+    "picked_second_rate": 0.5333333333333333,
+    "both_orders_agree_rate": 0.6,
+    "accuracy_when_both_orders_agree": 0.7222222222222222
+   },
+   "0.20-0.40 same": {
+    "direct_score_pairs": 30,
+    "direct_score_accuracy": 0.9,
+    "direct_score_tie_rate": 0.1,
+    "direct_score_accuracy_when_not_tied": 1.0,
+    "n_pairs": 30,
+    "single_call_accuracy": 0.9,
+    "single_call_accuracy_vs_openness_at_frame": 0.9,
+    "tie_rate": 0.0,
+    "picked_second_rate": 0.5333333333333333,
+    "both_orders_agree_rate": 0.9333333333333333,
+    "accuracy_when_both_orders_agree": 0.9285714285714286
+   },
+   "0.20-0.40 different": {
+    "direct_score_pairs": 30,
+    "direct_score_accuracy": 0.8333333333333334,
+    "direct_score_tie_rate": 0.16666666666666666,
+    "direct_score_accuracy_when_not_tied": 1.0,
+    "n_pairs": 30,
+    "single_call_accuracy": 0.9666666666666667,
+    "single_call_accuracy_vs_openness_at_frame": 0.9666666666666667,
+    "tie_rate": 0.0,
+    "picked_second_rate": 0.5333333333333333,
+    "both_orders_agree_rate": 0.9333333333333333,
+    "accuracy_when_both_orders_agree": 1.0
+   },
+   ">=0.40 same": {
+    "direct_score_pairs": 30,
+    "direct_score_accuracy": 0.9666666666666667,
+    "direct_score_tie_rate": 0.03333333333333333,
+    "direct_score_accuracy_when_not_tied": 1.0,
+    "n_pairs": 30,
+    "single_call_accuracy": 1.0,
+    "single_call_accuracy_vs_openness_at_frame": 1.0,
+    "tie_rate": 0.0,
+    "picked_second_rate": 0.5,
+    "both_orders_agree_rate": 1.0,
+    "accuracy_when_both_orders_agree": 1.0
+   },
+   ">=0.40 different": {
+    "direct_score_pairs": 30,
+    "direct_score_accuracy": 1.0,
+    "direct_score_tie_rate": 0.0,
+    "direct_score_accuracy_when_not_tied": 1.0,
+    "n_pairs": 30,
+    "single_call_accuracy": 1.0,
+    "single_call_accuracy_vs_openness_at_frame": 1.0,
+    "tie_rate": 0.0,
+    "picked_second_rate": 0.5,
+    "both_orders_agree_rate": 1.0,
+    "accuracy_when_both_orders_agree": 1.0
+   }
+  },
+  "note": "overall pools a gap-balanced design; it is not the accuracy on random pairs",
+  "pairs_excluded_for_unparsed_answer": 0,
+  "pairs_whose_order_differs_between_frame_and_settled": 16
+ },
+ "B": {
+  "spearman": 0.9179526173697322,
+  "pearson": 0.857353057127308,
+  "mae_normalized_score": 0.2001074149637949,
+  "mae_quantile_mapped": 0.08528909667753615,
+  "mae_direct_number": 0.2001074149637949,
+  "bias_direct_number": -0.18566678626383656,
+  "n": 200,
+  "distinct_score_values": 12,
+  "spearman_vs_openness_at_frame": 0.9259473529521012,
+  "by_openness": {
+   "0.00-0.20": {
+    "n": 60,
+    "bias": -0.0593804565219519,
+    "mae": 0.05987610388780012
+   },
+   "0.20-0.40": {
+    "n": 30,
+    "bias": -0.19425286078453058,
+    "mae": 0.19425286078453058
+   },
+   "0.40-0.60": {
+    "n": 26,
+    "bias": -0.31110023076717674,
+    "mae": 0.31221294953272893
+   },
+   "0.60-0.80": {
+    "n": 21,
+    "bias": -0.3792174804778326,
+    "mae": 0.3792174804778326
+   },
+   "0.80-1.01": {
+    "n": 63,
+    "bias": -0.1855677928243365,
+    "mae": 0.23047979615983513
+   }
+  },
+  "by_door": {
+   "Refrigerator033": {
+    "n": 14,
+    "bias": -0.1326684714428016,
+    "mae": 0.14751379159944397,
+    "spearman": 0.9305557833542629
+   },
+   "Refrigerator035": {
+    "n": 15,
+    "bias": -0.29022215003768603,
+    "mae": 0.29022215003768603,
+    "spearman": 0.8260181710194043
+   },
+   "Refrigerator046": {
+    "n": 14,
+    "bias": -0.18494748478489262,
+    "mae": 0.19875569263739243,
+    "spearman": 0.8887975628768536
+   },
+   "Refrigerator061": {
+    "n": 14,
+    "bias": -0.1445228075608611,
+    "mae": 0.16209639409290894,
+    "spearman": 0.9090072539534384
+   },
+   "Refrigerator065": {
+    "n": 14,
+    "bias": -0.1648883874927248,
+    "mae": 0.1648883874927248,
+    "spearman": 0.9214540039578997
+   },
+   "Refrigerator068": {
+    "n": 14,
+    "bias": -0.04697682027305876,
+    "mae": 0.10644706508943014,
+    "spearman": 0.9090072539534384
+   },
+   "Refrigerator077": {
+    "n": 15,
+    "bias": -0.1416091850524147,
+    "mae": 0.19464018455396095,
+    "spearman": 0.9421630606623848
+   },
+   "Refrigerator078": {
+    "n": 15,
+    "bias": -0.16097872393826643,
+    "mae": 0.17839541571835676,
+    "spearman": 0.9061772896181962
+   },
+   "Refrigerator079": {
+    "n": 14,
+    "bias": -0.13670228208814347,
+    "mae": 0.14199223688670568,
+    "spearman": 0.9619546218962014
+   },
+   "Refrigerator082": {
+    "n": 14,
+    "bias": -0.3383696013795478,
+    "mae": 0.341556695795485,
+    "spearman": 0.9193206740154606
+   },
+   "Refrigerator083": {
+    "n": 14,
+    "bias": -0.2303803519478866,
+    "mae": 0.23205004834703039,
+    "spearman": 0.9878381324003319
+   },
+   "Refrigerator084": {
+    "n": 15,
+    "bias": -0.2649364892144998,
+    "mae": 0.27698063676555956,
+    "spearman": 0.9125062402438489
+   },
+   "Refrigerator086": {
+    "n": 14,
+    "bias": -0.13536589148520892,
+    "mae": 0.13536589148520892,
+    "spearman": 0.9282177333918673
+   },
+   "Refrigerator087": {
+    "n": 14,
+    "bias": -0.2185464036251817,
+    "mae": 0.22061288133263587,
+    "spearman": 0.8736185628444372
+   }
+  }
+ },
+ "C": {
+  "direct visual scoring": {
+   "spearman": 0.9265175632272585,
+   "pearson": 0.8718409919061756,
+   "mae_normalized_score": 0.19075317621405702,
+   "mae_quantile_mapped": 0.07038205808692147,
+   "mae_direct_number": 0.19075317621405702,
+   "bias_direct_number": -0.17259635644208177,
+   "ordered_calls": 80,
+   "coverage": 1.0
+  },
+  "random pairs, 2 per image | win rate": {
+   "spearman": 0.60260470104992,
+   "pearson": 0.6294454700019941,
+   "mae_normalized_score": 0.2407083534632394,
+   "mae_quantile_mapped": 0.21933376898117515,
+   "ordered_calls": 160.0,
+   "coverage": 0.8649999999999999,
+   "pairs_kept_when_both_orders_agree": 0.8608333333333335,
+   "n_images": 80,
+   "spearman_sd": 0.05891277008522882
+  },
+  "random pairs, 2 per image | win rate, one image order": {
+   "spearman": 0.5866498414615829,
+   "pearson": 0.6120694237658736,
+   "mae_normalized_score": 0.25049581661398357,
+   "mae_quantile_mapped": 0.22595337971119056,
+   "ordered_calls": 80.0,
+   "coverage": 0.8649999999999999,
+   "pairs_kept_when_both_orders_agree": 0.8608333333333335,
+   "n_images": 80,
+   "spearman_sd": 0.05991048523965305
+  },
+  "random pairs, 2 per image | win rate, both orders agree": {
+   "spearman": 0.6289295476432086,
+   "pearson": 0.6510556347884696,
+   "mae_normalized_score": 0.2378628948530282,
+   "mae_quantile_mapped": 0.2110982431086789,
+   "ordered_calls": 160.0,
+   "coverage": 0.8079166666666666,
+   "pairs_kept_when_both_orders_agree": 0.8608333333333335,
+   "n_images": 80,
+   "spearman_sd": 0.055253674744073805
+  },
+  "random pairs, 2 per image | Bradley-Terry": {
+   "spearman": 0.6818710548813305,
+   "pearson": 0.6921086333046961,
+   "mae_normalized_score": 0.21552061079531068,
+   "mae_quantile_mapped": 0.201077851836328,
+   "ordered_calls": 160.0,
+   "coverage": 0.8649999999999999,
+   "pairs_kept_when_both_orders_agree": 0.8608333333333335,
+   "n_images": 80,
+   "spearman_sd": 0.045843214258722294
+  },
+  "random pairs, 2 per image | direct score + Bradley-Terry": {
+   "spearman": 0.9091849952059413,
+   "pearson": 0.8939429682572888,
+   "mae_normalized_score": 0.15783585953007703,
+   "mae_quantile_mapped": 0.07835586540721028,
+   "ordered_calls": 240.0,
+   "coverage": 0.8649999999999999,
+   "pairs_kept_when_both_orders_agree": 0.8608333333333335,
+   "n_images": 80,
+   "spearman_sd": 0.00949763875431824
+  },
+  "random pairs, 4 per image | win rate": {
+   "spearman": 0.7516824729400658,
+   "pearson": 0.7797757908416363,
+   "mae_normalized_score": 0.17604656787690923,
+   "mae_quantile_mapped": 0.16308625206251162,
+   "ordered_calls": 320.0,
+   "coverage": 0.9825,
+   "pairs_kept_when_both_orders_agree": 0.846875,
+   "n_images": 80,
+   "spearman_sd": 0.03877649695304705
+  },
+  "random pairs, 4 per image | win rate, one image order": {
+   "spearman": 0.7345238652647642,
+   "pearson": 0.7618879971663037,
+   "mae_normalized_score": 0.1850270646792564,
+   "mae_quantile_mapped": 0.17089932956791792,
+   "ordered_calls": 160.0,
+   "coverage": 0.9825,
+   "pairs_kept_when_both_orders_agree": 0.846875,
+   "n_images": 80,
+   "spearman_sd": 0.038868046874108504
+  },
+  "random pairs, 4 per image | win rate, both orders agree": {
+   "spearman": 0.7858691117609324,
+   "pearson": 0.8088554941788865,
+   "mae_normalized_score": 0.16893423012724637,
+   "mae_quantile_mapped": 0.1483141129674312,
+   "ordered_calls": 320.0,
+   "coverage": 0.9599999999999999,
+   "pairs_kept_when_both_orders_agree": 0.846875,
+   "n_images": 80,
+   "spearman_sd": 0.037044241569788264
+  },
+  "random pairs, 4 per image | Bradley-Terry": {
+   "spearman": 0.8237698685712078,
+   "pearson": 0.8318655463763327,
+   "mae_normalized_score": 0.16790762764666248,
+   "mae_quantile_mapped": 0.13942342006322678,
+   "ordered_calls": 320.0,
+   "coverage": 0.9825,
+   "pairs_kept_when_both_orders_agree": 0.846875,
+   "n_images": 80,
+   "spearman_sd": 0.017751506867428563
+  },
+  "random pairs, 4 per image | direct score + Bradley-Terry": {
+   "spearman": 0.9175137851625379,
+   "pearson": 0.9140263013199283,
+   "mae_normalized_score": 0.14156847840709355,
+   "mae_quantile_mapped": 0.07447272830719885,
+   "ordered_calls": 400.0,
+   "coverage": 0.9825,
+   "pairs_kept_when_both_orders_agree": 0.846875,
+   "n_images": 80,
+   "spearman_sd": 0.006793559128545824
+  },
+  "random pairs, 8 per image | win rate": {
+   "spearman": 0.8616848156020256,
+   "pearson": 0.8913728057372308,
+   "mae_normalized_score": 0.12744125451612753,
+   "mae_quantile_mapped": 0.11496497050543986,
+   "ordered_calls": 640.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.84375,
+   "n_images": 80
+  },
+  "random pairs, 8 per image | win rate, one image order": {
+   "spearman": 0.8560588555756875,
+   "pearson": 0.885920761838191,
+   "mae_normalized_score": 0.12753716401415202,
+   "mae_quantile_mapped": 0.12066482441395054,
+   "ordered_calls": 320.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.84375,
+   "n_images": 80
+  },
+  "random pairs, 8 per image | win rate, both orders agree": {
+   "spearman": 0.8814150710676558,
+   "pearson": 0.9133964926463298,
+   "mae_normalized_score": 0.11538816138271368,
+   "mae_quantile_mapped": 0.10383931378845593,
+   "ordered_calls": 640.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.84375,
+   "n_images": 80
+  },
+  "random pairs, 8 per image | Bradley-Terry": {
+   "spearman": 0.8966244725738398,
+   "pearson": 0.9106281497688321,
+   "mae_normalized_score": 0.12711560471968544,
+   "mae_quantile_mapped": 0.09430432369439222,
+   "ordered_calls": 640.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.84375,
+   "n_images": 80
+  },
+  "random pairs, 8 per image | direct score + Bradley-Terry": {
+   "spearman": 0.9183544303797468,
+   "pearson": 0.9339796649057688,
+   "mae_normalized_score": 0.12774122911313313,
+   "mae_quantile_mapped": 0.07151509147808247,
+   "ordered_calls": 720.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.84375,
+   "n_images": 80
+  },
+  "2 shared references | win rate": {
+   "spearman": 0.8332534239082784,
+   "pearson": 0.8084705712547563,
+   "mae_normalized_score": 0.18319474076051875,
+   "mae_quantile_mapped": 0.15210859491873172,
+   "ordered_calls": 364.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.8413793103448276,
+   "n_images": 74
+  },
+  "2 shared references | win rate, one image order": {
+   "spearman": 0.7134439422069605,
+   "pearson": 0.6860404624623248,
+   "mae_normalized_score": 0.21098698202346655,
+   "mae_quantile_mapped": 0.1922615610055083,
+   "ordered_calls": 219.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.8413793103448276,
+   "n_images": 74
+  },
+  "2 shared references | win rate, both orders agree": {
+   "spearman": 0.8410675183824606,
+   "pearson": 0.8413006079935883,
+   "mae_normalized_score": 0.1760025604907004,
+   "mae_quantile_mapped": 0.14425110538934688,
+   "ordered_calls": 364.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.8413793103448276,
+   "n_images": 74
+  },
+  "2 shared references | Bradley-Terry": {
+   "spearman": 0.7629273783273846,
+   "pearson": 0.6894885491823199,
+   "mae_normalized_score": 0.2712671199400179,
+   "mae_quantile_mapped": 0.16867217153851438,
+   "ordered_calls": 364.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.8413793103448276,
+   "n_images": 74
+  },
+  "2 shared references | direct score + Bradley-Terry": {
+   "spearman": 0.9155547002816565,
+   "pearson": 0.890101157300792,
+   "mae_normalized_score": 0.1620814693562264,
+   "mae_quantile_mapped": 0.09040110900660518,
+   "ordered_calls": 364.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.8413793103448276,
+   "n_images": 74
+  },
+  "4 shared references | win rate": {
+   "spearman": 0.8902914211504483,
+   "pearson": 0.914236127214995,
+   "mae_normalized_score": 0.14378756517070168,
+   "mae_quantile_mapped": 0.09853504568077184,
+   "ordered_calls": 664.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.826530612244898,
+   "n_images": 76
+  },
+  "4 shared references | win rate, one image order": {
+   "spearman": 0.8706555841580994,
+   "pearson": 0.873367549153528,
+   "mae_normalized_score": 0.15626231348031738,
+   "mae_quantile_mapped": 0.11400741242741075,
+   "ordered_calls": 370.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.826530612244898,
+   "n_images": 76
+  },
+  "4 shared references | win rate, both orders agree": {
+   "spearman": 0.9026629782332525,
+   "pearson": 0.9175847902107173,
+   "mae_normalized_score": 0.1554422673035037,
+   "mae_quantile_mapped": 0.09031521368474467,
+   "ordered_calls": 664.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.826530612244898,
+   "n_images": 76
+  },
+  "4 shared references | Bradley-Terry": {
+   "spearman": 0.9015045371866857,
+   "pearson": 0.885203978080483,
+   "mae_normalized_score": 0.2327398670316082,
+   "mae_quantile_mapped": 0.09484571393161634,
+   "ordered_calls": 664.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.826530612244898,
+   "n_images": 76
+  },
+  "4 shared references | direct score + Bradley-Terry": {
+   "spearman": 0.9226972902617229,
+   "pearson": 0.919273752635414,
+   "mae_normalized_score": 0.16254180716350916,
+   "mae_quantile_mapped": 0.07743094882931705,
+   "ordered_calls": 664.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.826530612244898,
+   "n_images": 76
+  },
+  "8 shared references | win rate": {
+   "spearman": 0.8833171259653764,
+   "pearson": 0.8457570442152698,
+   "mae_normalized_score": 0.20541543300118156,
+   "mae_quantile_mapped": 0.09452815370296593,
+   "ordered_calls": 1288.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.8791390728476821,
+   "n_images": 80
+  },
+  "8 shared references | win rate, one image order": {
+   "spearman": 0.8676824213534536,
+   "pearson": 0.8463635605032281,
+   "mae_normalized_score": 0.1983121498031169,
+   "mae_quantile_mapped": 0.10804841008235236,
+   "ordered_calls": 684.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.8791390728476821,
+   "n_images": 80
+  },
+  "8 shared references | win rate, both orders agree": {
+   "spearman": 0.8877279565207874,
+   "pearson": 0.8262887389536024,
+   "mae_normalized_score": 0.22608260263962704,
+   "mae_quantile_mapped": 0.08965740524244029,
+   "ordered_calls": 1288.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.8791390728476821,
+   "n_images": 80
+  },
+  "8 shared references | Bradley-Terry": {
+   "spearman": 0.8993541884606073,
+   "pearson": 0.8567370555983593,
+   "mae_normalized_score": 0.22160714273730636,
+   "mae_quantile_mapped": 0.09206173080329608,
+   "ordered_calls": 1288.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.8791390728476821,
+   "n_images": 80
+  },
+  "8 shared references | direct score + Bradley-Terry": {
+   "spearman": 0.9149320206282232,
+   "pearson": 0.919260499585557,
+   "mae_normalized_score": 0.16739941039346193,
+   "mae_quantile_mapped": 0.074315545209407,
+   "ordered_calls": 1288.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.8791390728476821,
+   "n_images": 80
+  },
+  "all queried pairs | win rate": {
+   "spearman": 0.8874510653261967,
+   "pearson": 0.9088767175740095,
+   "mae_normalized_score": 0.13803141607223535,
+   "mae_quantile_mapped": 0.09344280604375672,
+   "ordered_calls": 1802.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.8664343786295006,
+   "n_images": 80
+  },
+  "all queried pairs | win rate, one image order": {
+   "spearman": 0.8903282776966279,
+   "pearson": 0.9047820611938001,
+   "mae_normalized_score": 0.13135605666636438,
+   "mae_quantile_mapped": 0.09498843311993552,
+   "ordered_calls": 941.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.8664343786295006,
+   "n_images": 80
+  },
+  "all queried pairs | win rate, both orders agree": {
+   "spearman": 0.9060004628843281,
+   "pearson": 0.9228169431738485,
+   "mae_normalized_score": 0.13889014180101195,
+   "mae_quantile_mapped": 0.08508401719678657,
+   "ordered_calls": 1802.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.8664343786295006,
+   "n_images": 80
+  },
+  "all queried pairs | Bradley-Terry": {
+   "spearman": 0.9071729957805909,
+   "pearson": 0.9086301031825191,
+   "mae_normalized_score": 0.16637089919989273,
+   "mae_quantile_mapped": 0.08276086486475834,
+   "ordered_calls": 1802.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.8664343786295006,
+   "n_images": 80
+  },
+  "all queried pairs | direct score + Bradley-Terry": {
+   "spearman": 0.9165494608532585,
+   "pearson": 0.936776826340686,
+   "mae_normalized_score": 0.13442982184458657,
+   "mae_quantile_mapped": 0.0699721673985041,
+   "ordered_calls": 1802.0,
+   "coverage": 1.0,
+   "pairs_kept_when_both_orders_agree": 0.8664343786295006,
+   "n_images": 80
+  },
+  "_notes": {
+   "pairs_without_both_orders_excluded": 0,
+   "cost": "reference and direct+BT strategies include one direct-score call per image; random-pair strategies do not",
+   "caveat": "one 80-image cohort; the sd over sparse replays is over pair subsets only"
+  }
+ }
+}

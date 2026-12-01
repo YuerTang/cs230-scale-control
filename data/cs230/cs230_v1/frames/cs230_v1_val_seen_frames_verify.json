@@ -1,0 +1,8 @@
+{
+ "split": "val_seen",
+ "n": 208,
+ "n_ok": 208,
+ "wall_s": 132.19715237617493,
+ "failures": {},
+ "n_series_compared": 18
+}

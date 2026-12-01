@@ -1,0 +1,1384 @@
+[
+ {
+  "tag": "baseline_style_default",
+  "update": null,
+  "layout_id": 26,
+  "style_id": 23,
+  "fixture_name": "fridge_main_group",
+  "fixture_xml": "Refrigerator084",
+  "fixture_scale": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "fixture_size": [
+   0.85,
+   0.8,
+   1.78
+  ],
+  "fixture_pos": [
+   3.7969,
+   -0.4582,
+   0.89
+  ],
+  "hinge_anchor": [
+   4.1713,
+   -0.7923,
+   1.2567
+  ],
+  "hinge_axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "hinge_range": [
+   0.0,
+   1.5708
+  ],
+  "handle_pos": [
+   3.9035,
+   -0.8828,
+   1.1818
+  ],
+  "handle_quat_xyzw": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "handle_size": [
+   0.0137,
+   0.2806,
+   0.0
+  ],
+  "n_handle_geoms": 3,
+  "handle_radial_from_hinge": 0.2827,
+  "handle_height_above_anchor": -0.075,
+  "handle_height_world": 1.1818,
+  "door_width": 0.3751,
+  "door_height": 1.0484,
+  "door_thickness": 0.2345,
+  "door_geoms_used": 10,
+  "door_geoms_collision": true,
+  "base_pos": [
+   3.8743,
+   -1.4187,
+   0.7
+  ],
+  "base_yaw_deg": 90.0,
+  "_qadr": 33,
+  "n_other_fixtures_moved": 0,
+  "max_other_fixture_move": 0.0,
+  "moved": {},
+  "fixture_set_diff": []
+ },
+ {
+  "tag": "R033",
+  "update": {
+   "fridge": {
+    "config_name": "Refrigerator033"
+   }
+  },
+  "layout_id": 26,
+  "style_id": 23,
+  "fixture_name": "fridge_main_group",
+  "fixture_xml": "Refrigerator033",
+  "fixture_scale": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "fixture_size": [
+   0.85,
+   0.8,
+   1.78
+  ],
+  "fixture_pos": [
+   3.797,
+   -0.453,
+   0.89
+  ],
+  "hinge_anchor": [
+   4.1868,
+   -0.7898,
+   1.3128
+  ],
+  "hinge_axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "hinge_range": [
+   0.0,
+   1.5708
+  ],
+  "handle_pos": [
+   3.9199,
+   -0.8738,
+   0.9701
+  ],
+  "handle_quat_xyzw": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "handle_size": [
+   0.0143,
+   0.1162,
+   0.0
+  ],
+  "n_handle_geoms": 3,
+  "handle_radial_from_hinge": 0.2798,
+  "handle_height_above_anchor": -0.3427,
+  "handle_height_world": 0.9701,
+  "door_width": 0.3701,
+  "door_height": 0.9717,
+  "door_thickness": 0.1927,
+  "door_geoms_used": 21,
+  "door_geoms_collision": true,
+  "base_pos": [
+   3.8744,
+   -1.4187,
+   0.7
+  ],
+  "base_yaw_deg": 90.0,
+  "_qadr": 33,
+  "n_other_fixtures_moved": 0,
+  "max_other_fixture_move": 0.0,
+  "moved": {},
+  "fixture_set_diff": []
+ },
+ {
+  "tag": "R035",
+  "update": {
+   "fridge": {
+    "config_name": "Refrigerator035"
+   }
+  },
+  "layout_id": 26,
+  "style_id": 23,
+  "fixture_name": "fridge_main_group",
+  "fixture_xml": "Refrigerator035",
+  "fixture_scale": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "fixture_size": [
+   0.85,
+   0.8,
+   1.78
+  ],
+  "fixture_pos": [
+   3.7969,
+   -0.4491,
+   0.89
+  ],
+  "hinge_anchor": [
+   4.1928,
+   -0.7917,
+   1.2924
+  ],
+  "hinge_axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "hinge_range": [
+   0.0,
+   1.5708
+  ],
+  "handle_pos": [
+   3.7794,
+   -0.8639,
+   1.3063
+  ],
+  "handle_quat_xyzw": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "handle_size": [
+   0.0234,
+   0.0147,
+   0.2999
+  ],
+  "n_handle_geoms": 3,
+  "handle_radial_from_hinge": 0.4196,
+  "handle_height_above_anchor": 0.0139,
+  "handle_height_world": 1.3063,
+  "door_width": 0.4612,
+  "door_height": 0.9568,
+  "door_thickness": 0.211,
+  "door_geoms_used": 13,
+  "door_geoms_collision": true,
+  "base_pos": [
+   3.8743,
+   -1.4187,
+   0.7
+  ],
+  "base_yaw_deg": 90.0,
+  "_qadr": 33,
+  "n_other_fixtures_moved": 0,
+  "max_other_fixture_move": 0.0,
+  "moved": {},
+  "fixture_set_diff": []
+ },
+ {
+  "tag": "R039",
+  "update": {
+   "fridge": {
+    "config_name": "Refrigerator039"
+   }
+  },
+  "layout_id": 26,
+  "style_id": 23,
+  "fixture_name": "fridge_main_group",
+  "fixture_xml": "Refrigerator039",
+  "fixture_scale": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "fixture_size": [
+   0.85,
+   0.8,
+   1.78
+  ],
+  "fixture_pos": [
+   3.797,
+   -0.4474,
+   0.89
+  ],
+  "hinge_anchor": [
+   4.186,
+   -0.7828,
+   1.3007
+  ],
+  "hinge_axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "hinge_range": [
+   0.0,
+   1.5708
+  ],
+  "handle_pos": [
+   3.8415,
+   -0.8523,
+   1.1929
+  ],
+  "handle_quat_xyzw": [
+   -0.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "handle_size": [
+   0.0131,
+   0.2908,
+   0.0
+  ],
+  "n_handle_geoms": 3,
+  "handle_radial_from_hinge": 0.3515,
+  "handle_height_above_anchor": -0.1078,
+  "handle_height_world": 1.1929,
+  "door_width": 0.3762,
+  "door_height": 0.9381,
+  "door_thickness": 0.2298,
+  "door_geoms_used": 22,
+  "door_geoms_collision": true,
+  "base_pos": [
+   3.8744,
+   -1.4187,
+   0.7
+  ],
+  "base_yaw_deg": 90.0,
+  "_qadr": 34,
+  "n_other_fixtures_moved": 0,
+  "max_other_fixture_move": 0.0,
+  "moved": {},
+  "fixture_set_diff": []
+ },
+ {
+  "tag": "R046",
+  "update": {
+   "fridge": {
+    "config_name": "Refrigerator046"
+   }
+  },
+  "layout_id": 26,
+  "style_id": 23,
+  "fixture_name": "fridge_main_group",
+  "fixture_xml": "Refrigerator046",
+  "fixture_scale": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "fixture_size": [
+   0.85,
+   0.8,
+   1.78
+  ],
+  "fixture_pos": [
+   3.797,
+   -0.4442,
+   0.89
+  ],
+  "hinge_anchor": [
+   4.1969,
+   -0.7968,
+   1.2127
+  ],
+  "hinge_axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "hinge_range": [
+   0.0,
+   1.5708
+  ],
+  "handle_pos": [
+   3.8409,
+   -0.8586,
+   1.0601
+  ],
+  "handle_quat_xyzw": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "handle_size": [
+   0.0091,
+   0.0074,
+   0.217
+  ],
+  "n_handle_geoms": 3,
+  "handle_radial_from_hinge": 0.3614,
+  "handle_height_above_anchor": -0.1526,
+  "handle_height_world": 1.0601,
+  "door_width": 0.4006,
+  "door_height": 1.0632,
+  "door_thickness": 0.1841,
+  "door_geoms_used": 22,
+  "door_geoms_collision": true,
+  "base_pos": [
+   3.8744,
+   -1.4187,
+   0.7
+  ],
+  "base_yaw_deg": 90.0,
+  "_qadr": 32,
+  "n_other_fixtures_moved": 0,
+  "max_other_fixture_move": 0.0,
+  "moved": {},
+  "fixture_set_diff": []
+ },
+ {
+  "tag": "R061",
+  "update": {
+   "fridge": {
+    "config_name": "Refrigerator061"
+   }
+  },
+  "layout_id": 26,
+  "style_id": 23,
+  "fixture_name": "fridge_main_group",
+  "fixture_xml": "Refrigerator061",
+  "fixture_scale": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "fixture_size": [
+   0.85,
+   0.8,
+   1.78
+  ],
+  "fixture_pos": [
+   3.797,
+   -0.443,
+   0.89
+  ],
+  "hinge_anchor": [
+   4.1754,
+   -0.771,
+   1.2509
+  ],
+  "hinge_axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "hinge_range": [
+   0.0,
+   1.5708
+  ],
+  "handle_pos": [
+   3.9069,
+   -0.8541,
+   1.321
+  ],
+  "handle_quat_xyzw": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "handle_size": [
+   0.0108,
+   0.1961,
+   0.0
+  ],
+  "n_handle_geoms": 3,
+  "handle_radial_from_hinge": 0.281,
+  "handle_height_above_anchor": 0.0702,
+  "handle_height_world": 1.321,
+  "door_width": 0.3731,
+  "door_height": 1.0472,
+  "door_thickness": 0.2448,
+  "door_geoms_used": 25,
+  "door_geoms_collision": true,
+  "base_pos": [
+   3.8744,
+   -1.4187,
+   0.7
+  ],
+  "base_yaw_deg": 90.0,
+  "_qadr": 33,
+  "n_other_fixtures_moved": 0,
+  "max_other_fixture_move": 0.0,
+  "moved": {},
+  "fixture_set_diff": []
+ },
+ {
+  "tag": "R064",
+  "update": {
+   "fridge": {
+    "config_name": "Refrigerator064"
+   }
+  },
+  "layout_id": 26,
+  "style_id": 23,
+  "fixture_name": "fridge_main_group",
+  "fixture_xml": "Refrigerator064",
+  "fixture_scale": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "fixture_size": [
+   0.85,
+   0.8,
+   1.78
+  ],
+  "fixture_pos": [
+   3.797,
+   -0.4525,
+   0.89
+  ],
+  "hinge_anchor": [
+   4.1806,
+   -0.7925,
+   1.2928
+  ],
+  "hinge_axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "hinge_range": [
+   0.0,
+   1.5708
+  ],
+  "handle_pos": [
+   3.8428,
+   -0.8667,
+   1.2713
+  ],
+  "handle_quat_xyzw": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "handle_size": [
+   0.0169,
+   0.0148,
+   0.3706
+  ],
+  "n_handle_geoms": 3,
+  "handle_radial_from_hinge": 0.3459,
+  "handle_height_above_anchor": -0.0215,
+  "handle_height_world": 1.2713,
+  "door_width": 0.3972,
+  "door_height": 0.9642,
+  "door_thickness": 0.25,
+  "door_geoms_used": 57,
+  "door_geoms_collision": true,
+  "base_pos": [
+   3.8744,
+   -1.4187,
+   0.7
+  ],
+  "base_yaw_deg": 90.0,
+  "_qadr": 33,
+  "n_other_fixtures_moved": 0,
+  "max_other_fixture_move": 0.0,
+  "moved": {},
+  "fixture_set_diff": []
+ },
+ {
+  "tag": "R065",
+  "update": {
+   "fridge": {
+    "config_name": "Refrigerator065"
+   }
+  },
+  "layout_id": 26,
+  "style_id": 23,
+  "fixture_name": "fridge_main_group",
+  "fixture_xml": "Refrigerator065",
+  "fixture_scale": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "fixture_size": [
+   0.85,
+   0.8,
+   1.78
+  ],
+  "fixture_pos": [
+   3.797,
+   -0.4507,
+   0.89
+  ],
+  "hinge_anchor": [
+   4.1776,
+   -0.7791,
+   1.2353
+  ],
+  "hinge_axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "hinge_range": [
+   0.0,
+   1.5708
+  ],
+  "handle_pos": [
+   3.8343,
+   -0.8654,
+   1.2534
+  ],
+  "handle_quat_xyzw": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "handle_size": [
+   0.0186,
+   0.0115,
+   0.1852
+  ],
+  "n_handle_geoms": 3,
+  "handle_radial_from_hinge": 0.3539,
+  "handle_height_above_anchor": 0.0181,
+  "handle_height_world": 1.2534,
+  "door_width": 0.3859,
+  "door_height": 1.0872,
+  "door_thickness": 0.2804,
+  "door_geoms_used": 41,
+  "door_geoms_collision": true,
+  "base_pos": [
+   3.8744,
+   -1.4187,
+   0.7
+  ],
+  "base_yaw_deg": 90.0,
+  "_qadr": 33,
+  "n_other_fixtures_moved": 0,
+  "max_other_fixture_move": 0.0,
+  "moved": {},
+  "fixture_set_diff": []
+ },
+ {
+  "tag": "R066",
+  "update": {
+   "fridge": {
+    "config_name": "Refrigerator066"
+   }
+  },
+  "layout_id": 26,
+  "style_id": 23,
+  "fixture_name": "fridge_main_group",
+  "fixture_xml": "Refrigerator066",
+  "fixture_scale": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "fixture_size": [
+   0.85,
+   0.8,
+   1.78
+  ],
+  "fixture_pos": [
+   3.797,
+   -0.4529,
+   0.89
+  ],
+  "hinge_anchor": [
+   4.1949,
+   -0.7952,
+   1.2429
+  ],
+  "hinge_axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "hinge_range": [
+   0.0,
+   1.5708
+  ],
+  "handle_pos": [
+   3.853,
+   -0.8764,
+   1.148
+  ],
+  "handle_quat_xyzw": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "handle_size": [
+   0.0184,
+   0.0114,
+   0.1182
+  ],
+  "n_handle_geoms": 5,
+  "handle_radial_from_hinge": 0.3514,
+  "handle_height_above_anchor": -0.0948,
+  "handle_height_world": 1.148,
+  "door_width": 0.3512,
+  "door_height": 1.0707,
+  "door_thickness": 0.204,
+  "door_geoms_used": 22,
+  "door_geoms_collision": true,
+  "base_pos": [
+   3.8744,
+   -1.4187,
+   0.7
+  ],
+  "base_yaw_deg": 90.0,
+  "_qadr": 32,
+  "n_other_fixtures_moved": 0,
+  "max_other_fixture_move": 0.0,
+  "moved": {},
+  "fixture_set_diff": []
+ },
+ {
+  "tag": "R068",
+  "update": {
+   "fridge": {
+    "config_name": "Refrigerator068"
+   }
+  },
+  "layout_id": 26,
+  "style_id": 23,
+  "fixture_name": "fridge_main_group",
+  "fixture_xml": "Refrigerator068",
+  "fixture_scale": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "fixture_size": [
+   0.85,
+   0.8,
+   1.78
+  ],
+  "fixture_pos": [
+   3.7969,
+   -0.4568,
+   0.89
+  ],
+  "hinge_anchor": [
+   4.179,
+   -0.7707,
+   1.1811
+  ],
+  "hinge_axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "hinge_range": [
+   0.0,
+   1.5708
+  ],
+  "handle_pos": [
+   3.8627,
+   -0.8766,
+   1.1785
+  ],
+  "handle_quat_xyzw": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "handle_size": [
+   0.017,
+   0.4698,
+   0.0
+  ],
+  "n_handle_geoms": 3,
+  "handle_radial_from_hinge": 0.3335,
+  "handle_height_above_anchor": -0.0026,
+  "handle_height_world": 1.1785,
+  "door_width": 0.377,
+  "door_height": 1.12,
+  "door_thickness": 0.196,
+  "door_geoms_used": 2,
+  "door_geoms_collision": true,
+  "base_pos": [
+   3.8743,
+   -1.4187,
+   0.7
+  ],
+  "base_yaw_deg": 90.0,
+  "_qadr": 32,
+  "n_other_fixtures_moved": 0,
+  "max_other_fixture_move": 0.0,
+  "moved": {},
+  "fixture_set_diff": []
+ },
+ {
+  "tag": "R077",
+  "update": {
+   "fridge": {
+    "config_name": "Refrigerator077"
+   }
+  },
+  "layout_id": 26,
+  "style_id": 23,
+  "fixture_name": "fridge_main_group",
+  "fixture_xml": "Refrigerator077",
+  "fixture_scale": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "fixture_size": [
+   0.85,
+   0.8,
+   1.78
+  ],
+  "fixture_pos": [
+   3.797,
+   -0.458,
+   0.89
+  ],
+  "hinge_anchor": [
+   4.1833,
+   -0.7801,
+   1.2362
+  ],
+  "hinge_axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "hinge_range": [
+   0.0,
+   1.5708
+  ],
+  "handle_pos": [
+   3.8298,
+   -0.8501,
+   1.4496
+  ],
+  "handle_quat_xyzw": [
+   0.0552,
+   0.7049,
+   -0.0552,
+   -0.7049
+  ],
+  "handle_size": [
+   0.1609,
+   0.0086,
+   0.0126
+  ],
+  "n_handle_geoms": 3,
+  "handle_radial_from_hinge": 0.3604,
+  "handle_height_above_anchor": 0.2134,
+  "handle_height_world": 1.4496,
+  "door_width": 0.3921,
+  "door_height": 1.0852,
+  "door_thickness": 0.2461,
+  "door_geoms_used": 18,
+  "door_geoms_collision": true,
+  "base_pos": [
+   3.6668,
+   -1.3859,
+   0.7
+  ],
+  "base_yaw_deg": 90.0,
+  "_qadr": 32,
+  "n_other_fixtures_moved": 0,
+  "max_other_fixture_move": 0.0,
+  "moved": {},
+  "fixture_set_diff": []
+ },
+ {
+  "tag": "R078",
+  "update": {
+   "fridge": {
+    "config_name": "Refrigerator078"
+   }
+  },
+  "layout_id": 26,
+  "style_id": 23,
+  "fixture_name": "fridge_main_group",
+  "fixture_xml": "Refrigerator078",
+  "fixture_scale": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "fixture_size": [
+   0.85,
+   0.8,
+   1.78
+  ],
+  "fixture_pos": [
+   3.797,
+   -0.451,
+   0.89
+  ],
+  "hinge_anchor": [
+   4.2027,
+   -0.7994,
+   1.3631
+  ],
+  "hinge_axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "hinge_range": [
+   0.0,
+   1.5708
+  ],
+  "handle_pos": [
+   3.8453,
+   -0.8635,
+   1.2405
+  ],
+  "handle_quat_xyzw": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "handle_size": [
+   0.0182,
+   0.3354,
+   0.0
+  ],
+  "n_handle_geoms": 3,
+  "handle_radial_from_hinge": 0.3632,
+  "handle_height_above_anchor": -0.1225,
+  "handle_height_world": 1.2405,
+  "door_width": 0.3686,
+  "door_height": 0.9224,
+  "door_thickness": 0.2207,
+  "door_geoms_used": 22,
+  "door_geoms_collision": true,
+  "base_pos": [
+   3.8744,
+   -1.4187,
+   0.7
+  ],
+  "base_yaw_deg": 90.0,
+  "_qadr": 33,
+  "n_other_fixtures_moved": 0,
+  "max_other_fixture_move": 0.0,
+  "moved": {},
+  "fixture_set_diff": []
+ },
+ {
+  "tag": "R079",
+  "update": {
+   "fridge": {
+    "config_name": "Refrigerator079"
+   }
+  },
+  "layout_id": 26,
+  "style_id": 23,
+  "fixture_name": "fridge_main_group",
+  "fixture_xml": "Refrigerator079",
+  "fixture_scale": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "fixture_size": [
+   0.85,
+   0.8,
+   1.78
+  ],
+  "fixture_pos": [
+   3.797,
+   -0.4506,
+   0.89
+  ],
+  "hinge_anchor": [
+   4.1931,
+   -0.7899,
+   1.2474
+  ],
+  "hinge_axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "hinge_range": [
+   0.0,
+   1.5708
+  ],
+  "handle_pos": [
+   3.8632,
+   -0.8701,
+   1.1734
+  ],
+  "handle_quat_xyzw": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "handle_size": [
+   0.0182,
+   0.0128,
+   0.2559
+  ],
+  "n_handle_geoms": 3,
+  "handle_radial_from_hinge": 0.3395,
+  "handle_height_above_anchor": -0.074,
+  "handle_height_world": 1.1734,
+  "door_width": 0.3928,
+  "door_height": 1.0634,
+  "door_thickness": 0.1955,
+  "door_geoms_used": 10,
+  "door_geoms_collision": true,
+  "base_pos": [
+   3.8744,
+   -1.4187,
+   0.7
+  ],
+  "base_yaw_deg": 90.0,
+  "_qadr": 33,
+  "n_other_fixtures_moved": 0,
+  "max_other_fixture_move": 0.0,
+  "moved": {},
+  "fixture_set_diff": []
+ },
+ {
+  "tag": "R082",
+  "update": {
+   "fridge": {
+    "config_name": "Refrigerator082"
+   }
+  },
+  "layout_id": 26,
+  "style_id": 23,
+  "fixture_name": "fridge_main_group",
+  "fixture_xml": "Refrigerator082",
+  "fixture_scale": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "fixture_size": [
+   0.85,
+   0.8,
+   1.78
+  ],
+  "fixture_pos": [
+   3.797,
+   -0.4525,
+   0.89
+  ],
+  "hinge_anchor": [
+   4.1806,
+   -0.7925,
+   1.2928
+  ],
+  "hinge_axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "hinge_range": [
+   0.0,
+   1.5708
+  ],
+  "handle_pos": [
+   3.8428,
+   -0.8667,
+   1.2713
+  ],
+  "handle_quat_xyzw": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "handle_size": [
+   0.0169,
+   0.0148,
+   0.3706
+  ],
+  "n_handle_geoms": 3,
+  "handle_radial_from_hinge": 0.3459,
+  "handle_height_above_anchor": -0.0215,
+  "handle_height_world": 1.2713,
+  "door_width": 0.3852,
+  "door_height": 0.9642,
+  "door_thickness": 0.2473,
+  "door_geoms_used": 57,
+  "door_geoms_collision": true,
+  "base_pos": [
+   3.8744,
+   -1.4187,
+   0.7
+  ],
+  "base_yaw_deg": 90.0,
+  "_qadr": 33,
+  "n_other_fixtures_moved": 0,
+  "max_other_fixture_move": 0.0,
+  "moved": {},
+  "fixture_set_diff": []
+ },
+ {
+  "tag": "R083",
+  "update": {
+   "fridge": {
+    "config_name": "Refrigerator083"
+   }
+  },
+  "layout_id": 26,
+  "style_id": 23,
+  "fixture_name": "fridge_main_group",
+  "fixture_xml": "Refrigerator083",
+  "fixture_scale": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "fixture_size": [
+   0.85,
+   0.8,
+   1.78
+  ],
+  "fixture_pos": [
+   3.797,
+   -0.4532,
+   0.89
+  ],
+  "hinge_anchor": [
+   4.1791,
+   -0.7791,
+   1.2474
+  ],
+  "hinge_axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "hinge_range": [
+   0.0,
+   1.5708
+  ],
+  "handle_pos": [
+   3.8645,
+   -0.8722,
+   1.1802
+  ],
+  "handle_quat_xyzw": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "handle_size": [
+   0.0126,
+   0.2834,
+   0.0
+  ],
+  "n_handle_geoms": 3,
+  "handle_radial_from_hinge": 0.328,
+  "handle_height_above_anchor": -0.0672,
+  "handle_height_world": 1.1802,
+  "door_width": 0.403,
+  "door_height": 1.0534,
+  "door_thickness": 0.2432,
+  "door_geoms_used": 19,
+  "door_geoms_collision": true,
+  "base_pos": [
+   3.8744,
+   -1.4187,
+   0.7
+  ],
+  "base_yaw_deg": 90.0,
+  "_qadr": 33,
+  "n_other_fixtures_moved": 0,
+  "max_other_fixture_move": 0.0,
+  "moved": {},
+  "fixture_set_diff": []
+ },
+ {
+  "tag": "R084",
+  "update": {
+   "fridge": {
+    "config_name": "Refrigerator084"
+   }
+  },
+  "layout_id": 26,
+  "style_id": 23,
+  "fixture_name": "fridge_main_group",
+  "fixture_xml": "Refrigerator084",
+  "fixture_scale": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "fixture_size": [
+   0.85,
+   0.8,
+   1.78
+  ],
+  "fixture_pos": [
+   3.7969,
+   -0.4582,
+   0.89
+  ],
+  "hinge_anchor": [
+   4.1713,
+   -0.7923,
+   1.2567
+  ],
+  "hinge_axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "hinge_range": [
+   0.0,
+   1.5708
+  ],
+  "handle_pos": [
+   3.9035,
+   -0.8828,
+   1.1818
+  ],
+  "handle_quat_xyzw": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "handle_size": [
+   0.0137,
+   0.2806,
+   0.0
+  ],
+  "n_handle_geoms": 3,
+  "handle_radial_from_hinge": 0.2827,
+  "handle_height_above_anchor": -0.075,
+  "handle_height_world": 1.1818,
+  "door_width": 0.3751,
+  "door_height": 1.0484,
+  "door_thickness": 0.2345,
+  "door_geoms_used": 10,
+  "door_geoms_collision": true,
+  "base_pos": [
+   3.8743,
+   -1.4187,
+   0.7
+  ],
+  "base_yaw_deg": 90.0,
+  "_qadr": 33,
+  "n_other_fixtures_moved": 0,
+  "max_other_fixture_move": 0.0,
+  "moved": {},
+  "fixture_set_diff": []
+ },
+ {
+  "tag": "R086",
+  "update": {
+   "fridge": {
+    "config_name": "Refrigerator086"
+   }
+  },
+  "layout_id": 26,
+  "style_id": 23,
+  "fixture_name": "fridge_main_group",
+  "fixture_xml": "Refrigerator086",
+  "fixture_scale": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "fixture_size": [
+   0.85,
+   0.8,
+   1.78
+  ],
+  "fixture_pos": [
+   3.797,
+   -0.4514,
+   0.89
+  ],
+  "hinge_anchor": [
+   4.2027,
+   -0.7819,
+   1.2042
+  ],
+  "hinge_axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "hinge_range": [
+   0.0,
+   1.5708
+  ],
+  "handle_pos": [
+   3.8349,
+   -0.8777,
+   1.1195
+  ],
+  "handle_quat_xyzw": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "handle_size": [
+   0.0114,
+   0.0058,
+   0.0928
+  ],
+  "n_handle_geoms": 5,
+  "handle_radial_from_hinge": 0.38,
+  "handle_height_above_anchor": -0.0848,
+  "handle_height_world": 1.1195,
+  "door_width": 0.3939,
+  "door_height": 1.1469,
+  "door_thickness": 0.1983,
+  "door_geoms_used": 24,
+  "door_geoms_collision": true,
+  "base_pos": [
+   3.8744,
+   -1.4187,
+   0.7
+  ],
+  "base_yaw_deg": 90.0,
+  "_qadr": 33,
+  "n_other_fixtures_moved": 0,
+  "max_other_fixture_move": 0.0,
+  "moved": {},
+  "fixture_set_diff": []
+ },
+ {
+  "tag": "R087",
+  "update": {
+   "fridge": {
+    "config_name": "Refrigerator087"
+   }
+  },
+  "layout_id": 26,
+  "style_id": 23,
+  "fixture_name": "fridge_main_group",
+  "fixture_xml": "Refrigerator087",
+  "fixture_scale": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "fixture_size": [
+   0.85,
+   0.8,
+   1.78
+  ],
+  "fixture_pos": [
+   3.797,
+   -0.4577,
+   0.89
+  ],
+  "hinge_anchor": [
+   4.2058,
+   -0.8017,
+   1.2799
+  ],
+  "hinge_axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "hinge_range": [
+   0.0,
+   1.5708
+  ],
+  "handle_pos": [
+   3.8388,
+   -0.8882,
+   1.2566
+  ],
+  "handle_quat_xyzw": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "handle_size": [
+   0.0154,
+   0.0061,
+   0.3387
+  ],
+  "n_handle_geoms": 3,
+  "handle_radial_from_hinge": 0.3771,
+  "handle_height_above_anchor": -0.0233,
+  "handle_height_world": 1.2566,
+  "door_width": 0.4025,
+  "door_height": 0.9934,
+  "door_thickness": 0.2434,
+  "door_geoms_used": 43,
+  "door_geoms_collision": true,
+  "base_pos": [
+   3.8744,
+   -1.4187,
+   0.7
+  ],
+  "base_yaw_deg": 90.0,
+  "_qadr": 33,
+  "n_other_fixtures_moved": 0,
+  "max_other_fixture_move": 0.0,
+  "moved": {},
+  "fixture_set_diff": []
+ }
+]

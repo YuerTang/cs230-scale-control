@@ -1,0 +1,5678 @@
+{
+ "split": "train",
+ "frame": "last rendered frame (last pull step)",
+ "camera": "robot0_agentview_center",
+ "seed": 0,
+ "prompt_version": "cs230_v1_json",
+ "experiment": "A",
+ "images": [
+  {
+   "row": 1,
+   "rollout_id": "train-R033-k0001-s1",
+   "door": "Refrigerator033",
+   "sha": "36cb61295d6d8bf5",
+   "frame_step": 242
+  },
+  {
+   "row": 3,
+   "rollout_id": "train-R033-k0003-s3",
+   "door": "Refrigerator033",
+   "sha": "ab8b9de8f6f26ad6",
+   "frame_step": 228
+  },
+  {
+   "row": 10,
+   "rollout_id": "train-R033-k0010-s10",
+   "door": "Refrigerator033",
+   "sha": "e574fd5f18fd9114",
+   "frame_step": 174
+  },
+  {
+   "row": 12,
+   "rollout_id": "train-R033-k0012-s12",
+   "door": "Refrigerator033",
+   "sha": "50e77faeb22c08f2",
+   "frame_step": 226
+  },
+  {
+   "row": 17,
+   "rollout_id": "train-R033-k0017-s17",
+   "door": "Refrigerator033",
+   "sha": "5dfbab27ac845ea1",
+   "frame_step": 173
+  },
+  {
+   "row": 20,
+   "rollout_id": "train-R033-k0020-s20",
+   "door": "Refrigerator033",
+   "sha": "d71613234d342c85",
+   "frame_step": 225
+  },
+  {
+   "row": 27,
+   "rollout_id": "train-R033-k0027-s27",
+   "door": "Refrigerator033",
+   "sha": "97ac866372bf748d",
+   "frame_step": 180
+  },
+  {
+   "row": 28,
+   "rollout_id": "train-R033-k0028-s28",
+   "door": "Refrigerator033",
+   "sha": "86e7d7fce4d4d81d",
+   "frame_step": 173
+  },
+  {
+   "row": 34,
+   "rollout_id": "train-R033-k0034-s34",
+   "door": "Refrigerator033",
+   "sha": "7e88e9e617a496f7",
+   "frame_step": 205
+  },
+  {
+   "row": 35,
+   "rollout_id": "train-R033-k0035-s35",
+   "door": "Refrigerator033",
+   "sha": "4ac9267aff4449c1",
+   "frame_step": 228
+  },
+  {
+   "row": 38,
+   "rollout_id": "train-R033-k0038-s38",
+   "door": "Refrigerator033",
+   "sha": "ff37b73bfaf3c0b3",
+   "frame_step": 205
+  },
+  {
+   "row": 50,
+   "rollout_id": "train-R033-k0050-s50",
+   "door": "Refrigerator033",
+   "sha": "ecc7ac29806cc0ac",
+   "frame_step": 194
+  },
+  {
+   "row": 51,
+   "rollout_id": "train-R033-k0051-s51",
+   "door": "Refrigerator033",
+   "sha": "c7797737ddd4a017",
+   "frame_step": 214
+  },
+  {
+   "row": 57,
+   "rollout_id": "train-R033-k0057-s57",
+   "door": "Refrigerator033",
+   "sha": "8bec61706c3b2af0",
+   "frame_step": 181
+  },
+  {
+   "row": 62,
+   "rollout_id": "train-R033-k0062-s62",
+   "door": "Refrigerator033",
+   "sha": "af23449ef270810f",
+   "frame_step": 252
+  },
+  {
+   "row": 65,
+   "rollout_id": "train-R033-k0065-s65",
+   "door": "Refrigerator033",
+   "sha": "bf905d361683dc4b",
+   "frame_step": 245
+  },
+  {
+   "row": 68,
+   "rollout_id": "train-R033-k0068-s68",
+   "door": "Refrigerator033",
+   "sha": "283d341c7074c069",
+   "frame_step": 225
+  },
+  {
+   "row": 69,
+   "rollout_id": "train-R033-k0069-s69",
+   "door": "Refrigerator033",
+   "sha": "3d569925a2d65482",
+   "frame_step": 201
+  },
+  {
+   "row": 72,
+   "rollout_id": "train-R033-k0072-s72",
+   "door": "Refrigerator033",
+   "sha": "0e317311f4cb825b",
+   "frame_step": 194
+  },
+  {
+   "row": 73,
+   "rollout_id": "train-R033-k0073-s73",
+   "door": "Refrigerator033",
+   "sha": "879f5eb452a968b6",
+   "frame_step": 195
+  },
+  {
+   "row": 74,
+   "rollout_id": "train-R033-k0074-s74",
+   "door": "Refrigerator033",
+   "sha": "ddec50bce67d9f0c",
+   "frame_step": 174
+  },
+  {
+   "row": 77,
+   "rollout_id": "train-R033-k0077-s77",
+   "door": "Refrigerator033",
+   "sha": "957658c144c2f4b4",
+   "frame_step": 197
+  },
+  {
+   "row": 78,
+   "rollout_id": "train-R033-k0078-s78",
+   "door": "Refrigerator033",
+   "sha": "ab7da7f7714374e2",
+   "frame_step": 172
+  },
+  {
+   "row": 81,
+   "rollout_id": "train-R033-k0081-s81",
+   "door": "Refrigerator033",
+   "sha": "d779541ecbc6ea53",
+   "frame_step": 174
+  },
+  {
+   "row": 83,
+   "rollout_id": "train-R033-k0083-s83",
+   "door": "Refrigerator033",
+   "sha": "c8b6a4347b6c98f6",
+   "frame_step": 220
+  },
+  {
+   "row": 84,
+   "rollout_id": "train-R033-k0084-s84",
+   "door": "Refrigerator033",
+   "sha": "b30046a5fd16c962",
+   "frame_step": 187
+  },
+  {
+   "row": 86,
+   "rollout_id": "train-R033-k0086-s86",
+   "door": "Refrigerator033",
+   "sha": "f8d070d344aeca78",
+   "frame_step": 214
+  },
+  {
+   "row": 88,
+   "rollout_id": "train-R033-k0088-s88",
+   "door": "Refrigerator033",
+   "sha": "c8fbf324efcccd57",
+   "frame_step": 237
+  },
+  {
+   "row": 89,
+   "rollout_id": "train-R033-k0089-s89",
+   "door": "Refrigerator033",
+   "sha": "102b6ff326b5d5d4",
+   "frame_step": 239
+  },
+  {
+   "row": 90,
+   "rollout_id": "train-R033-k0090-s90",
+   "door": "Refrigerator033",
+   "sha": "643439b60e1cafa3",
+   "frame_step": 175
+  },
+  {
+   "row": 92,
+   "rollout_id": "train-R033-k0092-s92",
+   "door": "Refrigerator033",
+   "sha": "678b79263cfe4a36",
+   "frame_step": 211
+  },
+  {
+   "row": 93,
+   "rollout_id": "train-R033-k0093-s93",
+   "door": "Refrigerator033",
+   "sha": "7b508b210d4d72cb",
+   "frame_step": 235
+  },
+  {
+   "row": 94,
+   "rollout_id": "train-R033-k0094-s94",
+   "door": "Refrigerator033",
+   "sha": "5056c804046cd931",
+   "frame_step": 217
+  },
+  {
+   "row": 98,
+   "rollout_id": "train-R033-k0098-s98",
+   "door": "Refrigerator033",
+   "sha": "1995103af49359c2",
+   "frame_step": 189
+  },
+  {
+   "row": 104,
+   "rollout_id": "train-R035-k0004-s10004",
+   "door": "Refrigerator035",
+   "sha": "1b2e59b34626f688",
+   "frame_step": 245
+  },
+  {
+   "row": 106,
+   "rollout_id": "train-R035-k0006-s10006",
+   "door": "Refrigerator035",
+   "sha": "423837d5f0a6425f",
+   "frame_step": 206
+  },
+  {
+   "row": 107,
+   "rollout_id": "train-R035-k0007-s10007",
+   "door": "Refrigerator035",
+   "sha": "51d0f5a52defd53d",
+   "frame_step": 179
+  },
+  {
+   "row": 108,
+   "rollout_id": "train-R035-k0008-s10008",
+   "door": "Refrigerator035",
+   "sha": "a20709551b910e9f",
+   "frame_step": 174
+  },
+  {
+   "row": 114,
+   "rollout_id": "train-R035-k0014-s10014",
+   "door": "Refrigerator035",
+   "sha": "9201b9816dee4a5e",
+   "frame_step": 177
+  },
+  {
+   "row": 119,
+   "rollout_id": "train-R035-k0019-s10019",
+   "door": "Refrigerator035",
+   "sha": "56ae1dbbf4d03e79",
+   "frame_step": 211
+  },
+  {
+   "row": 124,
+   "rollout_id": "train-R035-k0024-s10024",
+   "door": "Refrigerator035",
+   "sha": "69ba636d0ca26ef8",
+   "frame_step": 208
+  },
+  {
+   "row": 126,
+   "rollout_id": "train-R035-k0026-s10026",
+   "door": "Refrigerator035",
+   "sha": "4ed7800d51ddf946",
+   "frame_step": 229
+  },
+  {
+   "row": 139,
+   "rollout_id": "train-R035-k0039-s10039",
+   "door": "Refrigerator035",
+   "sha": "c32d966ad384940e",
+   "frame_step": 224
+  },
+  {
+   "row": 144,
+   "rollout_id": "train-R035-k0044-s10044",
+   "door": "Refrigerator035",
+   "sha": "d4dd915688c3d268",
+   "frame_step": 204
+  },
+  {
+   "row": 145,
+   "rollout_id": "train-R035-k0045-s10045",
+   "door": "Refrigerator035",
+   "sha": "df782eefba577820",
+   "frame_step": 251
+  },
+  {
+   "row": 147,
+   "rollout_id": "train-R035-k0047-s10047",
+   "door": "Refrigerator035",
+   "sha": "6a537d4f9c9a29ab",
+   "frame_step": 247
+  },
+  {
+   "row": 151,
+   "rollout_id": "train-R035-k0051-s10051",
+   "door": "Refrigerator035",
+   "sha": "7448300c9f0ea56d",
+   "frame_step": 177
+  },
+  {
+   "row": 152,
+   "rollout_id": "train-R035-k0052-s10052",
+   "door": "Refrigerator035",
+   "sha": "16d174ea8e809ee4",
+   "frame_step": 232
+  },
+  {
+   "row": 153,
+   "rollout_id": "train-R035-k0053-s10053",
+   "door": "Refrigerator035",
+   "sha": "2532d059ca1e2daa",
+   "frame_step": 231
+  },
+  {
+   "row": 154,
+   "rollout_id": "train-R035-k0054-s10054",
+   "door": "Refrigerator035",
+   "sha": "20c22a99015ea9a3",
+   "frame_step": 185
+  },
+  {
+   "row": 156,
+   "rollout_id": "train-R035-k0056-s10056",
+   "door": "Refrigerator035",
+   "sha": "f87b895a011ed4cc",
+   "frame_step": 247
+  },
+  {
+   "row": 168,
+   "rollout_id": "train-R035-k0068-s10068",
+   "door": "Refrigerator035",
+   "sha": "81c66bd1cb253de4",
+   "frame_step": 178
+  },
+  {
+   "row": 169,
+   "rollout_id": "train-R035-k0069-s10069",
+   "door": "Refrigerator035",
+   "sha": "09c8991c4c10be5f",
+   "frame_step": 193
+  },
+  {
+   "row": 170,
+   "rollout_id": "train-R035-k0070-s10070",
+   "door": "Refrigerator035",
+   "sha": "ae3ad3c113a8dd0a",
+   "frame_step": 183
+  },
+  {
+   "row": 177,
+   "rollout_id": "train-R035-k0077-s10077",
+   "door": "Refrigerator035",
+   "sha": "257b5bc1b323eaca",
+   "frame_step": 225
+  },
+  {
+   "row": 180,
+   "rollout_id": "train-R035-k0080-s10080",
+   "door": "Refrigerator035",
+   "sha": "4be3cdf6a23f8137",
+   "frame_step": 207
+  },
+  {
+   "row": 188,
+   "rollout_id": "train-R035-k0088-s10088",
+   "door": "Refrigerator035",
+   "sha": "008a192fa2ecd32e",
+   "frame_step": 210
+  },
+  {
+   "row": 194,
+   "rollout_id": "train-R035-k0094-s10094",
+   "door": "Refrigerator035",
+   "sha": "55c66f6ba3603b6f",
+   "frame_step": 173
+  },
+  {
+   "row": 196,
+   "rollout_id": "train-R035-k0096-s10096",
+   "door": "Refrigerator035",
+   "sha": "1d39d4361b11a750",
+   "frame_step": 247
+  },
+  {
+   "row": 197,
+   "rollout_id": "train-R035-k0097-s10097",
+   "door": "Refrigerator035",
+   "sha": "c8dc2994c82c1b2a",
+   "frame_step": 206
+  },
+  {
+   "row": 198,
+   "rollout_id": "train-R035-k0098-s10098",
+   "door": "Refrigerator035",
+   "sha": "f0305a2197a18e2b",
+   "frame_step": 249
+  },
+  {
+   "row": 207,
+   "rollout_id": "train-R046-k0007-s30007",
+   "door": "Refrigerator046",
+   "sha": "7523b1cf9c163457",
+   "frame_step": 230
+  },
+  {
+   "row": 208,
+   "rollout_id": "train-R046-k0008-s30008",
+   "door": "Refrigerator046",
+   "sha": "a56bdd687495034a",
+   "frame_step": 254
+  },
+  {
+   "row": 212,
+   "rollout_id": "train-R046-k0012-s30012",
+   "door": "Refrigerator046",
+   "sha": "e7069a0b1adb870c",
+   "frame_step": 215
+  },
+  {
+   "row": 213,
+   "rollout_id": "train-R046-k0013-s30013",
+   "door": "Refrigerator046",
+   "sha": "66e3b76bfaed07ca",
+   "frame_step": 179
+  },
+  {
+   "row": 214,
+   "rollout_id": "train-R046-k0014-s30014",
+   "door": "Refrigerator046",
+   "sha": "eac827533bc1292b",
+   "frame_step": 255
+  },
+  {
+   "row": 218,
+   "rollout_id": "train-R046-k0018-s30018",
+   "door": "Refrigerator046",
+   "sha": "e8796586fd10ad4a",
+   "frame_step": 194
+  },
+  {
+   "row": 220,
+   "rollout_id": "train-R046-k0020-s30020",
+   "door": "Refrigerator046",
+   "sha": "fb69fadc2e79c609",
+   "frame_step": 195
+  },
+  {
+   "row": 223,
+   "rollout_id": "train-R046-k0023-s30023",
+   "door": "Refrigerator046",
+   "sha": "9247096103d6ed0f",
+   "frame_step": 232
+  },
+  {
+   "row": 225,
+   "rollout_id": "train-R046-k0025-s30025",
+   "door": "Refrigerator046",
+   "sha": "522c193e8b606b33",
+   "frame_step": 179
+  },
+  {
+   "row": 228,
+   "rollout_id": "train-R046-k0028-s30028",
+   "door": "Refrigerator046",
+   "sha": "56827d119eaf6ced",
+   "frame_step": 205
+  },
+  {
+   "row": 232,
+   "rollout_id": "train-R046-k0032-s30032",
+   "door": "Refrigerator046",
+   "sha": "02d84d925a1d977d",
+   "frame_step": 227
+  },
+  {
+   "row": 236,
+   "rollout_id": "train-R046-k0036-s30036",
+   "door": "Refrigerator046",
+   "sha": "a4e659817a7a4c49",
+   "frame_step": 259
+  },
+  {
+   "row": 237,
+   "rollout_id": "train-R046-k0037-s30037",
+   "door": "Refrigerator046",
+   "sha": "1c0957dec078afb1",
+   "frame_step": 214
+  },
+  {
+   "row": 247,
+   "rollout_id": "train-R046-k0047-s30047",
+   "door": "Refrigerator046",
+   "sha": "bb42a41d9a772f06",
+   "frame_step": 183
+  },
+  {
+   "row": 249,
+   "rollout_id": "train-R046-k0049-s30049",
+   "door": "Refrigerator046",
+   "sha": "b41e7132029edec5",
+   "frame_step": 206
+  },
+  {
+   "row": 251,
+   "rollout_id": "train-R046-k0051-s30051",
+   "door": "Refrigerator046",
+   "sha": "5258d34febe05400",
+   "frame_step": 177
+  },
+  {
+   "row": 253,
+   "rollout_id": "train-R046-k0053-s30053",
+   "door": "Refrigerator046",
+   "sha": "9933bd1d7e43ca00",
+   "frame_step": 188
+  },
+  {
+   "row": 255,
+   "rollout_id": "train-R046-k0055-s30055",
+   "door": "Refrigerator046",
+   "sha": "b51cbf79903dcde4",
+   "frame_step": 175
+  },
+  {
+   "row": 261,
+   "rollout_id": "train-R046-k0061-s30061",
+   "door": "Refrigerator046",
+   "sha": "3d2c1efed1f70511",
+   "frame_step": 227
+  },
+  {
+   "row": 263,
+   "rollout_id": "train-R046-k0063-s30063",
+   "door": "Refrigerator046",
+   "sha": "68e97164c9546c86",
+   "frame_step": 201
+  },
+  {
+   "row": 265,
+   "rollout_id": "train-R046-k0065-s30065",
+   "door": "Refrigerator046",
+   "sha": "bf7150a4fa36229d",
+   "frame_step": 240
+  },
+  {
+   "row": 269,
+   "rollout_id": "train-R046-k0069-s30069",
+   "door": "Refrigerator046",
+   "sha": "b9c2d4afd657cd3b",
+   "frame_step": 224
+  },
+  {
+   "row": 276,
+   "rollout_id": "train-R046-k0077-s30077",
+   "door": "Refrigerator046",
+   "sha": "b7867f736e271822",
+   "frame_step": 224
+  },
+  {
+   "row": 279,
+   "rollout_id": "train-R046-k0080-s30080",
+   "door": "Refrigerator046",
+   "sha": "0b410a0c00b29065",
+   "frame_step": 217
+  },
+  {
+   "row": 280,
+   "rollout_id": "train-R046-k0081-s30081",
+   "door": "Refrigerator046",
+   "sha": "f94ef3526bb78642",
+   "frame_step": 251
+  },
+  {
+   "row": 287,
+   "rollout_id": "train-R046-k0088-s30088",
+   "door": "Refrigerator046",
+   "sha": "dba073a105748e23",
+   "frame_step": 236
+  },
+  {
+   "row": 290,
+   "rollout_id": "train-R046-k0091-s30091",
+   "door": "Refrigerator046",
+   "sha": "afef480dbd58de17",
+   "frame_step": 221
+  },
+  {
+   "row": 294,
+   "rollout_id": "train-R046-k0095-s30095",
+   "door": "Refrigerator046",
+   "sha": "6a3966c31876df62",
+   "frame_step": 210
+  },
+  {
+   "row": 298,
+   "rollout_id": "train-R046-k0099-s30099",
+   "door": "Refrigerator046",
+   "sha": "161190e7d3f29abc",
+   "frame_step": 205
+  },
+  {
+   "row": 300,
+   "rollout_id": "train-R061-k0001-s40001",
+   "door": "Refrigerator061",
+   "sha": "576ed8f329ac68cc",
+   "frame_step": 208
+  },
+  {
+   "row": 306,
+   "rollout_id": "train-R061-k0007-s40007",
+   "door": "Refrigerator061",
+   "sha": "797dc6a3a227e967",
+   "frame_step": 203
+  },
+  {
+   "row": 312,
+   "rollout_id": "train-R061-k0013-s40013",
+   "door": "Refrigerator061",
+   "sha": "96ae9b2d879712d7",
+   "frame_step": 184
+  },
+  {
+   "row": 314,
+   "rollout_id": "train-R061-k0015-s40015",
+   "door": "Refrigerator061",
+   "sha": "6b35b5a0b4bf2613",
+   "frame_step": 200
+  },
+  {
+   "row": 319,
+   "rollout_id": "train-R061-k0020-s40020",
+   "door": "Refrigerator061",
+   "sha": "5e28bb51fb1e1d3c",
+   "frame_step": 207
+  },
+  {
+   "row": 322,
+   "rollout_id": "train-R061-k0023-s40023",
+   "door": "Refrigerator061",
+   "sha": "5bec9d31412a95d7",
+   "frame_step": 190
+  },
+  {
+   "row": 324,
+   "rollout_id": "train-R061-k0025-s40025",
+   "door": "Refrigerator061",
+   "sha": "ffb85648a5ef5bc8",
+   "frame_step": 237
+  },
+  {
+   "row": 327,
+   "rollout_id": "train-R061-k0028-s40028",
+   "door": "Refrigerator061",
+   "sha": "44883f95e0496427",
+   "frame_step": 233
+  },
+  {
+   "row": 332,
+   "rollout_id": "train-R061-k0033-s40033",
+   "door": "Refrigerator061",
+   "sha": "7d9ae56c48cdd7ec",
+   "frame_step": 220
+  },
+  {
+   "row": 334,
+   "rollout_id": "train-R061-k0035-s40035",
+   "door": "Refrigerator061",
+   "sha": "f59f7eb78a2294bd",
+   "frame_step": 259
+  },
+  {
+   "row": 335,
+   "rollout_id": "train-R061-k0036-s40036",
+   "door": "Refrigerator061",
+   "sha": "029441b8aa64d82f",
+   "frame_step": 198
+  },
+  {
+   "row": 336,
+   "rollout_id": "train-R061-k0037-s40037",
+   "door": "Refrigerator061",
+   "sha": "9e3b83fdbc38e2fb",
+   "frame_step": 237
+  },
+  {
+   "row": 341,
+   "rollout_id": "train-R061-k0042-s40042",
+   "door": "Refrigerator061",
+   "sha": "7eacee6f192c3872",
+   "frame_step": 246
+  },
+  {
+   "row": 345,
+   "rollout_id": "train-R061-k0046-s40046",
+   "door": "Refrigerator061",
+   "sha": "044ce96c05ad1a88",
+   "frame_step": 183
+  },
+  {
+   "row": 346,
+   "rollout_id": "train-R061-k0047-s40047",
+   "door": "Refrigerator061",
+   "sha": "3b1fa66a84c61a8a",
+   "frame_step": 174
+  },
+  {
+   "row": 348,
+   "rollout_id": "train-R061-k0049-s40049",
+   "door": "Refrigerator061",
+   "sha": "d994934dfbfa7bfe",
+   "frame_step": 210
+  },
+  {
+   "row": 349,
+   "rollout_id": "train-R061-k0050-s40050",
+   "door": "Refrigerator061",
+   "sha": "248a3e6e557906b2",
+   "frame_step": 189
+  },
+  {
+   "row": 350,
+   "rollout_id": "train-R061-k0051-s40051",
+   "door": "Refrigerator061",
+   "sha": "7c6e10a09d792e87",
+   "frame_step": 172
+  },
+  {
+   "row": 351,
+   "rollout_id": "train-R061-k0052-s40052",
+   "door": "Refrigerator061",
+   "sha": "be07d3e715f48880",
+   "frame_step": 222
+  },
+  {
+   "row": 352,
+   "rollout_id": "train-R061-k0053-s40053",
+   "door": "Refrigerator061",
+   "sha": "1528dd48b66f883a",
+   "frame_step": 190
+  },
+  {
+   "row": 355,
+   "rollout_id": "train-R061-k0056-s40056",
+   "door": "Refrigerator061",
+   "sha": "fdc44feda5bbbb62",
+   "frame_step": 235
+  },
+  {
+   "row": 368,
+   "rollout_id": "train-R061-k0069-s40069",
+   "door": "Refrigerator061",
+   "sha": "bd73d5fdcdbe4df9",
+   "frame_step": 179
+  },
+  {
+   "row": 373,
+   "rollout_id": "train-R061-k0074-s40074",
+   "door": "Refrigerator061",
+   "sha": "61bc4b64d08734a6",
+   "frame_step": 216
+  },
+  {
+   "row": 375,
+   "rollout_id": "train-R061-k0076-s40076",
+   "door": "Refrigerator061",
+   "sha": "14383bc9b1182558",
+   "frame_step": 183
+  },
+  {
+   "row": 377,
+   "rollout_id": "train-R061-k0078-s40078",
+   "door": "Refrigerator061",
+   "sha": "1ec7c16da65070aa",
+   "frame_step": 191
+  },
+  {
+   "row": 379,
+   "rollout_id": "train-R061-k0080-s40080",
+   "door": "Refrigerator061",
+   "sha": "804283fe6b4e133d",
+   "frame_step": 235
+  },
+  {
+   "row": 382,
+   "rollout_id": "train-R061-k0083-s40083",
+   "door": "Refrigerator061",
+   "sha": "6745ca69ad595310",
+   "frame_step": 169
+  },
+  {
+   "row": 383,
+   "rollout_id": "train-R061-k0084-s40084",
+   "door": "Refrigerator061",
+   "sha": "6d21d83bae1221e3",
+   "frame_step": 254
+  },
+  {
+   "row": 386,
+   "rollout_id": "train-R061-k0087-s40087",
+   "door": "Refrigerator061",
+   "sha": "5b886ad5cedda80b",
+   "frame_step": 225
+  },
+  {
+   "row": 392,
+   "rollout_id": "train-R061-k0093-s40093",
+   "door": "Refrigerator061",
+   "sha": "1808a070030d5bc0",
+   "frame_step": 174
+  },
+  {
+   "row": 395,
+   "rollout_id": "train-R061-k0096-s40096",
+   "door": "Refrigerator061",
+   "sha": "544f2ec4143c4a57",
+   "frame_step": 239
+  },
+  {
+   "row": 397,
+   "rollout_id": "train-R061-k0098-s40098",
+   "door": "Refrigerator061",
+   "sha": "72fe0c8dfdd9392c",
+   "frame_step": 172
+  },
+  {
+   "row": 399,
+   "rollout_id": "train-R065-k0000-s60000",
+   "door": "Refrigerator065",
+   "sha": "b617d1ea6bead963",
+   "frame_step": 195
+  },
+  {
+   "row": 400,
+   "rollout_id": "train-R065-k0001-s60001",
+   "door": "Refrigerator065",
+   "sha": "1851809fd550288c",
+   "frame_step": 211
+  },
+  {
+   "row": 402,
+   "rollout_id": "train-R065-k0003-s60003",
+   "door": "Refrigerator065",
+   "sha": "5c66788b6686aaac",
+   "frame_step": 214
+  },
+  {
+   "row": 405,
+   "rollout_id": "train-R065-k0006-s60006",
+   "door": "Refrigerator065",
+   "sha": "c071e7b00a9f4e14",
+   "frame_step": 216
+  },
+  {
+   "row": 406,
+   "rollout_id": "train-R065-k0007-s60007",
+   "door": "Refrigerator065",
+   "sha": "e3effafb6d0c2f2b",
+   "frame_step": 177
+  },
+  {
+   "row": 407,
+   "rollout_id": "train-R065-k0008-s60008",
+   "door": "Refrigerator065",
+   "sha": "1f270b69473487ae",
+   "frame_step": 231
+  },
+  {
+   "row": 408,
+   "rollout_id": "train-R065-k0009-s60009",
+   "door": "Refrigerator065",
+   "sha": "8d82ff57e2174ae7",
+   "frame_step": 248
+  },
+  {
+   "row": 409,
+   "rollout_id": "train-R065-k0010-s60010",
+   "door": "Refrigerator065",
+   "sha": "de5655a2c509a9b6",
+   "frame_step": 202
+  },
+  {
+   "row": 410,
+   "rollout_id": "train-R065-k0011-s60011",
+   "door": "Refrigerator065",
+   "sha": "cd9f2098eecba96d",
+   "frame_step": 237
+  },
+  {
+   "row": 417,
+   "rollout_id": "train-R065-k0018-s60018",
+   "door": "Refrigerator065",
+   "sha": "3050914cbec10cc4",
+   "frame_step": 186
+  },
+  {
+   "row": 419,
+   "rollout_id": "train-R065-k0020-s60020",
+   "door": "Refrigerator065",
+   "sha": "c80ba1a6a9dd1aa8",
+   "frame_step": 246
+  },
+  {
+   "row": 420,
+   "rollout_id": "train-R065-k0021-s60021",
+   "door": "Refrigerator065",
+   "sha": "a22a2e00c3c61a3e",
+   "frame_step": 253
+  },
+  {
+   "row": 423,
+   "rollout_id": "train-R065-k0024-s60024",
+   "door": "Refrigerator065",
+   "sha": "821ee6a9c2ba252e",
+   "frame_step": 259
+  },
+  {
+   "row": 425,
+   "rollout_id": "train-R065-k0026-s60026",
+   "door": "Refrigerator065",
+   "sha": "c441137ac2dc99d5",
+   "frame_step": 221
+  },
+  {
+   "row": 427,
+   "rollout_id": "train-R065-k0028-s60028",
+   "door": "Refrigerator065",
+   "sha": "66ef1701e0ef8d4b",
+   "frame_step": 255
+  },
+  {
+   "row": 428,
+   "rollout_id": "train-R065-k0029-s60029",
+   "door": "Refrigerator065",
+   "sha": "b1232243b08ab45b",
+   "frame_step": 211
+  },
+  {
+   "row": 429,
+   "rollout_id": "train-R065-k0030-s60030",
+   "door": "Refrigerator065",
+   "sha": "ccbbac28f9cee165",
+   "frame_step": 198
+  },
+  {
+   "row": 430,
+   "rollout_id": "train-R065-k0031-s60031",
+   "door": "Refrigerator065",
+   "sha": "67d2cc7f7ce7a962",
+   "frame_step": 220
+  },
+  {
+   "row": 437,
+   "rollout_id": "train-R065-k0038-s60038",
+   "door": "Refrigerator065",
+   "sha": "70be867d84a52613",
+   "frame_step": 184
+  },
+  {
+   "row": 445,
+   "rollout_id": "train-R065-k0046-s60046",
+   "door": "Refrigerator065",
+   "sha": "543323f5ed1c1587",
+   "frame_step": 234
+  },
+  {
+   "row": 449,
+   "rollout_id": "train-R065-k0050-s60050",
+   "door": "Refrigerator065",
+   "sha": "b9b1d1c81e8f1b9e",
+   "frame_step": 236
+  },
+  {
+   "row": 450,
+   "rollout_id": "train-R065-k0051-s60051",
+   "door": "Refrigerator065",
+   "sha": "51eb8bb2d665d1d2",
+   "frame_step": 211
+  },
+  {
+   "row": 460,
+   "rollout_id": "train-R065-k0061-s60061",
+   "door": "Refrigerator065",
+   "sha": "eb21abbef4c7ce01",
+   "frame_step": 232
+  },
+  {
+   "row": 462,
+   "rollout_id": "train-R065-k0063-s60063",
+   "door": "Refrigerator065",
+   "sha": "4737e7a969382af8",
+   "frame_step": 216
+  },
+  {
+   "row": 463,
+   "rollout_id": "train-R065-k0064-s60064",
+   "door": "Refrigerator065",
+   "sha": "033026204ad3419f",
+   "frame_step": 228
+  },
+  {
+   "row": 465,
+   "rollout_id": "train-R065-k0066-s60066",
+   "door": "Refrigerator065",
+   "sha": "aafbac498719f4b5",
+   "frame_step": 223
+  },
+  {
+   "row": 466,
+   "rollout_id": "train-R065-k0067-s60067",
+   "door": "Refrigerator065",
+   "sha": "5eccd14b6e499bb2",
+   "frame_step": 243
+  },
+  {
+   "row": 469,
+   "rollout_id": "train-R065-k0070-s60070",
+   "door": "Refrigerator065",
+   "sha": "96d0f71fcf8f1a0e",
+   "frame_step": 242
+  },
+  {
+   "row": 473,
+   "rollout_id": "train-R065-k0074-s60074",
+   "door": "Refrigerator065",
+   "sha": "5ccdbd0f2d1d2177",
+   "frame_step": 251
+  },
+  {
+   "row": 476,
+   "rollout_id": "train-R065-k0077-s60077",
+   "door": "Refrigerator065",
+   "sha": "0a71ae151d71259d",
+   "frame_step": 190
+  },
+  {
+   "row": 478,
+   "rollout_id": "train-R065-k0079-s60079",
+   "door": "Refrigerator065",
+   "sha": "adb14d5a8cf09bf9",
+   "frame_step": 169
+  },
+  {
+   "row": 480,
+   "rollout_id": "train-R065-k0081-s60081",
+   "door": "Refrigerator065",
+   "sha": "cc0edf1239abb3e4",
+   "frame_step": 208
+  },
+  {
+   "row": 481,
+   "rollout_id": "train-R065-k0082-s60082",
+   "door": "Refrigerator065",
+   "sha": "33e07d161058b4b6",
+   "frame_step": 199
+  },
+  {
+   "row": 482,
+   "rollout_id": "train-R065-k0083-s60083",
+   "door": "Refrigerator065",
+   "sha": "5417b472261e3604",
+   "frame_step": 219
+  },
+  {
+   "row": 483,
+   "rollout_id": "train-R065-k0084-s60084",
+   "door": "Refrigerator065",
+   "sha": "2675e2cb160dd73c",
+   "frame_step": 238
+  },
+  {
+   "row": 485,
+   "rollout_id": "train-R065-k0086-s60086",
+   "door": "Refrigerator065",
+   "sha": "45436f5dc619ecb7",
+   "frame_step": 207
+  },
+  {
+   "row": 492,
+   "rollout_id": "train-R065-k0093-s60093",
+   "door": "Refrigerator065",
+   "sha": "44ec6a2bfd7b22bb",
+   "frame_step": 247
+  },
+  {
+   "row": 494,
+   "rollout_id": "train-R065-k0095-s60095",
+   "door": "Refrigerator065",
+   "sha": "ce00ae1a3ad3338d",
+   "frame_step": 234
+  },
+  {
+   "row": 498,
+   "rollout_id": "train-R065-k0099-s60099",
+   "door": "Refrigerator065",
+   "sha": "2f9870e150d6386b",
+   "frame_step": 195
+  },
+  {
+   "row": 500,
+   "rollout_id": "train-R068-k0002-s80002",
+   "door": "Refrigerator068",
+   "sha": "891cff7aab4c3f69",
+   "frame_step": 178
+  },
+  {
+   "row": 502,
+   "rollout_id": "train-R068-k0004-s80004",
+   "door": "Refrigerator068",
+   "sha": "835b19806b53b515",
+   "frame_step": 193
+  },
+  {
+   "row": 504,
+   "rollout_id": "train-R068-k0006-s80006",
+   "door": "Refrigerator068",
+   "sha": "a58961b9f30fa0e8",
+   "frame_step": 248
+  },
+  {
+   "row": 507,
+   "rollout_id": "train-R068-k0009-s80009",
+   "door": "Refrigerator068",
+   "sha": "88be059f05943a35",
+   "frame_step": 201
+  },
+  {
+   "row": 508,
+   "rollout_id": "train-R068-k0010-s80010",
+   "door": "Refrigerator068",
+   "sha": "21e86f576c401d0f",
+   "frame_step": 227
+  },
+  {
+   "row": 519,
+   "rollout_id": "train-R068-k0022-s80022",
+   "door": "Refrigerator068",
+   "sha": "8aebbae370997382",
+   "frame_step": 176
+  },
+  {
+   "row": 521,
+   "rollout_id": "train-R068-k0024-s80024",
+   "door": "Refrigerator068",
+   "sha": "9e9d79bd492403d4",
+   "frame_step": 236
+  },
+  {
+   "row": 522,
+   "rollout_id": "train-R068-k0025-s80025",
+   "door": "Refrigerator068",
+   "sha": "f3cdec7e04493cba",
+   "frame_step": 193
+  },
+  {
+   "row": 528,
+   "rollout_id": "train-R068-k0031-s80031",
+   "door": "Refrigerator068",
+   "sha": "9b21bd3ae7ed06df",
+   "frame_step": 186
+  },
+  {
+   "row": 532,
+   "rollout_id": "train-R068-k0035-s80035",
+   "door": "Refrigerator068",
+   "sha": "3d1d8d75bf586e22",
+   "frame_step": 239
+  },
+  {
+   "row": 534,
+   "rollout_id": "train-R068-k0037-s80037",
+   "door": "Refrigerator068",
+   "sha": "3b182e7e8c308cea",
+   "frame_step": 231
+  },
+  {
+   "row": 536,
+   "rollout_id": "train-R068-k0039-s80039",
+   "door": "Refrigerator068",
+   "sha": "a0497acc6c049314",
+   "frame_step": 210
+  },
+  {
+   "row": 537,
+   "rollout_id": "train-R068-k0040-s80040",
+   "door": "Refrigerator068",
+   "sha": "1e0341580b9bb6e2",
+   "frame_step": 191
+  },
+  {
+   "row": 539,
+   "rollout_id": "train-R068-k0042-s80042",
+   "door": "Refrigerator068",
+   "sha": "b4078289f229bdd4",
+   "frame_step": 225
+  },
+  {
+   "row": 540,
+   "rollout_id": "train-R068-k0043-s80043",
+   "door": "Refrigerator068",
+   "sha": "5620cb474ce82e73",
+   "frame_step": 177
+  },
+  {
+   "row": 544,
+   "rollout_id": "train-R068-k0047-s80047",
+   "door": "Refrigerator068",
+   "sha": "61cb04df24e34658",
+   "frame_step": 242
+  },
+  {
+   "row": 549,
+   "rollout_id": "train-R068-k0052-s80052",
+   "door": "Refrigerator068",
+   "sha": "d26059b98f509af6",
+   "frame_step": 228
+  },
+  {
+   "row": 551,
+   "rollout_id": "train-R068-k0054-s80054",
+   "door": "Refrigerator068",
+   "sha": "5cb75d04e14dd1d5",
+   "frame_step": 182
+  },
+  {
+   "row": 552,
+   "rollout_id": "train-R068-k0055-s80055",
+   "door": "Refrigerator068",
+   "sha": "ccf38ca5426adc44",
+   "frame_step": 199
+  },
+  {
+   "row": 553,
+   "rollout_id": "train-R068-k0056-s80056",
+   "door": "Refrigerator068",
+   "sha": "07fe2e1fac18d340",
+   "frame_step": 238
+  },
+  {
+   "row": 555,
+   "rollout_id": "train-R068-k0058-s80058",
+   "door": "Refrigerator068",
+   "sha": "0d8bf908201e6fc9",
+   "frame_step": 239
+  },
+  {
+   "row": 556,
+   "rollout_id": "train-R068-k0059-s80059",
+   "door": "Refrigerator068",
+   "sha": "26d47fdae2ad69eb",
+   "frame_step": 214
+  },
+  {
+   "row": 561,
+   "rollout_id": "train-R068-k0064-s80064",
+   "door": "Refrigerator068",
+   "sha": "2ee08f19ad19f8c0",
+   "frame_step": 193
+  },
+  {
+   "row": 576,
+   "rollout_id": "train-R068-k0079-s80079",
+   "door": "Refrigerator068",
+   "sha": "889aada19630f73c",
+   "frame_step": 224
+  },
+  {
+   "row": 577,
+   "rollout_id": "train-R068-k0081-s80081",
+   "door": "Refrigerator068",
+   "sha": "0f02e1f73dd6b91d",
+   "frame_step": 185
+  },
+  {
+   "row": 584,
+   "rollout_id": "train-R068-k0090-s80090",
+   "door": "Refrigerator068",
+   "sha": "567f3e1fc56da5d3",
+   "frame_step": 172
+  },
+  {
+   "row": 586,
+   "rollout_id": "train-R068-k0093-s80093",
+   "door": "Refrigerator068",
+   "sha": "c3de5557b1247fe8",
+   "frame_step": 193
+  },
+  {
+   "row": 587,
+   "rollout_id": "train-R068-k0094-s80094",
+   "door": "Refrigerator068",
+   "sha": "00ffc7519bd65c85",
+   "frame_step": 244
+  },
+  {
+   "row": 590,
+   "rollout_id": "train-R068-k0097-s80097",
+   "door": "Refrigerator068",
+   "sha": "9c62e8640c2cce91",
+   "frame_step": 259
+  },
+  {
+   "row": 593,
+   "rollout_id": "train-R077-k0000-s90000",
+   "door": "Refrigerator077",
+   "sha": "c7d83ff171b51ffa",
+   "frame_step": 216
+  },
+  {
+   "row": 595,
+   "rollout_id": "train-R077-k0002-s90002",
+   "door": "Refrigerator077",
+   "sha": "24b7cd697259309f",
+   "frame_step": 198
+  },
+  {
+   "row": 597,
+   "rollout_id": "train-R077-k0004-s90004",
+   "door": "Refrigerator077",
+   "sha": "f5deaa6dfdd6a950",
+   "frame_step": 245
+  },
+  {
+   "row": 605,
+   "rollout_id": "train-R077-k0012-s90012",
+   "door": "Refrigerator077",
+   "sha": "b9a67777d4a8cc5f",
+   "frame_step": 188
+  },
+  {
+   "row": 618,
+   "rollout_id": "train-R077-k0025-s90025",
+   "door": "Refrigerator077",
+   "sha": "bfec4d32facef4d1",
+   "frame_step": 222
+  },
+  {
+   "row": 620,
+   "rollout_id": "train-R077-k0027-s90027",
+   "door": "Refrigerator077",
+   "sha": "2d673d6cbf71f52c",
+   "frame_step": 237
+  },
+  {
+   "row": 622,
+   "rollout_id": "train-R077-k0029-s90029",
+   "door": "Refrigerator077",
+   "sha": "d024db03b6a76d1b",
+   "frame_step": 201
+  },
+  {
+   "row": 623,
+   "rollout_id": "train-R077-k0030-s90030",
+   "door": "Refrigerator077",
+   "sha": "5650946bbe067bff",
+   "frame_step": 184
+  },
+  {
+   "row": 626,
+   "rollout_id": "train-R077-k0033-s90033",
+   "door": "Refrigerator077",
+   "sha": "fe3c5e6b216ed5af",
+   "frame_step": 248
+  },
+  {
+   "row": 627,
+   "rollout_id": "train-R077-k0034-s90034",
+   "door": "Refrigerator077",
+   "sha": "35bc9aca499ac9af",
+   "frame_step": 198
+  },
+  {
+   "row": 628,
+   "rollout_id": "train-R077-k0035-s90035",
+   "door": "Refrigerator077",
+   "sha": "cacb3c816a920b3f",
+   "frame_step": 237
+  },
+  {
+   "row": 631,
+   "rollout_id": "train-R077-k0038-s90038",
+   "door": "Refrigerator077",
+   "sha": "7d7a28e6c0bb7954",
+   "frame_step": 231
+  },
+  {
+   "row": 632,
+   "rollout_id": "train-R077-k0039-s90039",
+   "door": "Refrigerator077",
+   "sha": "dd6b3246581f3f53",
+   "frame_step": 206
+  },
+  {
+   "row": 633,
+   "rollout_id": "train-R077-k0040-s90040",
+   "door": "Refrigerator077",
+   "sha": "af05af8bf2783aaf",
+   "frame_step": 217
+  },
+  {
+   "row": 637,
+   "rollout_id": "train-R077-k0044-s90044",
+   "door": "Refrigerator077",
+   "sha": "750e87aa966a1f31",
+   "frame_step": 254
+  },
+  {
+   "row": 641,
+   "rollout_id": "train-R077-k0048-s90048",
+   "door": "Refrigerator077",
+   "sha": "5b7f7a2c5aae37b3",
+   "frame_step": 206
+  },
+  {
+   "row": 642,
+   "rollout_id": "train-R077-k0049-s90049",
+   "door": "Refrigerator077",
+   "sha": "fc337eb7a43dce78",
+   "frame_step": 206
+  },
+  {
+   "row": 645,
+   "rollout_id": "train-R077-k0052-s90052",
+   "door": "Refrigerator077",
+   "sha": "2e201210e2a3da12",
+   "frame_step": 205
+  },
+  {
+   "row": 649,
+   "rollout_id": "train-R077-k0056-s90056",
+   "door": "Refrigerator077",
+   "sha": "e2d8bf6fdd1c4e62",
+   "frame_step": 187
+  },
+  {
+   "row": 651,
+   "rollout_id": "train-R077-k0058-s90058",
+   "door": "Refrigerator077",
+   "sha": "32ff92b4e412e277",
+   "frame_step": 176
+  },
+  {
+   "row": 652,
+   "rollout_id": "train-R077-k0059-s90059",
+   "door": "Refrigerator077",
+   "sha": "e1e66d691168cd8f",
+   "frame_step": 182
+  },
+  {
+   "row": 653,
+   "rollout_id": "train-R077-k0060-s90060",
+   "door": "Refrigerator077",
+   "sha": "c00f9ecacfb6e2a0",
+   "frame_step": 230
+  },
+  {
+   "row": 654,
+   "rollout_id": "train-R077-k0061-s90061",
+   "door": "Refrigerator077",
+   "sha": "32ffbeaf23a823a4",
+   "frame_step": 224
+  },
+  {
+   "row": 655,
+   "rollout_id": "train-R077-k0062-s90062",
+   "door": "Refrigerator077",
+   "sha": "1d459f433282cc99",
+   "frame_step": 181
+  },
+  {
+   "row": 659,
+   "rollout_id": "train-R077-k0066-s90066",
+   "door": "Refrigerator077",
+   "sha": "7b158abb73846259",
+   "frame_step": 234
+  },
+  {
+   "row": 660,
+   "rollout_id": "train-R077-k0067-s90067",
+   "door": "Refrigerator077",
+   "sha": "93adc4adf9bb12fe",
+   "frame_step": 192
+  },
+  {
+   "row": 661,
+   "rollout_id": "train-R077-k0068-s90068",
+   "door": "Refrigerator077",
+   "sha": "24c78b8c2241e06a",
+   "frame_step": 215
+  },
+  {
+   "row": 663,
+   "rollout_id": "train-R077-k0070-s90070",
+   "door": "Refrigerator077",
+   "sha": "dfe4b7f4226821ba",
+   "frame_step": 252
+  },
+  {
+   "row": 665,
+   "rollout_id": "train-R077-k0072-s90072",
+   "door": "Refrigerator077",
+   "sha": "48c542b8f5016c2f",
+   "frame_step": 223
+  },
+  {
+   "row": 668,
+   "rollout_id": "train-R077-k0075-s90075",
+   "door": "Refrigerator077",
+   "sha": "c212402d92a003d9",
+   "frame_step": 255
+  },
+  {
+   "row": 672,
+   "rollout_id": "train-R077-k0079-s90079",
+   "door": "Refrigerator077",
+   "sha": "2059fe51313d1a0e",
+   "frame_step": 243
+  },
+  {
+   "row": 673,
+   "rollout_id": "train-R077-k0080-s90080",
+   "door": "Refrigerator077",
+   "sha": "9d8061ae90c63f16",
+   "frame_step": 204
+  },
+  {
+   "row": 675,
+   "rollout_id": "train-R077-k0082-s90082",
+   "door": "Refrigerator077",
+   "sha": "05866b75e114358a",
+   "frame_step": 214
+  },
+  {
+   "row": 678,
+   "rollout_id": "train-R077-k0085-s90085",
+   "door": "Refrigerator077",
+   "sha": "3d7f199418e0f440",
+   "frame_step": 182
+  },
+  {
+   "row": 682,
+   "rollout_id": "train-R077-k0089-s90089",
+   "door": "Refrigerator077",
+   "sha": "3770e29680d3fe0e",
+   "frame_step": 247
+  },
+  {
+   "row": 683,
+   "rollout_id": "train-R077-k0090-s90090",
+   "door": "Refrigerator077",
+   "sha": "17afa0345a8b4473",
+   "frame_step": 210
+  },
+  {
+   "row": 684,
+   "rollout_id": "train-R077-k0091-s90091",
+   "door": "Refrigerator077",
+   "sha": "a8974acc2c2c53b1",
+   "frame_step": 200
+  },
+  {
+   "row": 689,
+   "rollout_id": "train-R077-k0096-s90096",
+   "door": "Refrigerator077",
+   "sha": "a1a5b9d5977f803d",
+   "frame_step": 173
+  },
+  {
+   "row": 694,
+   "rollout_id": "train-R078-k0001-s100001",
+   "door": "Refrigerator078",
+   "sha": "d191eb254d72ea1c",
+   "frame_step": 183
+  },
+  {
+   "row": 695,
+   "rollout_id": "train-R078-k0002-s100002",
+   "door": "Refrigerator078",
+   "sha": "23a525e130d089b7",
+   "frame_step": 231
+  },
+  {
+   "row": 696,
+   "rollout_id": "train-R078-k0003-s100003",
+   "door": "Refrigerator078",
+   "sha": "5af0df3f9f5a9f44",
+   "frame_step": 203
+  },
+  {
+   "row": 700,
+   "rollout_id": "train-R078-k0007-s100007",
+   "door": "Refrigerator078",
+   "sha": "b60dc051b3eb0cc5",
+   "frame_step": 244
+  },
+  {
+   "row": 701,
+   "rollout_id": "train-R078-k0008-s100008",
+   "door": "Refrigerator078",
+   "sha": "fceb48b3a907a7ba",
+   "frame_step": 247
+  },
+  {
+   "row": 703,
+   "rollout_id": "train-R078-k0010-s100010",
+   "door": "Refrigerator078",
+   "sha": "0066b48a86bd3f0d",
+   "frame_step": 219
+  },
+  {
+   "row": 709,
+   "rollout_id": "train-R078-k0016-s100016",
+   "door": "Refrigerator078",
+   "sha": "f1af6b8739620c74",
+   "frame_step": 222
+  },
+  {
+   "row": 714,
+   "rollout_id": "train-R078-k0021-s100021",
+   "door": "Refrigerator078",
+   "sha": "636851c917295858",
+   "frame_step": 191
+  },
+  {
+   "row": 718,
+   "rollout_id": "train-R078-k0025-s100025",
+   "door": "Refrigerator078",
+   "sha": "cfd32836ccea3329",
+   "frame_step": 258
+  },
+  {
+   "row": 719,
+   "rollout_id": "train-R078-k0026-s100026",
+   "door": "Refrigerator078",
+   "sha": "a116cf3ea2ae0738",
+   "frame_step": 237
+  },
+  {
+   "row": 722,
+   "rollout_id": "train-R078-k0029-s100029",
+   "door": "Refrigerator078",
+   "sha": "d23df97019e94afd",
+   "frame_step": 225
+  },
+  {
+   "row": 727,
+   "rollout_id": "train-R078-k0034-s100034",
+   "door": "Refrigerator078",
+   "sha": "cf31336929c93469",
+   "frame_step": 257
+  },
+  {
+   "row": 729,
+   "rollout_id": "train-R078-k0036-s100036",
+   "door": "Refrigerator078",
+   "sha": "cfd19cdea29b3b65",
+   "frame_step": 177
+  },
+  {
+   "row": 731,
+   "rollout_id": "train-R078-k0038-s100038",
+   "door": "Refrigerator078",
+   "sha": "6d17973e27478dee",
+   "frame_step": 209
+  },
+  {
+   "row": 733,
+   "rollout_id": "train-R078-k0040-s100040",
+   "door": "Refrigerator078",
+   "sha": "412fa907655c8c94",
+   "frame_step": 224
+  },
+  {
+   "row": 737,
+   "rollout_id": "train-R078-k0044-s100044",
+   "door": "Refrigerator078",
+   "sha": "0132cf7c69f363e7",
+   "frame_step": 220
+  },
+  {
+   "row": 741,
+   "rollout_id": "train-R078-k0048-s100048",
+   "door": "Refrigerator078",
+   "sha": "62a75d66be752eef",
+   "frame_step": 258
+  },
+  {
+   "row": 743,
+   "rollout_id": "train-R078-k0050-s100050",
+   "door": "Refrigerator078",
+   "sha": "7996fa1fc9a832f2",
+   "frame_step": 222
+  },
+  {
+   "row": 749,
+   "rollout_id": "train-R078-k0056-s100056",
+   "door": "Refrigerator078",
+   "sha": "127c3d92fe5f353b",
+   "frame_step": 194
+  },
+  {
+   "row": 751,
+   "rollout_id": "train-R078-k0058-s100058",
+   "door": "Refrigerator078",
+   "sha": "931253f4802569c7",
+   "frame_step": 228
+  },
+  {
+   "row": 754,
+   "rollout_id": "train-R078-k0061-s100061",
+   "door": "Refrigerator078",
+   "sha": "fbd72d017223213e",
+   "frame_step": 172
+  },
+  {
+   "row": 757,
+   "rollout_id": "train-R078-k0064-s100064",
+   "door": "Refrigerator078",
+   "sha": "e550005729535437",
+   "frame_step": 237
+  },
+  {
+   "row": 759,
+   "rollout_id": "train-R078-k0066-s100066",
+   "door": "Refrigerator078",
+   "sha": "f22ce26345526714",
+   "frame_step": 188
+  },
+  {
+   "row": 760,
+   "rollout_id": "train-R078-k0067-s100067",
+   "door": "Refrigerator078",
+   "sha": "d94077e43cd97f3d",
+   "frame_step": 204
+  },
+  {
+   "row": 763,
+   "rollout_id": "train-R078-k0070-s100070",
+   "door": "Refrigerator078",
+   "sha": "7c49b300573fc5dc",
+   "frame_step": 174
+  },
+  {
+   "row": 764,
+   "rollout_id": "train-R078-k0071-s100071",
+   "door": "Refrigerator078",
+   "sha": "a6479ca6a0d37610",
+   "frame_step": 210
+  },
+  {
+   "row": 766,
+   "rollout_id": "train-R078-k0073-s100073",
+   "door": "Refrigerator078",
+   "sha": "fb017c03b28b90dd",
+   "frame_step": 177
+  },
+  {
+   "row": 770,
+   "rollout_id": "train-R078-k0077-s100077",
+   "door": "Refrigerator078",
+   "sha": "9072d757fa7adbc7",
+   "frame_step": 180
+  },
+  {
+   "row": 771,
+   "rollout_id": "train-R078-k0078-s100078",
+   "door": "Refrigerator078",
+   "sha": "db49d45716582db7",
+   "frame_step": 196
+  },
+  {
+   "row": 772,
+   "rollout_id": "train-R078-k0079-s100079",
+   "door": "Refrigerator078",
+   "sha": "b074fec08f0dff6f",
+   "frame_step": 179
+  },
+  {
+   "row": 775,
+   "rollout_id": "train-R078-k0082-s100082",
+   "door": "Refrigerator078",
+   "sha": "c9f799bd5fe688d6",
+   "frame_step": 174
+  },
+  {
+   "row": 779,
+   "rollout_id": "train-R078-k0086-s100086",
+   "door": "Refrigerator078",
+   "sha": "96b7b97c287c9587",
+   "frame_step": 208
+  },
+  {
+   "row": 782,
+   "rollout_id": "train-R078-k0089-s100089",
+   "door": "Refrigerator078",
+   "sha": "095f313204f9c381",
+   "frame_step": 241
+  },
+  {
+   "row": 784,
+   "rollout_id": "train-R078-k0091-s100091",
+   "door": "Refrigerator078",
+   "sha": "c7d38864e58a649c",
+   "frame_step": 218
+  },
+  {
+   "row": 793,
+   "rollout_id": "train-R079-k0000-s110000",
+   "door": "Refrigerator079",
+   "sha": "649d2b1f47a5d51a",
+   "frame_step": 251
+  },
+  {
+   "row": 794,
+   "rollout_id": "train-R079-k0001-s110001",
+   "door": "Refrigerator079",
+   "sha": "8e8407dd6deea053",
+   "frame_step": 174
+  },
+  {
+   "row": 797,
+   "rollout_id": "train-R079-k0004-s110004",
+   "door": "Refrigerator079",
+   "sha": "3cfbc46dda46cb81",
+   "frame_step": 208
+  },
+  {
+   "row": 806,
+   "rollout_id": "train-R079-k0013-s110013",
+   "door": "Refrigerator079",
+   "sha": "6f09dc1494e4b3e5",
+   "frame_step": 239
+  },
+  {
+   "row": 808,
+   "rollout_id": "train-R079-k0015-s110015",
+   "door": "Refrigerator079",
+   "sha": "9c4601099018b3a9",
+   "frame_step": 193
+  },
+  {
+   "row": 812,
+   "rollout_id": "train-R079-k0019-s110019",
+   "door": "Refrigerator079",
+   "sha": "f230082f02d2789f",
+   "frame_step": 206
+  },
+  {
+   "row": 818,
+   "rollout_id": "train-R079-k0025-s110025",
+   "door": "Refrigerator079",
+   "sha": "056333e5870c0dcf",
+   "frame_step": 214
+  },
+  {
+   "row": 822,
+   "rollout_id": "train-R079-k0029-s110029",
+   "door": "Refrigerator079",
+   "sha": "7fc5406e4d128eec",
+   "frame_step": 220
+  },
+  {
+   "row": 824,
+   "rollout_id": "train-R079-k0031-s110031",
+   "door": "Refrigerator079",
+   "sha": "fac9f11c9a1dbdc4",
+   "frame_step": 211
+  },
+  {
+   "row": 826,
+   "rollout_id": "train-R079-k0033-s110033",
+   "door": "Refrigerator079",
+   "sha": "f6c68573c0650f08",
+   "frame_step": 251
+  },
+  {
+   "row": 828,
+   "rollout_id": "train-R079-k0035-s110035",
+   "door": "Refrigerator079",
+   "sha": "b08f1774aa7d1dbd",
+   "frame_step": 221
+  },
+  {
+   "row": 829,
+   "rollout_id": "train-R079-k0036-s110036",
+   "door": "Refrigerator079",
+   "sha": "d23428aaddb7aa01",
+   "frame_step": 226
+  },
+  {
+   "row": 830,
+   "rollout_id": "train-R079-k0037-s110037",
+   "door": "Refrigerator079",
+   "sha": "2595a4f8debcb743",
+   "frame_step": 191
+  },
+  {
+   "row": 831,
+   "rollout_id": "train-R079-k0038-s110038",
+   "door": "Refrigerator079",
+   "sha": "f5832b3917e019c2",
+   "frame_step": 237
+  },
+  {
+   "row": 835,
+   "rollout_id": "train-R079-k0042-s110042",
+   "door": "Refrigerator079",
+   "sha": "0f5a36d4daaf85b1",
+   "frame_step": 232
+  },
+  {
+   "row": 837,
+   "rollout_id": "train-R079-k0044-s110044",
+   "door": "Refrigerator079",
+   "sha": "a4a1d2d395aae421",
+   "frame_step": 236
+  },
+  {
+   "row": 839,
+   "rollout_id": "train-R079-k0046-s110046",
+   "door": "Refrigerator079",
+   "sha": "588d5ca01de097d4",
+   "frame_step": 259
+  },
+  {
+   "row": 841,
+   "rollout_id": "train-R079-k0048-s110048",
+   "door": "Refrigerator079",
+   "sha": "f285f7b089d9d6a6",
+   "frame_step": 224
+  },
+  {
+   "row": 842,
+   "rollout_id": "train-R079-k0049-s110049",
+   "door": "Refrigerator079",
+   "sha": "dfc2adfa7e425d67",
+   "frame_step": 213
+  },
+  {
+   "row": 843,
+   "rollout_id": "train-R079-k0050-s110050",
+   "door": "Refrigerator079",
+   "sha": "0aac4e05644b6c99",
+   "frame_step": 217
+  },
+  {
+   "row": 852,
+   "rollout_id": "train-R079-k0059-s110059",
+   "door": "Refrigerator079",
+   "sha": "d794bce0f4b5acbc",
+   "frame_step": 208
+  },
+  {
+   "row": 853,
+   "rollout_id": "train-R079-k0060-s110060",
+   "door": "Refrigerator079",
+   "sha": "8eda35a0d75c9631",
+   "frame_step": 238
+  },
+  {
+   "row": 856,
+   "rollout_id": "train-R079-k0063-s110063",
+   "door": "Refrigerator079",
+   "sha": "367885b7c9598399",
+   "frame_step": 226
+  },
+  {
+   "row": 857,
+   "rollout_id": "train-R079-k0064-s110064",
+   "door": "Refrigerator079",
+   "sha": "bc1fea357c961122",
+   "frame_step": 210
+  },
+  {
+   "row": 858,
+   "rollout_id": "train-R079-k0065-s110065",
+   "door": "Refrigerator079",
+   "sha": "508f23c97e82e423",
+   "frame_step": 186
+  },
+  {
+   "row": 859,
+   "rollout_id": "train-R079-k0066-s110066",
+   "door": "Refrigerator079",
+   "sha": "fe6a512a168baf43",
+   "frame_step": 237
+  },
+  {
+   "row": 862,
+   "rollout_id": "train-R079-k0069-s110069",
+   "door": "Refrigerator079",
+   "sha": "91f66aa5cf212744",
+   "frame_step": 251
+  },
+  {
+   "row": 866,
+   "rollout_id": "train-R079-k0073-s110073",
+   "door": "Refrigerator079",
+   "sha": "a8fc2168bf075cea",
+   "frame_step": 248
+  },
+  {
+   "row": 870,
+   "rollout_id": "train-R079-k0077-s110077",
+   "door": "Refrigerator079",
+   "sha": "c899e4af7bb2e52b",
+   "frame_step": 252
+  },
+  {
+   "row": 873,
+   "rollout_id": "train-R079-k0080-s110080",
+   "door": "Refrigerator079",
+   "sha": "6198f747f9044e99",
+   "frame_step": 257
+  },
+  {
+   "row": 877,
+   "rollout_id": "train-R079-k0084-s110084",
+   "door": "Refrigerator079",
+   "sha": "7eb1330f11ceabf3",
+   "frame_step": 179
+  },
+  {
+   "row": 879,
+   "rollout_id": "train-R079-k0086-s110086",
+   "door": "Refrigerator079",
+   "sha": "8bf8eccf1dd726a0",
+   "frame_step": 242
+  },
+  {
+   "row": 881,
+   "rollout_id": "train-R079-k0088-s110088",
+   "door": "Refrigerator079",
+   "sha": "4ba8a5d504545fa0",
+   "frame_step": 258
+  },
+  {
+   "row": 886,
+   "rollout_id": "train-R079-k0093-s110093",
+   "door": "Refrigerator079",
+   "sha": "aa938fbd6df73e6a",
+   "frame_step": 216
+  },
+  {
+   "row": 889,
+   "rollout_id": "train-R079-k0096-s110096",
+   "door": "Refrigerator079",
+   "sha": "2b378250df7fbceb",
+   "frame_step": 212
+  },
+  {
+   "row": 890,
+   "rollout_id": "train-R079-k0097-s110097",
+   "door": "Refrigerator079",
+   "sha": "33edf8131e4f08fc",
+   "frame_step": 245
+  },
+  {
+   "row": 892,
+   "rollout_id": "train-R079-k0099-s110099",
+   "door": "Refrigerator079",
+   "sha": "28ba9b445ea1c61c",
+   "frame_step": 204
+  },
+  {
+   "row": 894,
+   "rollout_id": "train-R082-k0001-s120001",
+   "door": "Refrigerator082",
+   "sha": "830dff4c673861d6",
+   "frame_step": 191
+  },
+  {
+   "row": 896,
+   "rollout_id": "train-R082-k0003-s120003",
+   "door": "Refrigerator082",
+   "sha": "484a4ba4777ca60a",
+   "frame_step": 212
+  },
+  {
+   "row": 898,
+   "rollout_id": "train-R082-k0005-s120005",
+   "door": "Refrigerator082",
+   "sha": "7c82a6a436c39d76",
+   "frame_step": 180
+  },
+  {
+   "row": 899,
+   "rollout_id": "train-R082-k0006-s120006",
+   "door": "Refrigerator082",
+   "sha": "619e728a9ac1ff05",
+   "frame_step": 239
+  },
+  {
+   "row": 900,
+   "rollout_id": "train-R082-k0007-s120007",
+   "door": "Refrigerator082",
+   "sha": "49572b2c842b0997",
+   "frame_step": 252
+  },
+  {
+   "row": 903,
+   "rollout_id": "train-R082-k0010-s120010",
+   "door": "Refrigerator082",
+   "sha": "b4bb1f476aebd44c",
+   "frame_step": 169
+  },
+  {
+   "row": 904,
+   "rollout_id": "train-R082-k0011-s120011",
+   "door": "Refrigerator082",
+   "sha": "0d1c24bbaaf625a8",
+   "frame_step": 192
+  },
+  {
+   "row": 911,
+   "rollout_id": "train-R082-k0018-s120018",
+   "door": "Refrigerator082",
+   "sha": "9edf124316d15fc0",
+   "frame_step": 259
+  },
+  {
+   "row": 912,
+   "rollout_id": "train-R082-k0019-s120019",
+   "door": "Refrigerator082",
+   "sha": "b466649d9837965c",
+   "frame_step": 190
+  },
+  {
+   "row": 915,
+   "rollout_id": "train-R082-k0022-s120022",
+   "door": "Refrigerator082",
+   "sha": "59506159676d9d28",
+   "frame_step": 233
+  },
+  {
+   "row": 918,
+   "rollout_id": "train-R082-k0025-s120025",
+   "door": "Refrigerator082",
+   "sha": "fb93056937457e9f",
+   "frame_step": 175
+  },
+  {
+   "row": 919,
+   "rollout_id": "train-R082-k0026-s120026",
+   "door": "Refrigerator082",
+   "sha": "e4970a505578a80a",
+   "frame_step": 212
+  },
+  {
+   "row": 923,
+   "rollout_id": "train-R082-k0030-s120030",
+   "door": "Refrigerator082",
+   "sha": "81d28e47df4641a7",
+   "frame_step": 169
+  },
+  {
+   "row": 924,
+   "rollout_id": "train-R082-k0031-s120031",
+   "door": "Refrigerator082",
+   "sha": "21bea575030799e7",
+   "frame_step": 248
+  },
+  {
+   "row": 925,
+   "rollout_id": "train-R082-k0032-s120032",
+   "door": "Refrigerator082",
+   "sha": "30d9f675928c45eb",
+   "frame_step": 196
+  },
+  {
+   "row": 928,
+   "rollout_id": "train-R082-k0035-s120035",
+   "door": "Refrigerator082",
+   "sha": "c4e4f4f3b0ba9a05",
+   "frame_step": 253
+  },
+  {
+   "row": 929,
+   "rollout_id": "train-R082-k0036-s120036",
+   "door": "Refrigerator082",
+   "sha": "3d085186465cbb59",
+   "frame_step": 196
+  },
+  {
+   "row": 930,
+   "rollout_id": "train-R082-k0037-s120037",
+   "door": "Refrigerator082",
+   "sha": "88e53e5290c1426c",
+   "frame_step": 225
+  },
+  {
+   "row": 933,
+   "rollout_id": "train-R082-k0040-s120040",
+   "door": "Refrigerator082",
+   "sha": "af1bdd5a1a77840a",
+   "frame_step": 236
+  },
+  {
+   "row": 939,
+   "rollout_id": "train-R082-k0046-s120046",
+   "door": "Refrigerator082",
+   "sha": "b94b6e55906703bb",
+   "frame_step": 235
+  },
+  {
+   "row": 948,
+   "rollout_id": "train-R082-k0055-s120055",
+   "door": "Refrigerator082",
+   "sha": "06dbee0d23186f82",
+   "frame_step": 189
+  },
+  {
+   "row": 949,
+   "rollout_id": "train-R082-k0056-s120056",
+   "door": "Refrigerator082",
+   "sha": "339daf63b3dc6f4f",
+   "frame_step": 239
+  },
+  {
+   "row": 953,
+   "rollout_id": "train-R082-k0060-s120060",
+   "door": "Refrigerator082",
+   "sha": "ba785ddb08b8c1fa",
+   "frame_step": 189
+  },
+  {
+   "row": 961,
+   "rollout_id": "train-R082-k0068-s120068",
+   "door": "Refrigerator082",
+   "sha": "71b0955d8072f758",
+   "frame_step": 218
+  },
+  {
+   "row": 965,
+   "rollout_id": "train-R082-k0072-s120072",
+   "door": "Refrigerator082",
+   "sha": "aa93fdaf9b846153",
+   "frame_step": 235
+  },
+  {
+   "row": 967,
+   "rollout_id": "train-R082-k0074-s120074",
+   "door": "Refrigerator082",
+   "sha": "ac876a5e8ec06b3b",
+   "frame_step": 186
+  },
+  {
+   "row": 968,
+   "rollout_id": "train-R082-k0075-s120075",
+   "door": "Refrigerator082",
+   "sha": "cc19e7c7005ea9a8",
+   "frame_step": 188
+  },
+  {
+   "row": 970,
+   "rollout_id": "train-R082-k0077-s120077",
+   "door": "Refrigerator082",
+   "sha": "85b144fc5be1d604",
+   "frame_step": 192
+  },
+  {
+   "row": 971,
+   "rollout_id": "train-R082-k0078-s120078",
+   "door": "Refrigerator082",
+   "sha": "0efe67b7b2af6bcd",
+   "frame_step": 178
+  },
+  {
+   "row": 972,
+   "rollout_id": "train-R082-k0079-s120079",
+   "door": "Refrigerator082",
+   "sha": "9c08b50f78e73920",
+   "frame_step": 235
+  },
+  {
+   "row": 974,
+   "rollout_id": "train-R082-k0081-s120081",
+   "door": "Refrigerator082",
+   "sha": "54c573703ad4303c",
+   "frame_step": 245
+  },
+  {
+   "row": 979,
+   "rollout_id": "train-R082-k0086-s120086",
+   "door": "Refrigerator082",
+   "sha": "ff6722a4b0499ef9",
+   "frame_step": 230
+  },
+  {
+   "row": 980,
+   "rollout_id": "train-R082-k0087-s120087",
+   "door": "Refrigerator082",
+   "sha": "f68a992935984088",
+   "frame_step": 235
+  },
+  {
+   "row": 983,
+   "rollout_id": "train-R082-k0090-s120090",
+   "door": "Refrigerator082",
+   "sha": "67bb7886e0f987fe",
+   "frame_step": 189
+  },
+  {
+   "row": 984,
+   "rollout_id": "train-R082-k0091-s120091",
+   "door": "Refrigerator082",
+   "sha": "45c8588293d61f37",
+   "frame_step": 237
+  },
+  {
+   "row": 986,
+   "rollout_id": "train-R082-k0093-s120093",
+   "door": "Refrigerator082",
+   "sha": "0e6f41da84f1c7c4",
+   "frame_step": 206
+  },
+  {
+   "row": 988,
+   "rollout_id": "train-R082-k0095-s120095",
+   "door": "Refrigerator082",
+   "sha": "068401ae715a3cbd",
+   "frame_step": 175
+  },
+  {
+   "row": 989,
+   "rollout_id": "train-R082-k0096-s120096",
+   "door": "Refrigerator082",
+   "sha": "d2624b9c3b413725",
+   "frame_step": 224
+  },
+  {
+   "row": 992,
+   "rollout_id": "train-R082-k0099-s120099",
+   "door": "Refrigerator082",
+   "sha": "007bb70c153a7eba",
+   "frame_step": 189
+  },
+  {
+   "row": 993,
+   "rollout_id": "train-R083-k0000-s130000",
+   "door": "Refrigerator083",
+   "sha": "8d99510fed5e5286",
+   "frame_step": 224
+  },
+  {
+   "row": 1001,
+   "rollout_id": "train-R083-k0008-s130008",
+   "door": "Refrigerator083",
+   "sha": "a496418e6ce9add1",
+   "frame_step": 207
+  },
+  {
+   "row": 1003,
+   "rollout_id": "train-R083-k0010-s130010",
+   "door": "Refrigerator083",
+   "sha": "27c18aaaf24a93d6",
+   "frame_step": 253
+  },
+  {
+   "row": 1006,
+   "rollout_id": "train-R083-k0013-s130013",
+   "door": "Refrigerator083",
+   "sha": "d2f15611d127b1cd",
+   "frame_step": 180
+  },
+  {
+   "row": 1013,
+   "rollout_id": "train-R083-k0020-s130020",
+   "door": "Refrigerator083",
+   "sha": "32488f8f31823d1c",
+   "frame_step": 221
+  },
+  {
+   "row": 1019,
+   "rollout_id": "train-R083-k0026-s130026",
+   "door": "Refrigerator083",
+   "sha": "9908945c91f7caec",
+   "frame_step": 176
+  },
+  {
+   "row": 1022,
+   "rollout_id": "train-R083-k0029-s130029",
+   "door": "Refrigerator083",
+   "sha": "48a04922b7a8725b",
+   "frame_step": 199
+  },
+  {
+   "row": 1025,
+   "rollout_id": "train-R083-k0032-s130032",
+   "door": "Refrigerator083",
+   "sha": "adc6a89d0e44535d",
+   "frame_step": 236
+  },
+  {
+   "row": 1026,
+   "rollout_id": "train-R083-k0033-s130033",
+   "door": "Refrigerator083",
+   "sha": "cfcd04bb67c292cd",
+   "frame_step": 177
+  },
+  {
+   "row": 1031,
+   "rollout_id": "train-R083-k0038-s130038",
+   "door": "Refrigerator083",
+   "sha": "9bbf072edb6da6f7",
+   "frame_step": 177
+  },
+  {
+   "row": 1034,
+   "rollout_id": "train-R083-k0041-s130041",
+   "door": "Refrigerator083",
+   "sha": "0475e3fb8048a689",
+   "frame_step": 255
+  },
+  {
+   "row": 1035,
+   "rollout_id": "train-R083-k0042-s130042",
+   "door": "Refrigerator083",
+   "sha": "3757836827fff125",
+   "frame_step": 259
+  },
+  {
+   "row": 1041,
+   "rollout_id": "train-R083-k0048-s130048",
+   "door": "Refrigerator083",
+   "sha": "aa10c029942e4e4a",
+   "frame_step": 253
+  },
+  {
+   "row": 1043,
+   "rollout_id": "train-R083-k0050-s130050",
+   "door": "Refrigerator083",
+   "sha": "f69ec66b275ea25a",
+   "frame_step": 204
+  },
+  {
+   "row": 1048,
+   "rollout_id": "train-R083-k0055-s130055",
+   "door": "Refrigerator083",
+   "sha": "bfff14c65fa2a798",
+   "frame_step": 181
+  },
+  {
+   "row": 1051,
+   "rollout_id": "train-R083-k0058-s130058",
+   "door": "Refrigerator083",
+   "sha": "d4e4bbf0e2edcf82",
+   "frame_step": 175
+  },
+  {
+   "row": 1057,
+   "rollout_id": "train-R083-k0064-s130064",
+   "door": "Refrigerator083",
+   "sha": "9b1059f402713a35",
+   "frame_step": 230
+  },
+  {
+   "row": 1059,
+   "rollout_id": "train-R083-k0066-s130066",
+   "door": "Refrigerator083",
+   "sha": "8f9a17874c3d0062",
+   "frame_step": 259
+  },
+  {
+   "row": 1062,
+   "rollout_id": "train-R083-k0069-s130069",
+   "door": "Refrigerator083",
+   "sha": "b02542893ac55438",
+   "frame_step": 186
+  },
+  {
+   "row": 1064,
+   "rollout_id": "train-R083-k0071-s130071",
+   "door": "Refrigerator083",
+   "sha": "fa39f721a6525fca",
+   "frame_step": 252
+  },
+  {
+   "row": 1065,
+   "rollout_id": "train-R083-k0072-s130072",
+   "door": "Refrigerator083",
+   "sha": "e51e60fb31964ba2",
+   "frame_step": 194
+  },
+  {
+   "row": 1066,
+   "rollout_id": "train-R083-k0073-s130073",
+   "door": "Refrigerator083",
+   "sha": "7fc44cb24c36fb79",
+   "frame_step": 248
+  },
+  {
+   "row": 1070,
+   "rollout_id": "train-R083-k0077-s130077",
+   "door": "Refrigerator083",
+   "sha": "d2631546e2b7de35",
+   "frame_step": 235
+  },
+  {
+   "row": 1073,
+   "rollout_id": "train-R083-k0080-s130080",
+   "door": "Refrigerator083",
+   "sha": "5017e9368a368135",
+   "frame_step": 216
+  },
+  {
+   "row": 1074,
+   "rollout_id": "train-R083-k0081-s130081",
+   "door": "Refrigerator083",
+   "sha": "9672f30dde6eb34d",
+   "frame_step": 172
+  },
+  {
+   "row": 1076,
+   "rollout_id": "train-R083-k0083-s130083",
+   "door": "Refrigerator083",
+   "sha": "d9c5690302a99de2",
+   "frame_step": 187
+  },
+  {
+   "row": 1083,
+   "rollout_id": "train-R083-k0090-s130090",
+   "door": "Refrigerator083",
+   "sha": "6c266edb8e045c98",
+   "frame_step": 173
+  },
+  {
+   "row": 1084,
+   "rollout_id": "train-R083-k0091-s130091",
+   "door": "Refrigerator083",
+   "sha": "2b8bd065751ad564",
+   "frame_step": 184
+  },
+  {
+   "row": 1085,
+   "rollout_id": "train-R083-k0092-s130092",
+   "door": "Refrigerator083",
+   "sha": "48433135c2c52f6f",
+   "frame_step": 169
+  },
+  {
+   "row": 1101,
+   "rollout_id": "train-R084-k0008-s140008",
+   "door": "Refrigerator084",
+   "sha": "9501f0b19cf5c310",
+   "frame_step": 217
+  },
+  {
+   "row": 1103,
+   "rollout_id": "train-R084-k0010-s140010",
+   "door": "Refrigerator084",
+   "sha": "d2fc2cde0b40e7ad",
+   "frame_step": 254
+  },
+  {
+   "row": 1104,
+   "rollout_id": "train-R084-k0011-s140011",
+   "door": "Refrigerator084",
+   "sha": "a09dd623638ff551",
+   "frame_step": 187
+  },
+  {
+   "row": 1105,
+   "rollout_id": "train-R084-k0012-s140012",
+   "door": "Refrigerator084",
+   "sha": "bcf09c5b09a537b4",
+   "frame_step": 246
+  },
+  {
+   "row": 1106,
+   "rollout_id": "train-R084-k0013-s140013",
+   "door": "Refrigerator084",
+   "sha": "a58f11e87d2e72bc",
+   "frame_step": 201
+  },
+  {
+   "row": 1108,
+   "rollout_id": "train-R084-k0015-s140015",
+   "door": "Refrigerator084",
+   "sha": "db2f401dcd9cbce4",
+   "frame_step": 177
+  },
+  {
+   "row": 1109,
+   "rollout_id": "train-R084-k0016-s140016",
+   "door": "Refrigerator084",
+   "sha": "22e585bfa15bf47e",
+   "frame_step": 204
+  },
+  {
+   "row": 1111,
+   "rollout_id": "train-R084-k0018-s140018",
+   "door": "Refrigerator084",
+   "sha": "facb1eddd3096eb2",
+   "frame_step": 243
+  },
+  {
+   "row": 1115,
+   "rollout_id": "train-R084-k0022-s140022",
+   "door": "Refrigerator084",
+   "sha": "22032b7132f1ba8f",
+   "frame_step": 259
+  },
+  {
+   "row": 1116,
+   "rollout_id": "train-R084-k0023-s140023",
+   "door": "Refrigerator084",
+   "sha": "1d5e2754c246eae6",
+   "frame_step": 173
+  },
+  {
+   "row": 1117,
+   "rollout_id": "train-R084-k0024-s140024",
+   "door": "Refrigerator084",
+   "sha": "cf267a0c6a7ded97",
+   "frame_step": 259
+  },
+  {
+   "row": 1120,
+   "rollout_id": "train-R084-k0027-s140027",
+   "door": "Refrigerator084",
+   "sha": "ffb5b46c9ee7f37e",
+   "frame_step": 181
+  },
+  {
+   "row": 1122,
+   "rollout_id": "train-R084-k0029-s140029",
+   "door": "Refrigerator084",
+   "sha": "1244be0a3070befc",
+   "frame_step": 192
+  },
+  {
+   "row": 1127,
+   "rollout_id": "train-R084-k0034-s140034",
+   "door": "Refrigerator084",
+   "sha": "fa41e272e90adea1",
+   "frame_step": 248
+  },
+  {
+   "row": 1128,
+   "rollout_id": "train-R084-k0035-s140035",
+   "door": "Refrigerator084",
+   "sha": "de529ea09aec29c8",
+   "frame_step": 259
+  },
+  {
+   "row": 1129,
+   "rollout_id": "train-R084-k0036-s140036",
+   "door": "Refrigerator084",
+   "sha": "d462c986ea5823ae",
+   "frame_step": 180
+  },
+  {
+   "row": 1131,
+   "rollout_id": "train-R084-k0038-s140038",
+   "door": "Refrigerator084",
+   "sha": "9f15c3693e515a0b",
+   "frame_step": 193
+  },
+  {
+   "row": 1135,
+   "rollout_id": "train-R084-k0042-s140042",
+   "door": "Refrigerator084",
+   "sha": "0d4765ce4e1775cd",
+   "frame_step": 240
+  },
+  {
+   "row": 1136,
+   "rollout_id": "train-R084-k0043-s140043",
+   "door": "Refrigerator084",
+   "sha": "f8595e17f60cf65b",
+   "frame_step": 217
+  },
+  {
+   "row": 1138,
+   "rollout_id": "train-R084-k0045-s140045",
+   "door": "Refrigerator084",
+   "sha": "f4ed5a8de51b7762",
+   "frame_step": 185
+  },
+  {
+   "row": 1139,
+   "rollout_id": "train-R084-k0046-s140046",
+   "door": "Refrigerator084",
+   "sha": "b1104d256e18b5e2",
+   "frame_step": 210
+  },
+  {
+   "row": 1140,
+   "rollout_id": "train-R084-k0047-s140047",
+   "door": "Refrigerator084",
+   "sha": "861193687d911799",
+   "frame_step": 215
+  },
+  {
+   "row": 1147,
+   "rollout_id": "train-R084-k0054-s140054",
+   "door": "Refrigerator084",
+   "sha": "fde9d69ba5a89ebc",
+   "frame_step": 173
+  },
+  {
+   "row": 1149,
+   "rollout_id": "train-R084-k0056-s140056",
+   "door": "Refrigerator084",
+   "sha": "1fb165a6905ba7f5",
+   "frame_step": 184
+  },
+  {
+   "row": 1150,
+   "rollout_id": "train-R084-k0057-s140057",
+   "door": "Refrigerator084",
+   "sha": "d59a95252891c6a6",
+   "frame_step": 240
+  },
+  {
+   "row": 1152,
+   "rollout_id": "train-R084-k0059-s140059",
+   "door": "Refrigerator084",
+   "sha": "88b9e052178127de",
+   "frame_step": 170
+  },
+  {
+   "row": 1154,
+   "rollout_id": "train-R084-k0061-s140061",
+   "door": "Refrigerator084",
+   "sha": "320eb90e51c557e6",
+   "frame_step": 195
+  },
+  {
+   "row": 1156,
+   "rollout_id": "train-R084-k0063-s140063",
+   "door": "Refrigerator084",
+   "sha": "cbd06675c5c36227",
+   "frame_step": 228
+  },
+  {
+   "row": 1157,
+   "rollout_id": "train-R084-k0064-s140064",
+   "door": "Refrigerator084",
+   "sha": "6e63e29f8c68375b",
+   "frame_step": 203
+  },
+  {
+   "row": 1160,
+   "rollout_id": "train-R084-k0067-s140067",
+   "door": "Refrigerator084",
+   "sha": "50d7ecb745775ee8",
+   "frame_step": 221
+  },
+  {
+   "row": 1161,
+   "rollout_id": "train-R084-k0068-s140068",
+   "door": "Refrigerator084",
+   "sha": "da29739bf4cc5ddc",
+   "frame_step": 207
+  },
+  {
+   "row": 1164,
+   "rollout_id": "train-R084-k0071-s140071",
+   "door": "Refrigerator084",
+   "sha": "dcd998860f9f74cf",
+   "frame_step": 253
+  },
+  {
+   "row": 1167,
+   "rollout_id": "train-R084-k0074-s140074",
+   "door": "Refrigerator084",
+   "sha": "ba0b7e30ce3ec586",
+   "frame_step": 237
+  },
+  {
+   "row": 1173,
+   "rollout_id": "train-R084-k0080-s140080",
+   "door": "Refrigerator084",
+   "sha": "9be5299158dc5baf",
+   "frame_step": 207
+  },
+  {
+   "row": 1176,
+   "rollout_id": "train-R084-k0083-s140083",
+   "door": "Refrigerator084",
+   "sha": "e7708f9dff333763",
+   "frame_step": 255
+  },
+  {
+   "row": 1178,
+   "rollout_id": "train-R084-k0085-s140085",
+   "door": "Refrigerator084",
+   "sha": "9df4ea295f8d8948",
+   "frame_step": 248
+  },
+  {
+   "row": 1180,
+   "rollout_id": "train-R084-k0087-s140087",
+   "door": "Refrigerator084",
+   "sha": "3ac04186cfad39e7",
+   "frame_step": 201
+  },
+  {
+   "row": 1182,
+   "rollout_id": "train-R084-k0089-s140089",
+   "door": "Refrigerator084",
+   "sha": "1b7345b26da0a7df",
+   "frame_step": 253
+  },
+  {
+   "row": 1184,
+   "rollout_id": "train-R084-k0091-s140091",
+   "door": "Refrigerator084",
+   "sha": "78e54088e311f398",
+   "frame_step": 226
+  },
+  {
+   "row": 1185,
+   "rollout_id": "train-R084-k0092-s140092",
+   "door": "Refrigerator084",
+   "sha": "16193377417d6fc2",
+   "frame_step": 212
+  },
+  {
+   "row": 1196,
+   "rollout_id": "train-R086-k0003-s150003",
+   "door": "Refrigerator086",
+   "sha": "5c5e792c2b999a65",
+   "frame_step": 224
+  },
+  {
+   "row": 1198,
+   "rollout_id": "train-R086-k0005-s150005",
+   "door": "Refrigerator086",
+   "sha": "5d8473aed0543ea7",
+   "frame_step": 256
+  },
+  {
+   "row": 1200,
+   "rollout_id": "train-R086-k0007-s150007",
+   "door": "Refrigerator086",
+   "sha": "a6aff661a406589e",
+   "frame_step": 202
+  },
+  {
+   "row": 1203,
+   "rollout_id": "train-R086-k0010-s150010",
+   "door": "Refrigerator086",
+   "sha": "98ab7b44b2078d50",
+   "frame_step": 199
+  },
+  {
+   "row": 1206,
+   "rollout_id": "train-R086-k0013-s150013",
+   "door": "Refrigerator086",
+   "sha": "5d3be5c07f6beea0",
+   "frame_step": 178
+  },
+  {
+   "row": 1207,
+   "rollout_id": "train-R086-k0014-s150014",
+   "door": "Refrigerator086",
+   "sha": "694642e55e688288",
+   "frame_step": 171
+  },
+  {
+   "row": 1209,
+   "rollout_id": "train-R086-k0016-s150016",
+   "door": "Refrigerator086",
+   "sha": "bc1702b1ab26ed8b",
+   "frame_step": 258
+  },
+  {
+   "row": 1215,
+   "rollout_id": "train-R086-k0022-s150022",
+   "door": "Refrigerator086",
+   "sha": "99bd58df2ab77d7e",
+   "frame_step": 171
+  },
+  {
+   "row": 1220,
+   "rollout_id": "train-R086-k0027-s150027",
+   "door": "Refrigerator086",
+   "sha": "e2109967d2a35d32",
+   "frame_step": 180
+  },
+  {
+   "row": 1221,
+   "rollout_id": "train-R086-k0028-s150028",
+   "door": "Refrigerator086",
+   "sha": "4357ffc7fc2daf5c",
+   "frame_step": 247
+  },
+  {
+   "row": 1222,
+   "rollout_id": "train-R086-k0029-s150029",
+   "door": "Refrigerator086",
+   "sha": "17272a2494581fd6",
+   "frame_step": 182
+  },
+  {
+   "row": 1223,
+   "rollout_id": "train-R086-k0030-s150030",
+   "door": "Refrigerator086",
+   "sha": "421cdef460cac660",
+   "frame_step": 176
+  },
+  {
+   "row": 1224,
+   "rollout_id": "train-R086-k0031-s150031",
+   "door": "Refrigerator086",
+   "sha": "954b540dff4c8944",
+   "frame_step": 249
+  },
+  {
+   "row": 1225,
+   "rollout_id": "train-R086-k0032-s150032",
+   "door": "Refrigerator086",
+   "sha": "0fdc01d8ec710e97",
+   "frame_step": 189
+  },
+  {
+   "row": 1231,
+   "rollout_id": "train-R086-k0038-s150038",
+   "door": "Refrigerator086",
+   "sha": "88f4bdb839b8f689",
+   "frame_step": 210
+  },
+  {
+   "row": 1234,
+   "rollout_id": "train-R086-k0041-s150041",
+   "door": "Refrigerator086",
+   "sha": "398076658e28adde",
+   "frame_step": 208
+  },
+  {
+   "row": 1235,
+   "rollout_id": "train-R086-k0042-s150042",
+   "door": "Refrigerator086",
+   "sha": "1c7f6ffce4904532",
+   "frame_step": 248
+  },
+  {
+   "row": 1236,
+   "rollout_id": "train-R086-k0043-s150043",
+   "door": "Refrigerator086",
+   "sha": "9b7ef6edd4936286",
+   "frame_step": 179
+  },
+  {
+   "row": 1238,
+   "rollout_id": "train-R086-k0045-s150045",
+   "door": "Refrigerator086",
+   "sha": "204b249043615227",
+   "frame_step": 246
+  },
+  {
+   "row": 1239,
+   "rollout_id": "train-R086-k0046-s150046",
+   "door": "Refrigerator086",
+   "sha": "9836d4c7c470d0b1",
+   "frame_step": 209
+  },
+  {
+   "row": 1252,
+   "rollout_id": "train-R086-k0059-s150059",
+   "door": "Refrigerator086",
+   "sha": "dc685cb28a3a2b61",
+   "frame_step": 221
+  },
+  {
+   "row": 1253,
+   "rollout_id": "train-R086-k0060-s150060",
+   "door": "Refrigerator086",
+   "sha": "f3bd281ae0881d71",
+   "frame_step": 251
+  },
+  {
+   "row": 1254,
+   "rollout_id": "train-R086-k0061-s150061",
+   "door": "Refrigerator086",
+   "sha": "cf16a6e68db8394d",
+   "frame_step": 207
+  },
+  {
+   "row": 1255,
+   "rollout_id": "train-R086-k0062-s150062",
+   "door": "Refrigerator086",
+   "sha": "9a287789be21d0d3",
+   "frame_step": 249
+  },
+  {
+   "row": 1257,
+   "rollout_id": "train-R086-k0064-s150064",
+   "door": "Refrigerator086",
+   "sha": "d4c901771d7519da",
+   "frame_step": 180
+  },
+  {
+   "row": 1259,
+   "rollout_id": "train-R086-k0066-s150066",
+   "door": "Refrigerator086",
+   "sha": "0728a15e39a12998",
+   "frame_step": 202
+  },
+  {
+   "row": 1263,
+   "rollout_id": "train-R086-k0070-s150070",
+   "door": "Refrigerator086",
+   "sha": "e19fe4b4505899d3",
+   "frame_step": 189
+  },
+  {
+   "row": 1265,
+   "rollout_id": "train-R086-k0072-s150072",
+   "door": "Refrigerator086",
+   "sha": "1bdbdd931fa7b295",
+   "frame_step": 256
+  },
+  {
+   "row": 1267,
+   "rollout_id": "train-R086-k0074-s150074",
+   "door": "Refrigerator086",
+   "sha": "eb485674c925ed23",
+   "frame_step": 222
+  },
+  {
+   "row": 1268,
+   "rollout_id": "train-R086-k0075-s150075",
+   "door": "Refrigerator086",
+   "sha": "fb5f7caf17c7ba80",
+   "frame_step": 206
+  },
+  {
+   "row": 1278,
+   "rollout_id": "train-R086-k0085-s150085",
+   "door": "Refrigerator086",
+   "sha": "39e399a1f6cf394e",
+   "frame_step": 241
+  },
+  {
+   "row": 1279,
+   "rollout_id": "train-R086-k0086-s150086",
+   "door": "Refrigerator086",
+   "sha": "c0fedc56213fa333",
+   "frame_step": 201
+  },
+  {
+   "row": 1280,
+   "rollout_id": "train-R086-k0087-s150087",
+   "door": "Refrigerator086",
+   "sha": "142ddafd75173316",
+   "frame_step": 205
+  },
+  {
+   "row": 1282,
+   "rollout_id": "train-R086-k0089-s150089",
+   "door": "Refrigerator086",
+   "sha": "5d200bc9b4b6308a",
+   "frame_step": 239
+  },
+  {
+   "row": 1288,
+   "rollout_id": "train-R086-k0095-s150095",
+   "door": "Refrigerator086",
+   "sha": "e52b83034edff952",
+   "frame_step": 223
+  },
+  {
+   "row": 1290,
+   "rollout_id": "train-R086-k0097-s150097",
+   "door": "Refrigerator086",
+   "sha": "a09df364d8138f0e",
+   "frame_step": 193
+  },
+  {
+   "row": 1291,
+   "rollout_id": "train-R086-k0098-s150098",
+   "door": "Refrigerator086",
+   "sha": "29bd552042106d0f",
+   "frame_step": 184
+  },
+  {
+   "row": 1292,
+   "rollout_id": "train-R086-k0099-s150099",
+   "door": "Refrigerator086",
+   "sha": "aa9b783c50a72746",
+   "frame_step": 253
+  },
+  {
+   "row": 1293,
+   "rollout_id": "train-R087-k0000-s160000",
+   "door": "Refrigerator087",
+   "sha": "115bc52d68fdc35b",
+   "frame_step": 175
+  },
+  {
+   "row": 1294,
+   "rollout_id": "train-R087-k0001-s160001",
+   "door": "Refrigerator087",
+   "sha": "5a8a1350b9b4f104",
+   "frame_step": 201
+  },
+  {
+   "row": 1298,
+   "rollout_id": "train-R087-k0005-s160005",
+   "door": "Refrigerator087",
+   "sha": "aaf4b04b1926a01f",
+   "frame_step": 203
+  },
+  {
+   "row": 1301,
+   "rollout_id": "train-R087-k0008-s160008",
+   "door": "Refrigerator087",
+   "sha": "972d0e95a10943cb",
+   "frame_step": 185
+  },
+  {
+   "row": 1305,
+   "rollout_id": "train-R087-k0012-s160012",
+   "door": "Refrigerator087",
+   "sha": "d8d115ecccc0d20e",
+   "frame_step": 251
+  },
+  {
+   "row": 1309,
+   "rollout_id": "train-R087-k0016-s160016",
+   "door": "Refrigerator087",
+   "sha": "65977c87a923cb5a",
+   "frame_step": 237
+  },
+  {
+   "row": 1311,
+   "rollout_id": "train-R087-k0018-s160018",
+   "door": "Refrigerator087",
+   "sha": "e70ab8fc4672e086",
+   "frame_step": 254
+  },
+  {
+   "row": 1316,
+   "rollout_id": "train-R087-k0023-s160023",
+   "door": "Refrigerator087",
+   "sha": "d8ecea82ac62db71",
+   "frame_step": 244
+  },
+  {
+   "row": 1318,
+   "rollout_id": "train-R087-k0025-s160025",
+   "door": "Refrigerator087",
+   "sha": "0d4e731d01197457",
+   "frame_step": 232
+  },
+  {
+   "row": 1320,
+   "rollout_id": "train-R087-k0027-s160027",
+   "door": "Refrigerator087",
+   "sha": "4b8ff068b6a6dad7",
+   "frame_step": 223
+  },
+  {
+   "row": 1323,
+   "rollout_id": "train-R087-k0030-s160030",
+   "door": "Refrigerator087",
+   "sha": "9f29995778ee8533",
+   "frame_step": 182
+  },
+  {
+   "row": 1324,
+   "rollout_id": "train-R087-k0031-s160031",
+   "door": "Refrigerator087",
+   "sha": "7698dcc2a7df6bed",
+   "frame_step": 204
+  },
+  {
+   "row": 1329,
+   "rollout_id": "train-R087-k0036-s160036",
+   "door": "Refrigerator087",
+   "sha": "5d6dce2103a074bd",
+   "frame_step": 242
+  },
+  {
+   "row": 1331,
+   "rollout_id": "train-R087-k0038-s160038",
+   "door": "Refrigerator087",
+   "sha": "26473390caaa6564",
+   "frame_step": 214
+  },
+  {
+   "row": 1335,
+   "rollout_id": "train-R087-k0042-s160042",
+   "door": "Refrigerator087",
+   "sha": "0f0d66a21f8630eb",
+   "frame_step": 216
+  },
+  {
+   "row": 1337,
+   "rollout_id": "train-R087-k0044-s160044",
+   "door": "Refrigerator087",
+   "sha": "03eab20f154cc9f4",
+   "frame_step": 221
+  },
+  {
+   "row": 1339,
+   "rollout_id": "train-R087-k0046-s160046",
+   "door": "Refrigerator087",
+   "sha": "dde0e6b5a6a3d37b",
+   "frame_step": 214
+  },
+  {
+   "row": 1340,
+   "rollout_id": "train-R087-k0047-s160047",
+   "door": "Refrigerator087",
+   "sha": "c1884cc42a552cb0",
+   "frame_step": 180
+  },
+  {
+   "row": 1341,
+   "rollout_id": "train-R087-k0048-s160048",
+   "door": "Refrigerator087",
+   "sha": "357215c9fec543e8",
+   "frame_step": 254
+  },
+  {
+   "row": 1347,
+   "rollout_id": "train-R087-k0054-s160054",
+   "door": "Refrigerator087",
+   "sha": "1ba4bb847120c165",
+   "frame_step": 219
+  },
+  {
+   "row": 1349,
+   "rollout_id": "train-R087-k0056-s160056",
+   "door": "Refrigerator087",
+   "sha": "9a1a23e4b1725010",
+   "frame_step": 202
+  },
+  {
+   "row": 1353,
+   "rollout_id": "train-R087-k0060-s160060",
+   "door": "Refrigerator087",
+   "sha": "349e8099f29c2ee2",
+   "frame_step": 191
+  },
+  {
+   "row": 1357,
+   "rollout_id": "train-R087-k0064-s160064",
+   "door": "Refrigerator087",
+   "sha": "20f2ba202fc22e3f",
+   "frame_step": 218
+  },
+  {
+   "row": 1361,
+   "rollout_id": "train-R087-k0068-s160068",
+   "door": "Refrigerator087",
+   "sha": "fc3a06454ddb71ad",
+   "frame_step": 184
+  },
+  {
+   "row": 1363,
+   "rollout_id": "train-R087-k0070-s160070",
+   "door": "Refrigerator087",
+   "sha": "5c0619fe2fa1985e",
+   "frame_step": 224
+  },
+  {
+   "row": 1364,
+   "rollout_id": "train-R087-k0071-s160071",
+   "door": "Refrigerator087",
+   "sha": "ad1ea5e73d766d45",
+   "frame_step": 193
+  },
+  {
+   "row": 1366,
+   "rollout_id": "train-R087-k0073-s160073",
+   "door": "Refrigerator087",
+   "sha": "740d8de484ef27c6",
+   "frame_step": 237
+  },
+  {
+   "row": 1367,
+   "rollout_id": "train-R087-k0074-s160074",
+   "door": "Refrigerator087",
+   "sha": "84ae876c2778f6ce",
+   "frame_step": 226
+  },
+  {
+   "row": 1368,
+   "rollout_id": "train-R087-k0075-s160075",
+   "door": "Refrigerator087",
+   "sha": "d473cca18560df39",
+   "frame_step": 227
+  },
+  {
+   "row": 1369,
+   "rollout_id": "train-R087-k0076-s160076",
+   "door": "Refrigerator087",
+   "sha": "a6cbd16832ff5e5f",
+   "frame_step": 187
+  },
+  {
+   "row": 1370,
+   "rollout_id": "train-R087-k0077-s160077",
+   "door": "Refrigerator087",
+   "sha": "19585f8b2dfbd72e",
+   "frame_step": 236
+  },
+  {
+   "row": 1375,
+   "rollout_id": "train-R087-k0082-s160082",
+   "door": "Refrigerator087",
+   "sha": "c61161adb4fdd23e",
+   "frame_step": 175
+  },
+  {
+   "row": 1382,
+   "rollout_id": "train-R087-k0089-s160089",
+   "door": "Refrigerator087",
+   "sha": "2a37d979b7347002",
+   "frame_step": 232
+  },
+  {
+   "row": 1383,
+   "rollout_id": "train-R087-k0090-s160090",
+   "door": "Refrigerator087",
+   "sha": "2f5db3f8c579fe49",
+   "frame_step": 221
+  },
+  {
+   "row": 1385,
+   "rollout_id": "train-R087-k0092-s160092",
+   "door": "Refrigerator087",
+   "sha": "771dd365d7cf6342",
+   "frame_step": 199
+  },
+  {
+   "row": 1386,
+   "rollout_id": "train-R087-k0093-s160093",
+   "door": "Refrigerator087",
+   "sha": "cfda2fd90bc6ea7d",
+   "frame_step": 192
+  },
+  {
+   "row": 1387,
+   "rollout_id": "train-R087-k0094-s160094",
+   "door": "Refrigerator087",
+   "sha": "6005084f31420599",
+   "frame_step": 183
+  },
+  {
+   "row": 1389,
+   "rollout_id": "train-R087-k0096-s160096",
+   "door": "Refrigerator087",
+   "sha": "b13b834c1b75be60",
+   "frame_step": 257
+  }
+ ],
+ "pairs": [
+  {
+   "a": 965,
+   "b": 992,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 1135,
+   "b": 1101,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 892,
+   "b": 839,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 733,
+   "b": 754,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 1019,
+   "b": 1043,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 473,
+   "b": 429,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 1363,
+   "b": 1323,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 665,
+   "b": 673,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 1234,
+   "b": 1236,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 587,
+   "b": 556,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 898,
+   "b": 971,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 419,
+   "b": 402,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 1291,
+   "b": 1292,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 69,
+   "b": 10,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 1161,
+   "b": 1104,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 719,
+   "b": 743,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 81,
+   "b": 28,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 741,
+   "b": 772,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 984,
+   "b": 970,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 407,
+   "b": 449,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 263,
+   "b": 294,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 862,
+   "b": 857,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 106,
+   "b": 168,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 881,
+   "b": 841,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 853,
+   "b": 812,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 1150,
+   "b": 1135,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 94,
+   "b": 1,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 682,
+   "b": 684,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 68,
+   "b": 35,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 1161,
+   "b": 1150,
+   "bin": "<0.05",
+   "same_door": true
+  },
+  {
+   "a": 1059,
+   "b": 1164,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 983,
+   "b": 1375,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 232,
+   "b": 628,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 1367,
+   "b": 1263,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 145,
+   "b": 1225,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 383,
+   "b": 1043,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 34,
+   "b": 1131,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 1200,
+   "b": 1035,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 577,
+   "b": 1316,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 147,
+   "b": 586,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 410,
+   "b": 918,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 1182,
+   "b": 539,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 1013,
+   "b": 319,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 287,
+   "b": 1387,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 352,
+   "b": 425,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 1324,
+   "b": 522,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 65,
+   "b": 912,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 923,
+   "b": 532,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 695,
+   "b": 1198,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 1361,
+   "b": 915,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 555,
+   "b": 842,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 74,
+   "b": 355,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 1222,
+   "b": 896,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 703,
+   "b": 1311,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 980,
+   "b": 478,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 1022,
+   "b": 1255,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 324,
+   "b": 904,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 923,
+   "b": 1149,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 544,
+   "b": 469,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 147,
+   "b": 1157,
+   "bin": "<0.05",
+   "same_door": false
+  },
+  {
+   "a": 300,
+   "b": 341,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 1073,
+   "b": 1041,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 290,
+   "b": 280,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 899,
+   "b": 898,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 156,
+   "b": 170,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 632,
+   "b": 597,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 1206,
+   "b": 1259,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 793,
+   "b": 826,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 408,
+   "b": 399,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 1111,
+   "b": 1122,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 346,
+   "b": 300,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 889,
+   "b": 808,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 1064,
+   "b": 1048,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 879,
+   "b": 839,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 69,
+   "b": 84,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 445,
+   "b": 481,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 822,
+   "b": 793,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 98,
+   "b": 93,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 1324,
+   "b": 1337,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 763,
+   "b": 766,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 1196,
+   "b": 1267,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 1259,
+   "b": 1221,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 255,
+   "b": 269,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 180,
+   "b": 154,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 1084,
+   "b": 1083,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 1117,
+   "b": 1185,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 332,
+   "b": 336,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 348,
+   "b": 379,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 194,
+   "b": 198,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 314,
+   "b": 332,
+   "bin": "0.05-0.10",
+   "same_door": true
+  },
+  {
+   "a": 223,
+   "b": 78,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 760,
+   "b": 1209,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 1196,
+   "b": 660,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 979,
+   "b": 703,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 972,
+   "b": 466,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 536,
+   "b": 933,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 1268,
+   "b": 886,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 654,
+   "b": 482,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 465,
+   "b": 1184,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 1138,
+   "b": 1070,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 188,
+   "b": 1301,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 106,
+   "b": 1366,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 829,
+   "b": 1160,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 652,
+   "b": 237,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 918,
+   "b": 147,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 1349,
+   "b": 1253,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 622,
+   "b": 1062,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 924,
+   "b": 1006,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 714,
+   "b": 577,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 633,
+   "b": 481,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 427,
+   "b": 759,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 1279,
+   "b": 306,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 627,
+   "b": 1001,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 1025,
+   "b": 429,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 35,
+   "b": 700,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 126,
+   "b": 1109,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 552,
+   "b": 327,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 668,
+   "b": 948,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 1173,
+   "b": 587,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 663,
+   "b": 1257,
+   "bin": "0.05-0.10",
+   "same_door": false
+  },
+  {
+   "a": 1178,
+   "b": 1139,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 939,
+   "b": 911,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 1239,
+   "b": 1280,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 953,
+   "b": 968,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 368,
+   "b": 322,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 1136,
+   "b": 1156,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 107,
+   "b": 151,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 428,
+   "b": 476,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 709,
+   "b": 749,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 659,
+   "b": 593,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 38,
+   "b": 77,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 1318,
+   "b": 1364,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 696,
+   "b": 700,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 1103,
+   "b": 1154,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 642,
+   "b": 661,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 824,
+   "b": 822,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 649,
+   "b": 689,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 214,
+   "b": 218,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 718,
+   "b": 701,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 1041,
+   "b": 1065,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 653,
+   "b": 675,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 92,
+   "b": 69,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 1278,
+   "b": 1207,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 576,
+   "b": 507,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 1385,
+   "b": 1366,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 1357,
+   "b": 1309,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 1176,
+   "b": 1115,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 1347,
+   "b": 1382,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 770,
+   "b": 731,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 903,
+   "b": 986,
+   "bin": "0.10-0.20",
+   "same_door": true
+  },
+  {
+   "a": 463,
+   "b": 1288,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 1235,
+   "b": 417,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 1066,
+   "b": 727,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 88,
+   "b": 683,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 1305,
+   "b": 27,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 228,
+   "b": 696,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 727,
+   "b": 212,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 843,
+   "b": 83,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 377,
+   "b": 561,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 480,
+   "b": 1318,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 912,
+   "b": 1236,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 655,
+   "b": 251,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 751,
+   "b": 967,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 507,
+   "b": 287,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 590,
+   "b": 1031,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 540,
+   "b": 989,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 124,
+   "b": 419,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 196,
+   "b": 528,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 881,
+   "b": 428,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 637,
+   "b": 483,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 771,
+   "b": 1085,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 1265,
+   "b": 737,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 537,
+   "b": 949,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 251,
+   "b": 1074,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 437,
+   "b": 177,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 86,
+   "b": 632,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 775,
+   "b": 1357,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 1025,
+   "b": 622,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 1105,
+   "b": 641,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 1263,
+   "b": 1386,
+   "bin": "0.10-0.20",
+   "same_door": false
+  },
+  {
+   "a": 797,
+   "b": 794,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 261,
+   "b": 279,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 770,
+   "b": 784,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 69,
+   "b": 94,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 350,
+   "b": 373,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 504,
+   "b": 528,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 1120,
+   "b": 1129,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 1026,
+   "b": 1076,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 684,
+   "b": 678,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 12,
+   "b": 20,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 1331,
+   "b": 1329,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 492,
+   "b": 420,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 536,
+   "b": 519,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 1254,
+   "b": 1224,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 208,
+   "b": 265,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 348,
+   "b": 312,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 392,
+   "b": 345,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 626,
+   "b": 618,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 220,
+   "b": 263,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 397,
+   "b": 300,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 1220,
+   "b": 1282,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 632,
+   "b": 605,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 1340,
+   "b": 1341,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 334,
+   "b": 382,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 595,
+   "b": 649,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 1203,
+   "b": 1252,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 552,
+   "b": 553,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 852,
+   "b": 873,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 1140,
+   "b": 1167,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 119,
+   "b": 170,
+   "bin": "0.20-0.40",
+   "same_door": true
+  },
+  {
+   "a": 1293,
+   "b": 672,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 1115,
+   "b": 782,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 1164,
+   "b": 249,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 1051,
+   "b": 890,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 124,
+   "b": 1238,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 508,
+   "b": 1215,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 279,
+   "b": 835,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 1335,
+   "b": 108,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 197,
+   "b": 1368,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 72,
+   "b": 1176,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 73,
+   "b": 837,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 858,
+   "b": 500,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 779,
+   "b": 152,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 114,
+   "b": 718,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 450,
+   "b": 620,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 1316,
+   "b": 236,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 169,
+   "b": 62,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 89,
+   "b": 743,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 298,
+   "b": 1116,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 1180,
+   "b": 1294,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 1223,
+   "b": 694,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 988,
+   "b": 180,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 247,
+   "b": 373,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 375,
+   "b": 483,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 928,
+   "b": 551,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 1164,
+   "b": 144,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 397,
+   "b": 1022,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 584,
+   "b": 17,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 551,
+   "b": 213,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 406,
+   "b": 939,
+   "bin": "0.20-0.40",
+   "same_door": false
+  },
+  {
+   "a": 631,
+   "b": 623,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 793,
+   "b": 828,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 409,
+   "b": 498,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 729,
+   "b": 757,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 507,
+   "b": 521,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 915,
+   "b": 929,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 806,
+   "b": 831,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 549,
+   "b": 552,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 395,
+   "b": 386,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 1127,
+   "b": 1152,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 1057,
+   "b": 993,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 50,
+   "b": 90,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 894,
+   "b": 974,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 494,
+   "b": 423,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 877,
+   "b": 818,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 1108,
+   "b": 1176,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 859,
+   "b": 839,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 1290,
+   "b": 1203,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 1389,
+   "b": 1369,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 824,
+   "b": 841,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 703,
+   "b": 722,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 930,
+   "b": 925,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 534,
+   "b": 586,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 430,
+   "b": 428,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 460,
+   "b": 492,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 856,
+   "b": 870,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 1106,
+   "b": 1128,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 251,
+   "b": 225,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 1035,
+   "b": 1003,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 528,
+   "b": 502,
+   "bin": ">=0.40",
+   "same_door": true
+  },
+  {
+   "a": 1382,
+   "b": 1161,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 207,
+   "b": 400,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 899,
+   "b": 335,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 918,
+   "b": 1152,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 1291,
+   "b": 287,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 368,
+   "b": 51,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 1353,
+   "b": 858,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 919,
+   "b": 236,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 1320,
+   "b": 651,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 462,
+   "b": 104,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 351,
+   "b": 84,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 139,
+   "b": 764,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 866,
+   "b": 645,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 961,
+   "b": 34,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 718,
+   "b": 1254,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 409,
+   "b": 1048,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 382,
+   "b": 1298,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 1383,
+   "b": 276,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 1200,
+   "b": 1389,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 145,
+   "b": 1198,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 1231,
+   "b": 1339,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 405,
+   "b": 971,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 485,
+   "b": 349,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 900,
+   "b": 3,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 986,
+   "b": 641,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 466,
+   "b": 830,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 409,
+   "b": 57,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 153,
+   "b": 1370,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 1147,
+   "b": 492,
+   "bin": ">=0.40",
+   "same_door": false
+  },
+  {
+   "a": 253,
+   "b": 1034,
+   "bin": ">=0.40",
+   "same_door": false
+  }
+ ],
+ "absolute": [
+  1,
+  3,
+  10,
+  12,
+  17,
+  20,
+  27,
+  28,
+  34,
+  35,
+  38,
+  50,
+  51,
+  57,
+  62,
+  65,
+  68,
+  69,
+  72,
+  73,
+  74,
+  77,
+  78,
+  81,
+  83,
+  84,
+  86,
+  88,
+  89,
+  90,
+  92,
+  93,
+  94,
+  98,
+  104,
+  106,
+  107,
+  108,
+  114,
+  119,
+  124,
+  126,
+  139,
+  144,
+  145,
+  147,
+  151,
+  152,
+  153,
+  154,
+  156,
+  168,
+  169,
+  170,
+  177,
+  180,
+  188,
+  194,
+  196,
+  197,
+  198,
+  207,
+  208,
+  212,
+  213,
+  214,
+  218,
+  220,
+  223,
+  225,
+  228,
+  232,
+  236,
+  237,
+  247,
+  249,
+  251,
+  253,
+  255,
+  261,
+  263,
+  265,
+  269,
+  276,
+  279,
+  280,
+  287,
+  290,
+  294,
+  298,
+  300,
+  306,
+  312,
+  314,
+  319,
+  322,
+  324,
+  327,
+  332,
+  334,
+  335,
+  336,
+  341,
+  345,
+  346,
+  348,
+  349,
+  350,
+  351,
+  352,
+  355,
+  368,
+  373,
+  375,
+  377,
+  379,
+  382,
+  383,
+  386,
+  392,
+  395,
+  397,
+  399,
+  400,
+  402,
+  405,
+  406,
+  407,
+  408,
+  409,
+  410,
+  417,
+  419,
+  420,
+  423,
+  425,
+  427,
+  428,
+  429,
+  430,
+  437,
+  445,
+  449,
+  450,
+  460,
+  462,
+  463,
+  465,
+  466,
+  469,
+  473,
+  476,
+  478,
+  480,
+  481,
+  482,
+  483,
+  485,
+  492,
+  494,
+  498,
+  500,
+  502,
+  504,
+  507,
+  508,
+  519,
+  521,
+  522,
+  528,
+  532,
+  534,
+  536,
+  537,
+  539,
+  540,
+  544,
+  549,
+  551,
+  552,
+  553,
+  555,
+  556,
+  561,
+  576,
+  577,
+  584,
+  586,
+  587,
+  590,
+  593,
+  595,
+  597,
+  605,
+  618,
+  620,
+  622,
+  623,
+  626,
+  627,
+  628,
+  631,
+  632,
+  633,
+  637,
+  641,
+  642,
+  645,
+  649,
+  651,
+  652,
+  653,
+  654,
+  655,
+  659,
+  660,
+  661,
+  663,
+  665,
+  668,
+  672,
+  673,
+  675,
+  678,
+  682,
+  683,
+  684,
+  689,
+  694,
+  695,
+  696,
+  700,
+  701,
+  703,
+  709,
+  714,
+  718,
+  719,
+  722,
+  727,
+  729,
+  731,
+  733,
+  737,
+  741,
+  743,
+  749,
+  751,
+  754,
+  757,
+  759,
+  760,
+  763,
+  764,
+  766,
+  770,
+  771,
+  772,
+  775,
+  779,
+  782,
+  784,
+  793,
+  794,
+  797,
+  806,
+  808,
+  812,
+  818,
+  822,
+  824,
+  826,
+  828,
+  829,
+  830,
+  831,
+  835,
+  837,
+  839,
+  841,
+  842,
+  843,
+  852,
+  853,
+  856,
+  857,
+  858,
+  859,
+  862,
+  866,
+  870,
+  873,
+  877,
+  879,
+  881,
+  886,
+  889,
+  890,
+  892,
+  894,
+  896,
+  898,
+  899,
+  900,
+  903,
+  904,
+  911,
+  912,
+  915,
+  918,
+  919,
+  923,
+  924,
+  925,
+  928,
+  929,
+  930,
+  933,
+  939,
+  948,
+  949,
+  953,
+  961,
+  965,
+  967,
+  968,
+  970,
+  971,
+  972,
+  974,
+  979,
+  980,
+  983,
+  984,
+  986,
+  988,
+  989,
+  992,
+  993,
+  1001,
+  1003,
+  1006,
+  1013,
+  1019,
+  1022,
+  1025,
+  1026,
+  1031,
+  1034,
+  1035,
+  1041,
+  1043,
+  1048,
+  1051,
+  1057,
+  1059,
+  1062,
+  1064,
+  1065,
+  1066,
+  1070,
+  1073,
+  1074,
+  1076,
+  1083,
+  1084,
+  1085,
+  1101,
+  1103,
+  1104,
+  1105,
+  1106,
+  1108,
+  1109,
+  1111,
+  1115,
+  1116,
+  1117,
+  1120,
+  1122,
+  1127,
+  1128,
+  1129,
+  1131,
+  1135,
+  1136,
+  1138,
+  1139,
+  1140,
+  1147,
+  1149,
+  1150,
+  1152,
+  1154,
+  1156,
+  1157,
+  1160,
+  1161,
+  1164,
+  1167,
+  1173,
+  1176,
+  1178,
+  1180,
+  1182,
+  1184,
+  1185,
+  1196,
+  1198,
+  1200,
+  1203,
+  1206,
+  1207,
+  1209,
+  1215,
+  1220,
+  1221,
+  1222,
+  1223,
+  1224,
+  1225,
+  1231,
+  1234,
+  1235,
+  1236,
+  1238,
+  1239,
+  1252,
+  1253,
+  1254,
+  1255,
+  1257,
+  1259,
+  1263,
+  1265,
+  1267,
+  1268,
+  1278,
+  1279,
+  1280,
+  1282,
+  1288,
+  1290,
+  1291,
+  1292,
+  1293,
+  1294,
+  1298,
+  1301,
+  1305,
+  1309,
+  1311,
+  1316,
+  1318,
+  1320,
+  1323,
+  1324,
+  1329,
+  1331,
+  1335,
+  1337,
+  1339,
+  1340,
+  1341,
+  1347,
+  1349,
+  1353,
+  1357,
+  1361,
+  1363,
+  1364,
+  1366,
+  1367,
+  1368,
+  1369,
+  1370,
+  1375,
+  1382,
+  1383,
+  1385,
+  1386,
+  1387,
+  1389
+ ]
+}
