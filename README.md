@@ -1,0 +1,60 @@
+# Scale-controllable fridge-door opening from trajectories with weak visual labels (CS230 final project)
+
+A trajectory variational autoencoder with one latent dimension reserved for *how far the door is opened*.
+Given one demonstration ("anchor") and a requested openness, the model edits that latent, decodes a new end-effector trajectory, and a whole-body inverse-kinematics tracker executes it in RoboCasa/MuJoCo.
+Openness labels for training and for the request-to-latent lookup come either from the simulator (privileged reference) or from a vision-language model that looks at the final camera frame (weak labels). Images are never model inputs in the proposed method.
+
+All reported numbers are physical executions in simulation with the same tracker; failed executions count as failures.
+
+## Layout
+
+| path | content |
+|---|---|
+| `src/quantification_mit/` | library: model (`model_anchor.py`), trainer (`trainer_anchor.py`), scripted door opener and simulation helpers (`envs/robocasa/`) |
+| `scripts/robocasa/cs230/` | data generation, dataset build, training, physical evaluation, baselines, labelling |
+| `scripts/launchers/` | shell launchers that reproduce each experiment group |
+| `configs/robocasa/cs230/` | flat YAML configs: experiment definition, door split, one file per trained model (`final_v1/`) |
+| `data/cs230/cs230_v1/` | processed dataset (50 × 7 rows), normalisation statistics, label files, per-rollout records |
+| `analysis/` | aggregated results (`results_all.json`, `.md`), figure scripts, figures (`figs/`) |
+
+## Setup
+
+Python 3.10, PyTorch 2.7, MuJoCo, robosuite 1.5.2 (commit `5ce6643f`), RoboCasa 1.0.1 (commit `456174f`) with its kitchen assets downloaded. See `docs/setup-kikai.md`.
+
+```sh
+pip install -e .          # installs the library from src/
+```
+
+## Reproduce
+
+Run everything from the repository root.
+
+```sh
+# 1. data (already included; regenerates scripted rollouts and the processed files)
+bash scripts/launchers/pipeline_cs230_synthetic.sh
+# 2. train one model (5,000 epochs = 110,000 steps, about 40 minutes on one GPU)
+python scripts/robocasa/cs230/train_anchor_edit.py --config configs/robocasa/cs230/final_v1/nopair_visual_s42.yaml
+# 3. all models of the report, then physical evaluation
+bash scripts/launchers/cs230_final_v1.sh
+bash scripts/launchers/cs230_final_v1_eval.sh
+bash scripts/launchers/cs230_retrieval_baseline.sh
+# 4. tables and figures
+python analysis/aggregate_all.py > analysis/results_all.md
+python analysis/fig_main.py; python analysis/fig_sweep.py; python analysis/fig_dataset.py; python analysis/data_audit.py
+```
+
+`analysis/fig_curves.py` needs the training logs written by step 3 (`outputs/`), which are not stored here. Model checkpoints are not stored either; step 3 recreates them.
+
+Vision-language labels are included as files (`data/cs230/cs230_v1/visual_labels/`), so no API access is needed. To relabel, set `DASHSCOPE_API_KEY` in the environment and run `scripts/robocasa/cs230/vlm_label_full.py`.
+
+## Data
+
+- 16 refrigerator door models in one fixed kitchen: 14 for training, 1 unseen validation door, 1 unseen test door.
+- 1,393 training demonstrations (100 independent scripted rollouts per door, 7 discarded), 208 seen-door validation, 459 seen-door test, 33 on the unseen validation door.
+- Each row: 50 steps × 7 channels (position, rotation vector, gripper command) in the robot base frame.
+- Normalisation statistics are computed from training rows only.
+
+## Licenses and attribution
+
+Code in this repository: see `LICENSE` (to be added by the authors).
+The dataset is derived from RoboCasa assets (CC BY 4.0, https://github.com/robocasa/robocasa). RoboCasa and robosuite code are MIT licensed; MuJoCo is Apache 2.0.

@@ -1,0 +1,92 @@
+{
+ "levels11_train": {
+  "n": 1393,
+  "distinct_values": 11,
+  "mean_abs_error": 0.023584438487887383,
+  "error_sd": 0.02777569741010666,
+  "share_within_0_10": 1.0,
+  "pearson": 0.9968623674003708,
+  "spearman": 0.9927015949027825
+ },
+ "levels5_train": {
+  "n": 1393,
+  "distinct_values": 5,
+  "mean_abs_error": 0.061957553029060364,
+  "error_sd": 0.07188583165407181,
+  "share_within_0_10": 0.8190954773869347,
+  "pearson": 0.9841110820321958,
+  "spearman": 0.9774332473421128
+ },
+ "levels3_train": {
+  "n": 1393,
+  "distinct_values": 3,
+  "mean_abs_error": 0.10139773041009903,
+  "error_sd": 0.12226155400276184,
+  "share_within_0_10": 0.5606604450825556,
+  "pearson": 0.9608765995011255,
+  "spearman": 0.9426612347399353
+ },
+ "noise010_train": {
+  "n": 1393,
+  "distinct_values": 1188,
+  "mean_abs_error": 0.06772302091121674,
+  "error_sd": 0.08686034381389618,
+  "share_within_0_10": 0.7595118449389806,
+  "pearson": 0.9690690384695527,
+  "spearman": 0.9494811246240756
+ },
+ "noise020_train": {
+  "n": 1393,
+  "distinct_values": 1073,
+  "mean_abs_error": 0.12397277355194092,
+  "error_sd": 0.16234031319618225,
+  "share_within_0_10": 0.5132806891600862,
+  "pearson": 0.8924863155574717,
+  "spearman": 0.8716410831536019
+ },
+ "levels11_val_seen": {
+  "n": 208,
+  "distinct_values": 11,
+  "mean_abs_error": 0.0216994546353817,
+  "error_sd": 0.02665717899799347,
+  "share_within_0_10": 1.0,
+  "pearson": 0.9974849166317368,
+  "spearman": 0.9918423670360604
+ },
+ "levels5_val_seen": {
+  "n": 208,
+  "distinct_values": 5,
+  "mean_abs_error": 0.056601282209157944,
+  "error_sd": 0.06800077855587006,
+  "share_within_0_10": 0.8509615384615384,
+  "pearson": 0.9865946869371663,
+  "spearman": 0.9727063570512664
+ },
+ "levels3_val_seen": {
+  "n": 208,
+  "distinct_values": 3,
+  "mean_abs_error": 0.08756571263074875,
+  "error_sd": 0.11110763251781464,
+  "share_within_0_10": 0.6394230769230769,
+  "pearson": 0.96849930637685,
+  "spearman": 0.9410516387265452
+ },
+ "noise010_val_seen": {
+  "n": 208,
+  "distinct_values": 165,
+  "mean_abs_error": 0.06291476637125015,
+  "error_sd": 0.08613979816436768,
+  "share_within_0_10": 0.7980769230769231,
+  "pearson": 0.9725119581099668,
+  "spearman": 0.9530333589908098
+ },
+ "noise020_val_seen": {
+  "n": 208,
+  "distinct_values": 146,
+  "mean_abs_error": 0.11370893567800522,
+  "error_sd": 0.1580432802438736,
+  "share_within_0_10": 0.5817307692307693,
+  "pearson": 0.9070217332862598,
+  "spearman": 0.8876915374586306
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "train": {
+  "n": 1393,
+  "distinct_scores": 14,
+  "spearman": 0.9180925698773149,
+  "pearson": 0.9375653176193712,
+  "mean_abs_error": 0.08761248448169145,
+  "bias": 0.005868735212616406,
+  "share_within_0_10": 0.6812634601579325,
+  "raw_score_mean_abs_error": 0.2108227942376973
+ },
+ "val_seen": {
+  "n": 208,
+  "distinct_scores": 11,
+  "spearman": 0.9201283277342671,
+  "pearson": 0.9495648184680049,
+  "mean_abs_error": 0.08042155165570036,
+  "bias": 0.011639500740924492,
+  "share_within_0_10": 0.7307692307692307,
+  "raw_score_mean_abs_error": 0.18877856406539928
+ }
+}

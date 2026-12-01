@@ -1,0 +1,79 @@
+{
+ "exact": {
+  "mae": 0.0,
+  "spearman": 0.9999999999999999,
+  "n_distinct": 1379,
+  "tie_fraction_all_pairs": 0.00010830012129613586,
+  "order_acc_gap_ge_0p2": 1.0,
+  "order_acc_gap_0p05_to_0p2": 1.0,
+  "order_acc_same_door": 1.0,
+  "order_acc_cross_door": 1.0,
+  "largest_group_share": 0.010768126346015794
+ },
+ "levels11": {
+  "mae": 0.023584438952336882,
+  "spearman": 0.9927015949027825,
+  "n_distinct": 11,
+  "tie_fraction_all_pairs": 0.10926450809053477,
+  "order_acc_gap_ge_0p2": 1.0,
+  "order_acc_gap_0p05_to_0p2": 0.9138351820187938,
+  "order_acc_same_door": 0.9826913087917427,
+  "order_acc_cross_door": 0.9790264124902089,
+  "largest_group_share": 0.19095477386934673
+ },
+ "levels5": {
+  "mae": 0.0619575476782595,
+  "spearman": 0.9774332473421128,
+  "n_distinct": 5,
+  "tie_fraction_all_pairs": 0.20695121749964931,
+  "order_acc_gap_ge_0p2": 0.9933954670359325,
+  "order_acc_gap_0p05_to_0p2": 0.5580691832171512,
+  "order_acc_same_door": 0.8936009785358825,
+  "order_acc_cross_door": 0.8883595644848091,
+  "largest_group_share": 0.24910265613783203
+ },
+ "levels3": {
+  "mae": 0.10139772752499641,
+  "spearman": 0.9426612347399353,
+  "n_distinct": 3,
+  "tie_fraction_all_pairs": 0.3331332359663671,
+  "order_acc_gap_ge_0p2": 0.934292375873948,
+  "order_acc_gap_0p05_to_0p2": 0.18942814970698701,
+  "order_acc_same_door": 0.7652519227224744,
+  "order_acc_cross_door": 0.7544421693149678,
+  "largest_group_share": 0.34673366834170855
+ },
+ "noise010": {
+  "mae": 0.06772301399068939,
+  "spearman": 0.9494811246240756,
+  "n_distinct": 1188,
+  "tie_fraction_all_pairs": 0.010954815126535799,
+  "order_acc_gap_ge_0p2": 0.9932952348055649,
+  "order_acc_gap_0p05_to_0p2": 0.7745870294864113,
+  "order_acc_same_door": 0.9439185000251337,
+  "order_acc_cross_door": 0.9404680050472614,
+  "largest_group_share": 0.07681263460157932
+ },
+ "noise020": {
+  "mae": 0.1239727769172463,
+  "spearman": 0.8716410831536019,
+  "n_distinct": 1073,
+  "tie_fraction_all_pairs": 0.02657375547689185,
+  "order_acc_gap_ge_0p2": 0.9414366208476871,
+  "order_acc_gap_0p05_to_0p2": 0.6278613217979258,
+  "order_acc_same_door": 0.8717179671922387,
+  "order_acc_cross_door": 0.8656141464360643,
+  "largest_group_share": 0.11701363962670495
+ },
+ "visual": {
+  "mae": 0.08761248448169145,
+  "spearman": 0.9180925698773149,
+  "n_distinct": 14,
+  "tie_fraction_all_pairs": 0.17192592684275235,
+  "order_acc_gap_ge_0p2": 0.941680262269196,
+  "order_acc_gap_0p05_to_0p2": 0.4970698700805238,
+  "order_acc_same_door": 0.8399658182671201,
+  "order_acc_cross_door": 0.834388624016804,
+  "largest_group_share": 0.27351040918880115
+ }
+}

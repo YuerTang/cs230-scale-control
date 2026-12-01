@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fridge Door Dataset Report</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: companion to "Fridge Door Openness Eval" (same tokens/components). Claim and verdict first,
+   then cards, gates, coverage charts, per-door table, splits/seeds, V5 rows, training plan, limitations, files. */
+:root{
+  --bg:#f6f7f7; --surface:#ffffff; --sunk:#eef0f0; --line:#dcdfdf; --line-strong:#b9bebe;
+  --ink:#121515; --ink-2:#4d5454; --muted:#7f8686;
+  --accent:#8a5a14; --accent-ink:#ffffff; --accent-soft:#f3e8d6;
+  --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a;
+  --good:#0ca30c; --bad:#d03b3b; --good-ink:#0a6b0a; --bad-ink:#a52a2a; --warn-ink:#8a5a14;
+  --band:rgba(42,120,214,.08); --grid:#e6e8e8;
+  --f-display:"Barlow Semi Condensed","Arial Narrow",system-ui,sans-serif;
+  --f-body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  --r:6px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#111313; --surface:#191c1c; --sunk:#141616; --line:#2b3030; --line-strong:#3d4444;
+  --ink:#eef0ef; --ink-2:#bec4c3; --muted:#8a9191;
+  --accent:#d9a65a; --accent-ink:#171308; --accent-soft:#2a2216;
+  --s1:#3987e5; --s2:#d95926; --s3:#199e70;
+  --good-ink:#3fc23f; --bad-ink:#ef7a7a; --warn-ink:#d9a65a;
+  --band:rgba(57,135,229,.12); --grid:#252a2a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#111313; --surface:#191c1c; --sunk:#141616; --line:#2b3030; --line-strong:#3d4444;
+  --ink:#eef0ef; --ink-2:#bec4c3; --muted:#8a9191;
+  --accent:#d9a65a; --accent-ink:#171308; --accent-soft:#2a2216;
+  --s1:#3987e5; --s2:#d95926; --s3:#199e70;
+  --good-ink:#3fc23f; --bad-ink:#ef7a7a; --warn-ink:#d9a65a;
+  --band:rgba(57,135,229,.12); --grid:#252a2a; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.5 var(--f-body)}
+.wrap{max-width:1140px;margin:0 auto;padding-block:28px 64px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  display:flex;flex-direction:column;gap:26px}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;letter-spacing:.005em}
+h1{font-size:clamp(28px,4.2vw,40px);font-weight:700;line-height:1.05}
+h2{font-size:22px;font-weight:600}
+h3{font-size:16px;font-weight:600}
+p{margin:0}
+code,.mono{font-family:var(--f-mono);font-size:.88em}
+.eyebrow{font:600 12px/1 var(--f-display);text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+.lede{color:var(--ink-2);max-width:72ch}
+.note{font-size:13px;color:var(--muted)}
+header.top{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:flex-end;justify-content:space-between;border-bottom:2px solid var(--ink);padding-bottom:16px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font:500 12.5px/1.3 var(--f-mono);color:var(--ink-2)}
+.meta b{color:var(--ink);font-weight:500}
+.claim{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:var(--r);padding:14px 18px;display:flex;flex-direction:column;gap:6px}
+.claim p{color:var(--ink);max-width:90ch}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.card .k{font:600 11.5px/1.1 var(--f-display);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.card .v{font:500 26px/1.15 var(--f-mono);font-variant-numeric:tabular-nums}
+.card .s{font-size:13px;color:var(--ink-2)}
+.gates{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}
+.gate{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;display:flex;gap:12px;align-items:flex-start;min-width:0}
+.gate .badge{flex:none;font:700 12px/1 var(--f-display);letter-spacing:.08em;padding:6px 8px;border-radius:4px;text-transform:uppercase}
+.badge.pass{background:rgba(12,163,12,.12);color:var(--good-ink)}
+.badge.fail{background:rgba(208,59,59,.12);color:var(--bad-ink)}
+.badge.warn{background:var(--accent-soft);color:var(--warn-ink)}
+.gate .t{font-weight:600}
+.gate .d{font-size:13px;color:var(--ink-2);overflow-wrap:anywhere}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.panel .ph{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:11px;height:11px;border-radius:50%;display:inline-block}
+.reads{font-size:13.5px;color:var(--ink-2);border-top:1px solid var(--line);padding-top:8px}
+.reads b{font:600 11.5px/1 var(--f-display);text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin-right:6px}
+svg{display:block;width:100%;height:auto}
+svg text{font-family:var(--f-mono);font-size:10.5px;fill:var(--muted)}
+svg .axis{stroke:var(--line-strong);stroke-width:1}
+svg .gridl{stroke:var(--grid);stroke-width:1}
+select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line-strong);border-radius:4px;padding:5px 8px;max-width:100%}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:720px;font-size:13.5px}
+th,td{padding:7px 10px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font:600 11.5px/1.2 var(--f-display);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);background:var(--sunk)}
+td.n,th.n{text-align:right;font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}
+.pill{display:inline-block;font:600 11px/1 var(--f-display);text-transform:uppercase;letter-spacing:.07em;padding:4px 7px;border-radius:999px;background:var(--sunk);color:var(--ink-2);border:1px solid var(--line)}
+.pill.unseen{color:var(--accent)}
+.flag{color:var(--bad-ink);font-weight:600}
+.limits{background:var(--surface);border:2px solid var(--accent);border-radius:var(--r);padding:16px 20px}
+.limits ul{margin:8px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:6px;color:var(--ink-2)}
+.files{font:12.5px/1.7 var(--f-mono);color:var(--ink-2);overflow-wrap:anywhere}
+pre.cmd{margin:0;background:var(--sunk);border:1px solid var(--line);border-radius:var(--r);padding:10px 12px;overflow-x:auto;font:12.5px/1.5 var(--f-mono)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.fig{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.fig img{display:block;width:100%;height:auto;aspect-ratio:4/3;background:var(--sunk)}
+.fig .cap{padding:8px 10px;font-size:13px;color:var(--ink-2);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.fig .cap b{color:var(--ink);font-family:var(--f-mono);font-weight:500}
+.imgfail{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;background:var(--sunk);color:var(--bad-ink);font-size:13px}
+.roll{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.roll .rh{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.roll .imgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.roll .imgs.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.roll .plots{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:12px}
+.roll .imgs img{width:100%;height:auto;display:block;border-radius:4px;aspect-ratio:4/3;background:var(--sunk)}
+.badge2{font:600 11.5px/1 var(--f-display);text-transform:uppercase;letter-spacing:.08em;padding:5px 8px;border-radius:999px;background:var(--sunk);border:1px solid var(--line);color:var(--ink-2)}
+.cause{border-left:4px solid var(--bad);background:var(--sunk);padding:10px 12px;border-radius:4px;font-size:14px}
+.keys{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--ink-2)}
+@media (max-width:860px){.roll .imgs,.roll .imgs.two,.roll .plots{grid-template-columns:minmax(0,1fr)}}
+.tip{position:fixed;pointer-events:none;z-index:20;background:var(--surface);border:1px solid var(--line-strong);border-radius:4px;padding:7px 9px;font:12px/1.45 var(--f-mono);color:var(--ink);box-shadow:0 4px 14px rgba(0,0,0,.12);max-width:280px}
+@media (max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<!--DATA:report-->
+<!--DATA:summary-->
+<!--DATA:checks-->
+<!--DATA:pilot-->
+<!--DATA:ceilings-->
+<!--DATA:rollouts-->
+<!--DATA:doors-->
+<!--DATA:cfg-->
+<!--DATA:audit-->
+<div class="wrap">
+  <header class="top">
+    <div style="display:flex;flex-direction:column;gap:8px;min-width:0">
+      <span class="eyebrow">CS230 · synthetic fridge doors · pre-training dataset report</span>
+      <h1>Fridge Door Dataset Report</h1>
+      <p class="lede">Scripted pull-and-hold rollouts in one fixed RoboCasa kitchen (ep65's), <span id="nDoors"></span> simulated door models, WBIK arm-only.
+        Every number below is computed in this page from the pipeline's generated JSON files, which are embedded verbatim.
+        No model has been trained.</p>
+    </div>
+    <div class="meta" id="meta"></div>
+  </header>
+
+  <section class="claim" aria-labelledby="claim-h">
+    <span class="eyebrow" id="claim-h">Experiment claim</span>
+    <p><b>V5 generation takes the door, the timing and the other 31 latent values from a same-door anchor and changes only z0.</b>
+      The evaluation therefore measures <b>same-door, anchor-conditioned scale editing</b>. On an unseen door it is a
+      <b>one-anchor adaptation case study, not zero-shot door-independent generalisation</b>.</p>
+  </section>
+
+  <section class="cards" id="cards" aria-label="Summary"></section>
+
+  <section style="display:flex;flex-direction:column;gap:12px" aria-labelledby="g-h">
+    <h2 id="g-h">Integrity gates</h2>
+    <div class="gates" id="gates"></div>
+  </section>
+
+  <section style="display:flex;flex-direction:column;gap:12px" aria-labelledby="dg-h">
+    <div class="rh" style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px">
+      <h2 id="dg-h">Visual audit 1 · Door gallery</h2><span class="note" id="dgNote"></span></div>
+    <p class="note">Each door rendered in the fixed ep65 kitchen with the door closed and the robot hidden. Overlays are projected
+      with the renderer's own camera: <b style="color:#c9a400">yellow</b> = right-door hinge axis, <b style="color:#0aa3d0">cyan</b> = hinge→handle radius r
+      and the dashed handle arc it sweeps (0→90°), <b style="color:#eb6834">orange dot</b> = handle_main position.</p>
+    <div class="gal" id="gallery"></div>
+  </section>
+
+  <section style="display:flex;flex-direction:column;gap:12px" aria-labelledby="rr-h">
+    <h2 id="rr-h">Visual audit 2 · Representative rollouts</h2>
+    <p class="note" id="rrNote"></p>
+    <div class="keys"><span><b style="color:#1baf7a">green line</b> executed grip-site path so far</span><span><b style="color:#eb6834">orange dot</b> handle_main (live)</span>
+      <span>plots: <b style="color:var(--s1)">blue</b> executed path in the hinge frame (grey = handle arc of radius r, dashed = door at the achieved angle); openness vs step with phase bands</span></div>
+    <div id="reps" style="display:flex;flex-direction:column;gap:14px"></div>
+  </section>
+
+  <section style="display:flex;flex-direction:column;gap:12px" aria-labelledby="dd-h">
+    <h2 id="dd-h">Visual audit 3 · Difficult doors (high targets)</h2>
+    <div class="keys"><span><b style="color:#d03b3b">✕ red</b> where the door meets the fridge housing (at the door's measured obstruction openness)</span>
+      <span><b style="color:#eb6834">orange dashed + dot</b> commanded gripper position vs actual (gap = arm reach)</span>
+      <span><b style="color:#d03b3b">red dashed</b> gripper → handle when the handle is lost (&gt; 4 cm)</span></div>
+    <div id="diff" style="display:flex;flex-direction:column;gap:14px"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="sc-h">
+    <div class="ph"><h3 id="sc-h">Requested vs achieved openness</h3>
+      <label class="note">split <select id="scSplit"></select></label></div>
+    <div class="legend"><span><span class="sw" style="background:var(--s1)"></span>usable (V5 row)</span>
+      <span><span class="sw" style="border:2px solid var(--s2)"></span>handle lost (no row)</span><span id="scN" class="note"></span></div>
+    <svg id="scatter" viewBox="0 0 640 420" role="img" aria-label="Requested versus achieved openness scatter"></svg>
+    <p class="reads"><b>this shows</b>each scripted rollout's requested openness (x) against the simulator-measured openness after the
+      40-step hold (y). Points on the diagonal mean the label matches the request; the shaded band is the success tolerance.</p>
+  </section>
+
+  <section class="two">
+    <div class="panel">
+      <div class="ph"><h3>Openness distributions</h3><label class="note">split <select id="hSplit"></select></label></div>
+      <div class="legend"><span><span class="sw" style="background:var(--s1)"></span>requested</span><span><span class="sw" style="background:var(--s3)"></span>achieved (usable rows)</span></div>
+      <svg id="hist" viewBox="0 0 520 300" role="img" aria-label="Requested and achieved openness histograms"></svg>
+      <p class="reads"><b>this shows</b>how many rollouts fall in each 0.1 openness bin, requested vs achieved; the end bins carry the extra density near 0 and 1.</p>
+    </div>
+    <div class="panel">
+      <div class="ph"><h3>Failure categories</h3></div>
+      <svg id="fails" viewBox="0 0 520 300" role="img" aria-label="Failure categories by split"></svg>
+      <p class="reads"><b>this shows</b>the outcome category of every attempted rollout per split (none = success). Every rollout stays in the manifests. contact_lost rollouts are dropped from the V5 rows; reach_limit / scale_error rollouts kept the handle, so they ARE V5 rows, labelled with their measured openness.</p>
+    </div>
+  </section>
+
+  <section style="display:flex;flex-direction:column;gap:12px" aria-labelledby="d-h">
+    <div class="ph" style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px">
+      <h2 id="d-h">Per-door coverage and failures</h2><span class="note" id="flagNote"></span></div>
+    <div class="tablewrap"><table id="doorTable"></table></div>
+  </section>
+
+  <section style="display:flex;flex-direction:column;gap:20px">
+    <div style="display:flex;flex-direction:column;gap:12px;min-width:0">
+      <h2>Splits and seeds</h2>
+      <div class="tablewrap"><table id="seedTable"></table></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:12px;min-width:0">
+      <h2>V5 rows (50 steps) + rotation-vector check</h2>
+      <div class="tablewrap"><table id="v5Table"></table></div>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="t-h">
+    <h3 id="t-h">Proposed training (not run)</h3>
+    <pre class="cmd" id="cmd"></pre>
+    <p class="note" id="tplan"></p>
+  </section>
+
+  <section class="limits" aria-labelledby="l-h">
+    <h2 id="l-h">Limitations</h2>
+    <ul id="limits"></ul>
+  </section>
+
+  <section class="panel" aria-labelledby="f-h">
+    <h3 id="f-h">Underlying files</h3>
+    <div class="files" id="files"></div>
+  </section>
+</div>
+<div class="tip" id="tip" hidden></div>
+<script>
+const J = id => JSON.parse(document.getElementById("d-" + id).textContent);
+const AUD = J("audit");
+const REP = J("report"), SUM = J("summary"), CHK = J("checks"), PIL = J("pilot"), RO = J("rollouts"), DOORS = J("doors"), CFG = J("cfg"), CEIL = J("ceilings");
+const SPLITS = REP.splits, TOL = CFG.success_tol;
+const ROWS = RO.rows.map(r => Object.fromEntries(RO.columns.map((c, i) => [c, r[i]])));
+const $ = id => document.getElementById(id), NS = "http://www.w3.org/2000/svg";
+const f = (v, d = 3) => v == null || Number.isNaN(v) ? "—" : Number(v).toFixed(d);
+const sg = (v, d = 3) => v == null || Number.isNaN(v) ? "—" : (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(d);
+const pct = v => v == null ? "—" : Math.round(v * 100) + "%";
+const short = d => String(d).replace("Refrigerator", "R");
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+function el(t, a = {}, p) { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; }
+const tip = $("tip");
+function hov(n, h) { n.addEventListener("mousemove", e => { tip.innerHTML = h; tip.hidden = false; let x = e.clientX + 14, y = e.clientY + 14;
+  if (x + tip.offsetWidth > innerWidth - 8) x = e.clientX - tip.offsetWidth - 14; if (y + tip.offsetHeight > innerHeight - 8) y = e.clientY - tip.offsetHeight - 14;
+  tip.style.left = x + "px"; tip.style.top = y + "px"; }); n.addEventListener("mouseleave", () => tip.hidden = true); }
+
+/* header */
+$("meta").innerHTML = [`config <b>${esc(CFG.version)}</b> · <b>${CFG.config_sha1.slice(0, 10)}</b>`, `split <b>${CFG.split_sha1.slice(0, 10)}</b>`,
+  `rollouts <b>${ROWS.filter(r => r.status === "done").length}</b>`, `settle <b>${CFG.settle_steps} steps</b>`, `tolerance <b>±${TOL}</b>`]
+  .map(x => `<span>${x}</span>`).join("");
+
+/* cards (all splits generated here) */
+const done = ROWS.filter(r => r.status === "done");
+const kept = done.filter(r => r.usable);
+const interior = kept.filter(r => r.requested >= 0.1 && r.requested <= 0.9);
+const biasI = interior.reduce((s, r) => s + r.achieved - r.requested, 0) / interior.length;
+document.getElementById("nDoors").textContent = new Set(done.map(r => r.door)).size;
+const err = kept.map(r => r.achieved - r.requested);
+const mae = err.reduce((s, x) => s + Math.abs(x), 0) / err.length, bias = err.reduce((s, x) => s + x, 0) / err.length;
+const v5 = REP.v5_sizes;
+const nRows = Object.values(v5).reduce((s, x) => s + x.rows, 0);
+const tr = ROWS.filter(r => r.split === "train" && r.status === "done");
+const trv = tr.filter(r => r.usable);
+const cards = [
+  ["V5 rows (50 steps)", nRows, Object.entries(v5).map(([s, x]) => `${s} ${x.rows}`).join(" · ")],
+  ["Scripted success", pct(done.filter(r => r.success).length / done.length), `${done.filter(r => r.success).length}/${done.length} within ±${TOL}, handle held`],
+  ["Handle retention", pct(kept.length / done.length), `${kept.length}/${done.length} usable (all generated splits)`],
+  ["MAE (usable)", f(mae), `|achieved − requested|, n=${kept.length}, all generated splits`],
+  ["Bias (usable)", sg(bias), `all targets; ${sg(biasI)} on o* in [0.1, 0.9] (no clipping at 0/1)`],
+  ["Train endpoints", `${trv.filter(r => r.achieved < 0.1).length} / ${trv.filter(r => r.achieved > 0.9).length}`,
+   `usable train rows achieved < 0.1 / > 0.9 (of ${trv.length})`],
+];
+$("cards").innerHTML = cards.map(([k, v, s]) => `<div class="card"><span class="k">${k}</span><span class="v">${v}</span><span class="s">${esc(s)}</span></div>`).join("");
+
+/* gates */
+const G = CHK.gates || {};
+const gate = (name, ok, detail, warn) => `<div class="gate"><span class="badge ${ok ? "pass" : warn ? "warn" : "fail"}">${ok ? "pass" : warn ? "check" : "fail"}</span><div><div class="t">${esc(name)}</div><div class="d">${esc(detail)}</div></div></div>`;
+const dup = REP.duplicates || {n_groups: null};
+const wrapMax = Math.max(...Object.values(v5).map(x => x.rotvec_max)), jumpMax = Math.max(...Object.values(v5).map(x => x.jump_max));
+const nJump = Object.values(v5).reduce((s, x) => s + x.n_jump, 0);
+const man = REP.manifests;
+const manOK = Object.values(man).every(m => m.manifest_rows >= m.planned_default && m.missing === 0);
+const flagged = Object.entries(REP.per_door).filter(([d, v]) => v.flags.length);
+$("gates").innerHTML = [
+  gate("Split leakage", G.leakage?.ok, G.leakage?.detail || "missing"),
+  gate("V5 NPZ split purity + cross-split duplicates", G.npz?.ok, G.npz?.detail || "missing"),
+  gate("Duplicate native rows", dup.n_groups === 0, `${dup.n_groups} identical-row groups across all generated splits`),
+  gate("Frame consistency", G.frame?.ok, "base→world round trip vs executed path: " + JSON.stringify(G.frame?.detail)),
+  gate("Fixed initialisation", G.init_state?.ok, G.init_state?.detail || "missing"),
+  gate("Unseen-test isolation (" + DOORS.unseen_test.map(short).join(", ") + ")", REP.r039_hits.length === 0 && REP.r039_simulated.records === 0 && REP.r039_simulated.unseen_test_raw_dirs.length === 0,
+    `${REP.r039_hits.length} data references (door fields/keys, rollout ids, NPZ rows, logs, file names) under data/, outputs/, models/ cs230; ${REP.r039_simulated.records} simulated records; ${REP.r039_simulated.unseen_test_raw_dirs.length} unseen_test raw dirs; ${REP.r039_name_only_mentions.length} name-only mentions in report prose`),
+  gate("R066 has no training rows", REP.r066_train_rows === 0, `${REP.r066_train_rows} R066 rows in train/val_seen NPZs`),
+  gate("Manifests complete (merge, no shrink)", manOK, Object.entries(man).map(([s, m]) => `${s} ${m.done}/${m.manifest_rows}`).join(" · ")),
+  gate("Records complete", G.complete?.ok, G.complete?.detail || "missing"),
+  gate("No crashes", G.no_crash?.ok, G.no_crash?.detail || "missing"),
+  gate("Rotation-vector wrap", wrapMax < 2.8 && nJump === 0, `max |rotvec| ${f(wrapMax)} rad (π = 3.142), max per-sample jump ${f(jumpMax)} rad, ${nJump} rows > 0.3`),
+  gate("Per-door anomalies", flagged.length === 0, flagged.length ? flagged.map(([d, v]) => `${short(d)}: ${v.flags.join(", ")}`).join("; ") : "no door flagged (retention, MAE, tracking, length)", true),
+].join("");
+
+/* split selectors */
+for (const id of ["scSplit", "hSplit"]) {
+  $(id).innerHTML = ["all", ...SPLITS].map(s => `<option value="${s}">${s}</option>`).join("");
+  $(id).value = "train";
+}
+const pick = s => done.filter(r => s === "all" || r.split === s);
+
+function axes(g, X, Y, W, H, m, xl, yl, yt) {
+  for (let t = 0; t <= 1.0001; t += 0.2) {
+    el("line", {x1: X(t), x2: X(t), y1: m.t, y2: H - m.b, class: "gridl"}, g);
+    el("text", {x: X(t), y: H - m.b + 16, "text-anchor": "middle"}, g).textContent = t.toFixed(1);
+  }
+  for (const t of yt) { el("line", {x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), class: "gridl"}, g);
+    el("text", {x: m.l - 8, y: Y(t) + 3.5, "text-anchor": "end"}, g).textContent = t; }
+  el("line", {x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, class: "axis"}, g);
+  el("text", {x: (m.l + W - m.r) / 2, y: H - 4, "text-anchor": "middle"}, g).textContent = xl;
+  el("text", {x: 12, y: (m.t + H - m.b) / 2, "text-anchor": "middle", transform: `rotate(-90 12 ${(m.t + H - m.b) / 2})`}, g).textContent = yl;
+}
+
+function drawScatter() {
+  const s = $("scSplit").value, rs = pick(s), svg = $("scatter"); svg.innerHTML = "";
+  const W = 640, H = 420, m = {l: 48, r: 14, t: 10, b: 40}, X = v => m.l + v * (W - m.l - m.r), Y = v => m.t + (1 - v) * (H - m.t - m.b);
+  const g = el("g", {}, svg);
+  el("polygon", {points: [[0, 0], [0, TOL], [1 - TOL, 1], [1, 1], [1, 1 - TOL], [TOL, 0]].map(([a, b]) => `${X(a)},${Y(b)}`).join(" "), fill: "var(--band)"}, g);
+  axes(g, X, Y, W, H, m, "requested openness o*", "achieved openness o (after hold)", [0, 0.2, 0.4, 0.6, 0.8, 1.0].map(v => +v.toFixed(1)));
+  el("line", {x1: X(0), y1: Y(0), x2: X(1), y2: Y(1), stroke: "var(--ink-2)", "stroke-width": 1.2}, g);
+  const p = el("g", {}, svg);
+  for (const r of rs) {
+    if (r.achieved == null) continue;
+    const c = el("circle", {cx: X(r.requested), cy: Y(Math.min(1, Math.max(0, r.achieved))), r: r.kept ? 3.2 : 4.5,
+      fill: r.kept ? "var(--s1)" : "none", "fill-opacity": r.kept ? .55 : 1, stroke: r.kept ? "none" : "var(--s2)", "stroke-width": 1.6}, p);
+    hov(c, `${esc(short(r.door))} · ${r.split}<br>requested ${f(r.requested)}<br>achieved ${f(r.achieved)}<br>${r.failure || "success"}`);
+  }
+  $("scN").textContent = `${rs.length} rollouts · ${rs.filter(r => !r.kept).length} not held`;
+}
+
+function drawHist() {
+  const s = $("hSplit").value, svg = $("hist"); svg.innerHTML = "";
+  const bins = Array.from({length: 10}, (_, i) => i / 10);
+  const C_ = REP.coverage, sp = s === "all" ? SPLITS : [s];   // histograms come from dataset_report.json (integer-index bins)
+  const req = bins.map((_, i) => sp.reduce((a, k) => a + C_[k].requested_hist[i], 0));
+  const ach = bins.map((_, i) => sp.reduce((a, k) => a + C_[k].achieved_valid_hist[i], 0));
+  const W = 520, H = 300, m = {l: 44, r: 10, t: 10, b: 40}, ymax = Math.max(1, ...req, ...ach);
+  const X = v => m.l + v * (W - m.l - m.r), Y = v => m.t + (1 - v / ymax) * (H - m.t - m.b);
+  const g = el("g", {}, svg);
+  const yt = [0, Math.round(ymax / 2), ymax];
+  axes(g, X, Y, W, H, m, "openness bin", "rollouts", yt);
+  const bw = (X(0.1) - X(0)) / 2 - 3;
+  bins.forEach((b, i) => {
+    const r1 = el("rect", {x: X(b) + 2, y: Y(req[i]), width: bw, height: Y(0) - Y(req[i]), rx: 2, fill: "var(--s1)"}, g);
+    const r2 = el("rect", {x: X(b) + 4 + bw, y: Y(ach[i]), width: bw, height: Y(0) - Y(ach[i]), rx: 2, fill: "var(--s3)"}, g);
+    const lab = `${b.toFixed(1)}–${(b + 0.1).toFixed(1)}`;
+    hov(r1, `requested ${lab}: ${req[i]}`); hov(r2, `achieved ${lab}: ${ach[i]}`);
+  });
+}
+
+function drawFails() {
+  const svg = $("fails"); svg.innerHTML = "";
+  const cats = [...new Set(done.map(r => r.failure || "none"))].sort((a, b) => a === "none" ? -1 : b === "none" ? 1 : a.localeCompare(b));
+  const W = 520, H = 300, m = {l: 130, r: 46, t: 14, b: 26};
+  const rowsH = (H - m.t - m.b) / SPLITS.length;
+  const g = el("g", {}, svg);
+  const colors = ["var(--s3)", "var(--s2)", "var(--s1)", "var(--accent)", "var(--bad)", "var(--muted)"];
+  SPLITS.forEach((s, si) => {
+    const rs = done.filter(r => r.split === s), n = rs.length || 1, y = m.t + si * rowsH;
+    el("text", {x: m.l - 8, y: y + rowsH / 2 + 4, "text-anchor": "end"}, g).textContent = `${s} (${rs.length})`;
+    let x0 = m.l;
+    cats.forEach((c, ci) => {
+      const k = rs.filter(r => (r.failure || "none") === c).length; if (!k) return;
+      const w = (W - m.l - m.r) * k / n;
+      const rect = el("rect", {x: x0, y: y + 6, width: Math.max(w - 2, 1), height: rowsH - 12, rx: 2, fill: colors[ci % colors.length]}, g);
+      hov(rect, `${s}: ${c} = ${k} (${(100 * k / n).toFixed(1)}%)`);
+      if (w > 34) el("text", {x: x0 + w / 2, y: y + rowsH / 2 + 4, "text-anchor": "middle", style: "fill:var(--surface)"}, g).textContent = k;
+      x0 += w;
+    });
+  });
+  const lg = el("g", {}, svg);
+  cats.forEach((c, ci) => { el("rect", {x: m.l + ci * 100, y: H - 14, width: 10, height: 10, rx: 2, fill: colors[ci % colors.length]}, lg);
+    el("text", {x: m.l + ci * 100 + 14, y: H - 5}, lg).textContent = c; });
+}
+
+/* per-door table */
+(function () {
+  const pd = REP.per_door, tab = REP.per_door_split;
+  const head = `<thead><tr><th>Door</th><th>Split</th><th class="n">r (m)</th><th class="n">handle z</th>` +
+    SPLITS.map(s => `<th class="n">${s}<br>att/usable/lost</th>`).join("") +
+    `<th class="n">Retention</th><th class="n">MAE</th><th class="n">Bias</th><th class="n">Bias o*∈[0.1,0.9]</th><th class="n">Success</th><th class="n">Ach. &lt;0.1 / &gt;0.9</th><th class="n">Max ach.</th><th class="n">Door blocked at</th><th class="n">o* ≥ 0.9 success</th><th>Failures</th><th>Flags</th></tr></thead>`;
+  const body = Object.keys(pd).sort().map(d => {
+    const v = pd[d], g = DOORS.doors[d] || {};
+    const rs = done.filter(r => r.door === d && r.usable);
+    return `<tr><td class="mono">${short(d)}</td><td><span class="pill ${v.split.startsWith("unseen") ? "unseen" : ""}">${v.split}</span></td>` +
+      `<td class="n">${f(g.r)}</td><td class="n">${f(g.handle_z, 2)}</td>` +
+      SPLITS.map(s => { const t = (tab[d] || {})[s]; return `<td class="n">${t ? `${t.attempted}/${t.valid}/${t.failed}` : "—"}</td>`; }).join("") +
+      `<td class="n">${pct(v.retention)}</td><td class="n">${f(v.mae)}</td><td class="n">${sg(v.bias)}</td><td class="n">${sg(v.bias_interior)}</td><td class="n">${pct(v.success)}</td>` +
+      `<td class="n">${rs.filter(r => r.achieved < 0.1).length} / ${rs.filter(r => r.achieved > 0.9).length}</td>` +
+      `<td class="n">${f((CEIL[d] || {}).max_achieved_kept)}</td><td class="n">${(CEIL[d] || {}).obstruction_openness != null ? f(CEIL[d].obstruction_openness) : "none in 0.5–1.0"}</td>` +
+      `<td class="n">${CEIL[d] ? CEIL[d].n_requested_ge_0p9_success + "/" + CEIL[d].n_requested_ge_0p9 : "—"}</td>` +
+      `<td>${esc(Object.entries(v.failures).map(([k, n]) => `${k} ${n}`).join(", "))}</td>` +
+      `<td class="${v.flags.length ? "flag" : ""}">${esc(v.flags.join("; ") || "—")}</td></tr>`;
+  }).join("");
+  $("doorTable").innerHTML = head + "<tbody>" + body + "</tbody>";
+  const tsim = REP.r039_simulated;
+  $("flagNote").textContent = `${DOORS.unseen_test.map(short).join(", ")} (unseen test): ${tsim.records} simulated records; ` +
+    `${Object.keys(DOORS.excluded_duplicates).map(short).join(", ")} excluded as duplicate. ${flagged.length} door(s) flagged.`;
+})();
+
+/* seeds + v5 */
+$("seedTable").innerHTML = `<thead><tr><th>Rollout split</th><th>Doors</th><th class="n">Configured [lo, hi)</th><th class="n">Observed</th><th class="n">n</th></tr></thead><tbody>` +
+  Object.entries(REP.seeds).map(([s, v]) => `<tr><td>${s}</td><td>${s === "unseen_val" ? DOORS.unseen_val.map(short).join(", ") : s === "pilot" ? "3 train doors" : DOORS.train.length + " train doors"}</td>` +
+    `<td class="n">${v.configured.join(", ")}</td><td class="n">${v.observed ? v.observed.join("–") : "—"}</td><td class="n">${v.n}</td></tr>`).join("") +
+  `<tr><td>unseen_test</td><td>${DOORS.unseen_test.map(short).join(", ")}</td><td class="n">${CFG.seeds.unseen_test.join(", ")}</td><td class="n">not generated</td><td class="n">0</td></tr></tbody>`;
+$("v5Table").innerHTML = `<thead><tr><th>Split</th><th class="n">Rows</th><th class="n">Doors</th><th class="n">Shape</th><th class="n">|rotvec| max</th><th class="n">Max jump</th></tr></thead><tbody>` +
+  Object.entries(v5).map(([s, x]) => `<tr><td>${s}</td><td class="n">${x.rows}</td><td class="n">${x.doors}</td><td class="n">${x.shape.join("×")}</td><td class="n">${f(x.rotvec_max)}</td><td class="n">${f(x.jump_max)}</td></tr>`).join("") + "</tbody>";
+
+/* training plan */
+const TP = REP.training_plan;
+$("cmd").textContent = TP.dry_run + "\n" + TP.command;
+$("tplan").textContent = `train ${TP.train_rows} rows, val_seen ${TP.val_rows} rows, ${TP.epochs} epochs, batch ${TP.batch_size}. Estimated ${f(TP.est_hours, 1)} h. ${TP.basis || ""}`;
+
+/* limitations + files */
+$("limits").innerHTML = [
+  "Only one unseen validation door (R066) and one unseen test door (R039): door-level results are case studies, not statistical evidence of generalisation.",
+  "Generation is anchor-conditioned (door, timing and 31 latent values from a same-door anchor): it measures scale editing, not zero-shot door-independent generation.",
+  "The scripted controller uses privileged geometry (true hinge and handle pose read from the simulator).",
+  "Pull-only control (no release-and-push); one scripted strategy plus controlled noise may not match human trajectory diversity.",
+  "Labels are simulator-measured achieved openness; a scripted rollout that held the handle but missed its request is still a valid row with its measured label.",
+  "One kitchen, one robot base pose and one arm home pose by design; V5 is an unchanged baseline.",
+].map(x => `<li>${esc(x)}</li>`).join("");
+$("files").innerHTML = Object.entries(CFG.paths).map(([k, p]) => `<div><b>${k}</b>: ${esc(p)}</div>`).join("");
+
+/* ---------- visual audit ---------- */
+function imgEl(src, alt) {
+  const im = document.createElement("img"); im.alt = alt; im.decoding = "sync"; im.src = src;
+  im.onerror = () => { const d = document.createElement("div"); d.className = "imgfail";
+    d.textContent = "Image failed to load: " + alt; im.replaceWith(d); };
+  return im;
+}
+$("dgNote").textContent = `${AUD.doors.length} doors rendered · ${AUD.embedded.images} embedded images (${(AUD.embedded.jpeg_bytes / 1e6).toFixed(2)} MB JPEG) · unseen-test door rendered: ${AUD.unseen_test_door_rendered ? "YES" : "no"}`;
+for (const d of [...AUD.doors].sort((a, b) => (a.split > b.split) - (a.split < b.split) || a.door.localeCompare(b.door))) {
+  const fig = document.createElement("div"); fig.className = "fig";
+  fig.appendChild(imgEl(d.src, `${short(d.door)} door render`));
+  const cap = document.createElement("div"); cap.className = "cap";
+  cap.innerHTML = `<span><b>${short(d.door)}</b> <span class="pill ${d.split.startsWith("unseen") ? "unseen" : ""}">${d.split}</span></span><span>r ${f(d.r)} m · handle z ${f(d.handle_z, 2)} m</span>`;
+  fig.appendChild(cap); $("gallery").appendChild(fig);
+}
+function trajSVG(r, W = 300, H = 260) {
+  const s = el("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "hinge-frame trajectory"});
+  const R = Math.max(0.45, ...r.traj_hinge.map(p => Math.hypot(p[0], p[1]))) * 1.05;
+  const m = 26, sc = (Math.min(W, H) - 2 * m) / R;
+  const X = x => m + 18 + x * sc, Y = y => H - m - y * sc;
+  for (let v = 0; v <= R; v += 0.1) { el("line", {x1: X(v), x2: X(v), y1: Y(0), y2: Y(R), class: "gridl"}, s);
+    el("line", {x1: X(0), x2: X(R), y1: Y(v), y2: Y(v), class: "gridl"}, s);
+    el("text", {x: X(v), y: H - 8, "text-anchor": "middle"}, s).textContent = v.toFixed(1); }
+  const arc = Array.from({length: 40}, (_, i) => { const a = i / 39 * Math.PI / 2; return `${X(r.r * Math.cos(a))},${Y(r.r * Math.sin(a))}`; });
+  el("polyline", {points: arc.join(" "), fill: "none", stroke: "var(--line-strong)", "stroke-width": 1.5}, s);
+  const a = r.achieved * Math.PI / 2;
+  el("line", {x1: X(0), y1: Y(0), x2: X(r.r * Math.cos(a)), y2: Y(r.r * Math.sin(a)), stroke: "var(--ink-2)", "stroke-dasharray": "5 4", "stroke-width": 1.5}, s);
+  el("polyline", {points: r.cmd_hinge.map(p => `${X(p[0])},${Y(p[1])}`).join(" "), fill: "none", stroke: "var(--s2)", "stroke-width": 1, "stroke-opacity": .7}, s);
+  el("polyline", {points: r.traj_hinge.map(p => `${X(p[0])},${Y(p[1])}`).join(" "), fill: "none", stroke: "var(--s1)", "stroke-width": 2}, s);
+  el("circle", {cx: X(0), cy: Y(0), r: 4, fill: "var(--ink)"}, s);
+  el("text", {x: X(0) + 6, y: Y(0) - 6}, s).textContent = "hinge";
+  el("text", {x: X(0) - 2, y: 12}, s).textContent = "y: opening dir (m)";
+  return s;
+}
+function openSVG(r, W = 480, H = 260) {
+  const s = el("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "openness over time"});
+  const m = {l: 40, r: 10, t: 12, b: 28}, n = r.openness_t.length, T = (n - 1) * r.stride;
+  const X = t => m.l + t / T * (W - m.l - m.r), Y = v => m.t + (1 - v) * (H - m.t - m.b);
+  const shade = {approach_wp: .0, pre_grasp: .0, approach: .0, grasp: .10, pull: .05, hold: .10};
+  for (const [ph, [a, b]] of Object.entries(r.phases)) {
+    el("rect", {x: X(a), y: m.t, width: Math.max(1, X(b + 1) - X(a)), height: H - m.t - m.b, fill: "var(--s1)", "fill-opacity": shade[ph] ?? 0}, s);
+    if (["grasp", "pull", "hold"].includes(ph)) el("text", {x: (X(a) + X(b)) / 2, y: m.t + 10, "text-anchor": "middle"}, s).textContent = ph;
+  }
+  for (const v of [0, 0.25, 0.5, 0.75, 1]) { el("line", {x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), class: "gridl"}, s);
+    el("text", {x: m.l - 6, y: Y(v) + 3.5, "text-anchor": "end"}, s).textContent = v; }
+  el("line", {x1: m.l, x2: W - m.r, y1: Y(r.requested), y2: Y(r.requested), stroke: "var(--s2)", "stroke-dasharray": "6 4", "stroke-width": 1.5}, s);
+  el("text", {x: W - m.r, y: Y(r.requested) - 4, "text-anchor": "end", style: "fill:var(--s2)"}, s).textContent = `requested ${f(r.requested, 2)}`;
+  el("polyline", {points: r.openness_t.map((v, i) => `${X(i * r.stride)},${Y(v)}`).join(" "), fill: "none", stroke: "var(--s1)", "stroke-width": 2}, s);
+  el("circle", {cx: X(T), cy: Y(r.achieved), r: 4, fill: "var(--s1)"}, s);
+  el("text", {x: (m.l + W - m.r) / 2, y: H - 6, "text-anchor": "middle"}, s).textContent = `simulator step · achieved ${f(r.achieved)}`;
+  for (const p of r.panels) { el("line", {x1: X(p.step), x2: X(p.step), y1: m.t, y2: H - m.b, stroke: "var(--ink-2)", "stroke-width": 1, "stroke-dasharray": "2 3"}, s); }
+  return s;
+}
+function rollCard(r, difficult) {
+  const card = document.createElement("div"); card.className = "roll";
+  const err = r.achieved - r.requested;
+  card.innerHTML = `<div class="rh"><h3>${short(r.door)} · requested ${f(r.requested, 2)} → achieved ${f(r.achieved)} <span class="note">(error ${sg(err)})</span></h3>` +
+    `<span class="note mono">${esc(r.rollout_id)} · ${r.failure ? esc(r.failure) : "success"} · re-run |Δ| ${r.rerun_abs_diff.toExponential(1)}</span></div>`;
+  const imgs = document.createElement("div"); imgs.className = "imgs" + (difficult ? " two" : "");
+  for (const p of r.panels) {
+    const fig = document.createElement("div"); fig.className = "fig";
+    fig.appendChild(imgEl(p.src, `${short(r.door)} ${p.stage}`));
+    const cap = document.createElement("div"); cap.className = "cap";
+    cap.innerHTML = `<span><b>${p.stage.replace("_", " ")}</b> · step ${p.step}</span><span>openness ${f(p.openness_now)} · requested ${f(r.requested, 2)} · achieved ${f(r.achieved)}</span>`;
+    fig.appendChild(cap); imgs.appendChild(fig);
+    if (difficult && p.top_src) {
+      const t = document.createElement("div"); t.className = "fig";
+      t.appendChild(imgEl(p.top_src, `${short(r.door)} ${p.stage} top-down`));
+      const c2 = document.createElement("div"); c2.className = "cap"; c2.innerHTML = `<span><b>top-down</b> · ${p.stage.replace("_", " ")}</span>`;
+      t.appendChild(c2); imgs.appendChild(t);
+    }
+  }
+  if (difficult) {
+    const fin = r.panels.find(p => p.stage === "final") || r.panels[r.panels.length - 1];
+    const ob = fin.obstruction, lost = fin.gripper_to_handle_cm != null && fin.gripper_to_handle_cm > 4;
+    const blockedHere = ob && r.achieved >= ob.openness - 0.01;
+    const pe = r.panels.find(p => p.stage === "pull_end") || fin;
+    const reach = pe.command_gap_cm != null && pe.command_gap_cm > 3;
+    const cause = blockedHere ? `Housing collision: the door meets ${esc(ob.geom)} at openness ${f(ob.openness)} and the door stops at ${f(r.achieved)}.` +
+        (lost ? ` The arm keeps following the arc, so the gripper slides off the handle: ${f(fin.gripper_to_handle_cm, 1)} cm from the bar at the end (handle lost).` : "")
+      : reach ? `Arm reach: at the end of the pull the gripper is ${f(pe.command_gap_cm, 1)} cm short of its commanded pose, so the door stops at ${f(r.achieved)}` +
+        (ob ? `, before the housing contact at ${f(ob.openness)}.` : ` (no housing contact found between 0.5 and 1.0).`) + (lost ? " Handle lost." : " The handle stays in the gripper.")
+      : `No physical ceiling identified for this rollout.`;
+    const c = document.createElement("div"); c.className = "cause"; c.innerHTML = `<b>Ceiling: </b>${cause}`; card.appendChild(c);
+  }
+  card.appendChild(imgs);
+  const plots = document.createElement("div"); plots.className = "plots";
+  const p1 = document.createElement("div"); p1.appendChild(trajSVG(r));
+  const p2 = document.createElement("div"); p2.appendChild(openSVG(r));
+  plots.appendChild(p1); plots.appendChild(p2); card.appendChild(plots);
+  return card;
+}
+$("rrNote").textContent = `test_seen rollouts (replica 0) re-run from their stored seeds with read-only snapshots; every re-run reproduced the stored rollout step by step (max |Δ| over gripper path, command, openness, hinge angle and gripper-to-handle distance: ${AUD.max_rerun_series_abs_diff.toExponential(1)}). Camera: ${AUD.camera.rollouts}.`;
+for (const r of AUD.rollouts) $("reps").appendChild(rollCard(r, false));
+for (const r of AUD.difficult) $("diff").appendChild(rollCard(r, true));
+
+drawScatter(); drawHist(); drawFails();
+$("scSplit").addEventListener("change", drawScatter);
+$("hSplit").addEventListener("change", drawHist);
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+# 2026-11-29 overnight: nopair_noise020_s42. Label precision under the final recipe: noise020. Base: nopair_rank_s42.yaml (edit loss OFF).
+# CS230 final comparison (2026-11-27): nopair_noise020_s42, seed 42. Loss ablation: ranking loss ON, cross-pair edit loss OFF (lambda_pair 0). Copy of label_study/label_study_exact.yaml with its own output directory.
+# CS230 label-precision study (2026-11-27): how accurate must ranking labels be? Variant: simulator openness (control: same 5,000-epoch budget).
+# Identical to anchor_edit_T_v2.yaml except labels, 5,000 epochs (v2 best checkpoint was at epoch 800) and output paths.
+# Labels: scripts/robocasa/cs230/make_degraded_labels.py. Degraded labels are SIMULATED from measured openness, not visual labels.
+experiment_config: configs/robocasa/cs230/experiment_v1.yaml
+data:
+  train: data/cs230/cs230_v1/cs230_v1_train.npz
+  val: data/cs230/cs230_v1/cs230_v1_val_seen.npz
+  train_labels: data/cs230/cs230_v1/label_study/noise020_train.npz
+  val_labels: data/cs230/cs230_v1/label_study/noise020_val_seen.npz
+  label_source: "simulated degradation: noise020"
+model:
+  arm: T
+  latent_dim: 32
+  vis_proj: 32
+  ctx_dim: 16
+  traj_ctx_dim: 16
+  pre_mask_rule: round   # rule these v2 runs were trained with (see train_anchor_edit.pre_pull_mask); new configs: strict
+train:
+  seed: 42
+  epochs: 5000
+  batch_size: 64
+  lr: 0.001
+  beta: 4.0
+  free_bits: 0.05
+  lambda_rank: 1.0
+  alpha: 1.0
+  min_gap: 0.0
+  lambda_pair: 0.0
+  p_pref_anchor: 0.5
+  grad_clip: 1.0
+  val_every: 200
+  print_every: 1000
+save:
+  dir: models/cs230/final_v1/nopair_noise020_s42
+  name: nopair_noise020_s42
+log_dir: outputs/cs230/cs230_v1/final_v1

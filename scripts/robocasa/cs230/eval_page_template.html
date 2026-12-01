@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fridge Door Openness Eval</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: companion to "Fridge Door Openness Eval" (same tokens/components). Claim and verdict first,
+   then cards, gates, coverage charts, per-door table, splits/seeds, V5 rows, training plan, limitations, files. */
+:root{
+  --bg:#f6f7f7; --surface:#ffffff; --sunk:#eef0f0; --line:#dcdfdf; --line-strong:#b9bebe;
+  --ink:#121515; --ink-2:#4d5454; --muted:#7f8686;
+  --accent:#8a5a14; --accent-ink:#ffffff; --accent-soft:#f3e8d6;
+  --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a;
+  --good:#0ca30c; --bad:#d03b3b; --good-ink:#0a6b0a; --bad-ink:#a52a2a; --warn-ink:#8a5a14;
+  --band:rgba(42,120,214,.08); --grid:#e6e8e8;
+  --f-display:"Barlow Semi Condensed","Arial Narrow",system-ui,sans-serif;
+  --f-body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  --r:6px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#111313; --surface:#191c1c; --sunk:#141616; --line:#2b3030; --line-strong:#3d4444;
+  --ink:#eef0ef; --ink-2:#bec4c3; --muted:#8a9191;
+  --accent:#d9a65a; --accent-ink:#171308; --accent-soft:#2a2216;
+  --s1:#3987e5; --s2:#d95926; --s3:#199e70;
+  --good-ink:#3fc23f; --bad-ink:#ef7a7a; --warn-ink:#d9a65a;
+  --band:rgba(57,135,229,.12); --grid:#252a2a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#111313; --surface:#191c1c; --sunk:#141616; --line:#2b3030; --line-strong:#3d4444;
+  --ink:#eef0ef; --ink-2:#bec4c3; --muted:#8a9191;
+  --accent:#d9a65a; --accent-ink:#171308; --accent-soft:#2a2216;
+  --s1:#3987e5; --s2:#d95926; --s3:#199e70;
+  --good-ink:#3fc23f; --bad-ink:#ef7a7a; --warn-ink:#d9a65a;
+  --band:rgba(57,135,229,.12); --grid:#252a2a; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.5 var(--f-body)}
+.wrap{max-width:1140px;margin:0 auto;padding-block:28px 64px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  display:flex;flex-direction:column;gap:26px}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;letter-spacing:.005em}
+h1{font-size:clamp(28px,4.2vw,40px);font-weight:700;line-height:1.05}
+h2{font-size:22px;font-weight:600}
+h3{font-size:16px;font-weight:600}
+p{margin:0}
+code,.mono{font-family:var(--f-mono);font-size:.88em}
+.eyebrow{font:600 12px/1 var(--f-display);text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+.lede{color:var(--ink-2);max-width:72ch}
+.note{font-size:13px;color:var(--muted)}
+header.top{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:flex-end;justify-content:space-between;border-bottom:2px solid var(--ink);padding-bottom:16px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font:500 12.5px/1.3 var(--f-mono);color:var(--ink-2)}
+.meta b{color:var(--ink);font-weight:500}
+.claim{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:var(--r);padding:14px 18px;display:flex;flex-direction:column;gap:6px}
+.claim p{color:var(--ink);max-width:90ch}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.card .k{font:600 11.5px/1.1 var(--f-display);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.card .v{font:500 26px/1.15 var(--f-mono);font-variant-numeric:tabular-nums}
+.card .s{font-size:13px;color:var(--ink-2)}
+.gates{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}
+.gate{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;display:flex;gap:12px;align-items:flex-start;min-width:0}
+.gate .badge{flex:none;font:700 12px/1 var(--f-display);letter-spacing:.08em;padding:6px 8px;border-radius:4px;text-transform:uppercase}
+.badge.pass{background:rgba(12,163,12,.12);color:var(--good-ink)}
+.badge.fail{background:rgba(208,59,59,.12);color:var(--bad-ink)}
+.badge.warn{background:var(--accent-soft);color:var(--warn-ink)}
+.gate .t{font-weight:600}
+.gate .d{font-size:13px;color:var(--ink-2);overflow-wrap:anywhere}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.panel .ph{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:11px;height:11px;border-radius:50%;display:inline-block}
+.reads{font-size:13.5px;color:var(--ink-2);border-top:1px solid var(--line);padding-top:8px}
+.reads b{font:600 11.5px/1 var(--f-display);text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin-right:6px}
+svg{display:block;width:100%;height:auto}
+svg text{font-family:var(--f-mono);font-size:10.5px;fill:var(--muted)}
+svg .axis{stroke:var(--line-strong);stroke-width:1}
+svg .gridl{stroke:var(--grid);stroke-width:1}
+select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line-strong);border-radius:4px;padding:5px 8px;max-width:100%}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:720px;font-size:13.5px}
+th,td{padding:7px 10px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font:600 11.5px/1.2 var(--f-display);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);background:var(--sunk)}
+td.n,th.n{text-align:right;font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}
+.pill{display:inline-block;font:600 11px/1 var(--f-display);text-transform:uppercase;letter-spacing:.07em;padding:4px 7px;border-radius:999px;background:var(--sunk);color:var(--ink-2);border:1px solid var(--line)}
+.pill.unseen{color:var(--accent)}
+.flag{color:var(--bad-ink);font-weight:600}
+.limits{background:var(--surface);border:2px solid var(--accent);border-radius:var(--r);padding:16px 20px}
+.limits ul{margin:8px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:6px;color:var(--ink-2)}
+.files{font:12.5px/1.7 var(--f-mono);color:var(--ink-2);overflow-wrap:anywhere}
+pre.cmd{margin:0;background:var(--sunk);border:1px solid var(--line);border-radius:var(--r);padding:10px 12px;overflow-x:auto;font:12.5px/1.5 var(--f-mono)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.fig{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.fig img{display:block;width:100%;height:auto;aspect-ratio:4/3;background:var(--sunk)}
+.fig .cap{padding:8px 10px;font-size:13px;color:var(--ink-2);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.fig .cap b{color:var(--ink);font-family:var(--f-mono);font-weight:500}
+.imgfail{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;background:var(--sunk);color:var(--bad-ink);font-size:13px}
+.roll{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.roll .rh{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.roll .imgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.roll .imgs.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.roll .plots{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:12px}
+.roll .imgs img{width:100%;height:auto;display:block;border-radius:4px;aspect-ratio:4/3;background:var(--sunk)}
+.badge2{font:600 11.5px/1 var(--f-display);text-transform:uppercase;letter-spacing:.08em;padding:5px 8px;border-radius:999px;background:var(--sunk);border:1px solid var(--line);color:var(--ink-2)}
+.cause{border-left:4px solid var(--bad);background:var(--sunk);padding:10px 12px;border-radius:4px;font-size:14px}
+.keys{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--ink-2)}
+@media (max-width:860px){.roll .imgs,.roll .imgs.two,.roll .plots{grid-template-columns:minmax(0,1fr)}}
+.tip{position:fixed;pointer-events:none;z-index:20;background:var(--surface);border:1px solid var(--line-strong);border-radius:4px;padding:7px 9px;font:12px/1.45 var(--f-mono);color:var(--ink);box-shadow:0 4px 14px rgba(0,0,0,.12);max-width:280px}
+@media (max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+
+.ladder{width:100%}
+td.good{color:var(--good-ink);font-weight:600} td.badv{color:var(--bad-ink);font-weight:600}
+.lanesw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:0}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.cell{display:flex;flex-direction:column;gap:4px;min-width:0}
+.cell img{width:100%;height:auto;display:block;border-radius:4px;aspect-ratio:4/3;background:var(--sunk)}
+.cell .cap{font-size:12.5px;color:var(--ink-2)}
+.rowlab{font:600 13px/1.2 var(--f-display);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-top:6px}
+.vidgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.vcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:10px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.vcard video{width:100%;height:auto;display:block;border-radius:4px;background:#000;aspect-ratio:448/432}
+.vcard .vt{font:600 14px/1.25 var(--f-display)}
+.vcard .vs{font-size:12.5px;color:var(--ink-2)}
+.vcard .vok{color:var(--good-ink);font-weight:600}.vcard .vbad{color:var(--bad-ink);font-weight:600}
+.vidintro{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--r);padding:12px 16px;display:flex;flex-direction:column;gap:6px}
+.chartgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:860px){.grid4,.grid3,.chartgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<!--DATA:summary-->
+<!--DATA:render-->
+<!--DATA:meta-->
+<!--DATA:videos-->
+<div class="wrap">
+  <header class="top">
+    <div style="display:flex;flex-direction:column;gap:8px;min-width:0">
+      <span class="eyebrow">CS230 · synthetic fridge doors · V5 baseline · evaluation ladder</span>
+      <h1>Fridge Door Openness Eval</h1>
+      <p class="lede">Unchanged V5 β-VAE trained from scratch on synthetic scripted rollouts (14 doors, ep65 kitchen). Every case is executed
+        through WBIK and scored by how far the right door physically opens after a 40-step hold. All numbers are computed by the
+        pipeline (eval_summary.json) and embedded verbatim.</p>
+    </div>
+    <div class="meta" id="meta"></div>
+  </header>
+  <section class="claim"><span class="eyebrow">Experiment claim</span><p id="claim"></p></section>
+  <section class="cards" id="cards"></section>
+
+  <section style="display:flex;flex-direction:column;gap:12px">
+    <h2>Evaluation ladder</h2>
+    <p class="note">oracle = replay the scripted reference row · recon = decode(μ(reference)) · anchor = decode the same-door anchor with z0 unchanged
+      (no steering) · gen = the anchor with only z0 set to z0(o*). Target: oracle/recon are scored against the reference's achieved openness
+      (they reproduce one rollout); anchor/gen against the requested o*. "vs requested" scores every lane against o*. Success = |o − target| ≤ <span id="tol"></span> and handle held.
+      Contact loss = the gripper left the handle bar (&gt; 4 cm) after grasping.</p>
+    <div class="tablewrap"><table id="ladder"></table></div>
+  </section>
+
+  <section class="panel">
+    <div class="ph"><h3>Requested vs achieved</h3>
+      <span><label class="note">split <select id="scSplit"></select></label> <label class="note">lane <select id="scLane"></select></label></span></div>
+    <div class="legend"><span><span class="sw" style="background:var(--s1)"></span>handle held</span><span><span class="sw" style="border:2px solid var(--s2)"></span>handle not held</span>
+      <span><span class="sw" style="background:var(--accent)"></span>o* above the door's scripted ceiling</span><span class="note" id="scN"></span></div>
+    <svg id="scatter" viewBox="0 0 640 400"></svg>
+    <p class="reads"><b>this shows</b>every evaluated case of the chosen lane: x = the openness the lane should reach (reference achieved for oracle/recon, requested o* for anchor/gen), y = the openness the door physically reached. The diagonal is perfect scale; the band is the success tolerance.</p>
+  </section>
+
+  <section class="panel">
+    <div class="ph"><h3>Error by requested openness</h3><label class="note">split <select id="ptSplit"></select></label></div>
+    <div class="legend" id="ptLegend"></div>
+    <svg id="perTarget" viewBox="0 0 640 300"></svg>
+    <p class="reads"><b>this shows</b>mean |achieved − target| per requested-openness grid value for each lane. The gap between anchor and gen is what changing z0 buys; the gap between gen and oracle is what V5 still misses.</p>
+    <div class="tablewrap"><table id="ptTable"></table></div>
+  </section>
+
+  <section style="display:flex;flex-direction:column;gap:12px">
+    <h2>Per door</h2><div class="tablewrap"><table id="doorTable"></table></div>
+    <h2>Below vs above each door's scripted ceiling</h2>
+    <p class="note">Ceiling = the highest openness the scripted policy reached on that door while holding the handle (R068 0.904 housing contact, R077 0.899 arm reach, R061 0.932 arm reach; the others ≥ 0.99). "Above" = requested o* &gt; ceiling: unreachable even for the scripted oracle.</p>
+    <div class="tablewrap"><table id="ceilTable"></table></div>
+  </section>
+
+  <section class="panel">
+    <div class="ph"><h3>Training</h3><span class="note" id="trainNote"></span></div>
+    <div class="chartgrid"><svg id="lossTotal" viewBox="0 0 480 260"></svg><svg id="lossRecon" viewBox="0 0 480 260"></svg>
+      <svg id="lossKL" viewBox="0 0 480 260"></svg><svg id="gradN" viewBox="0 0 480 260"></svg></div>
+    <p class="reads"><b>this shows</b>train (dark) and val_seen (accent) losses on a log scale (the KL panel is the trainer's clamped, z0-excluded term: see Latent diagnostics for the raw values), the pre-clip gradient norm (mean and max per logged epoch; clipping at 1.0) and the best val_seen checkpoint (dashed line). val_seen = training doors, held-out seeds; R066 was not used for checkpoint selection.</p>
+  </section>
+
+  <section class="panel">
+    <div class="ph"><h3>Latent diagnostics: raw KL per dimension</h3><label class="note">split <select id="klSplit"></select></label></div>
+    <svg id="klBars" viewBox="0 0 640 280"></svg>
+    <p class="reads"><b>this shows</b>the unclamped KL(q(z_d | x) ‖ N(0,1)) of each latent dimension, averaged over rows (log scale). The dashed line is the free-bits floor (0.05 nats). The training curve's "KL" clamps every per-sample, per-dim value up to that floor and leaves z0 out entirely, so its constant 1.55 = 31 × 0.05 only means z1–z31 all sit at or below the floor; it says nothing about z0.</p>
+    <div class="tablewrap"><table id="klTable"></table></div>
+  </section>
+
+  <section class="panel">
+    <div class="ph"><h3>z0 vs achieved openness (encoder only)</h3><label class="note">split <select id="z0Split"></select></label></div>
+    <svg id="z0Scatter" viewBox="0 0 640 360"></svg>
+    <p class="reads"><b>this shows</b>the encoder mean z0 = μ₀(x, c) of every V5 row against the openness its scripted rollout actually achieved, with the pooled least-squares line. A tight monotone band means z0 encodes completion scale; this is evidence item 1 (does z0 order completion?), separate from whether editing z0 changes execution (the gen lane).</p>
+  </section>
+
+  <section style="display:flex;flex-direction:column;gap:12px">
+    <h2>Run accounting</h2>
+    <p class="note">Every replay is persisted to a hash-keyed cache as soon as it finishes (checkpoint, dataset/split-manifest and eval-config hashes); a restart reuses only matching entries. Peak memory is the whole evaluation process tree.</p>
+    <div class="tablewrap"><table id="runTable"></table></div>
+  </section>
+
+  <section style="display:flex;flex-direction:column;gap:12px">
+    <h2>Simulation videos</h2>
+    <div class="vidintro">
+      <p><b>How success is measured.</b> Success is measured after executing the generated trajectory through WBIK in RoboCasa/MuJoCo, settling the door, reading its simulated hinge angle, and confirming that the handle remained held.</p>
+      <p class="note" id="vidNote"></p>
+    </div>
+    <div class="vidgrid" id="videos"></div>
+    <p class="reads"><b>this shows</b>actual WBIK replays in MuJoCo (agent-view camera), recorded by re-running stored evaluated cases with the epoch-5600 checkpoint, not animations of saved coordinates. Overlay: door and split, lane, requested openness (orange tick on the bar, grey band = ±0.10), current openness (blue bar) and the final scored openness, handle-contact state, the scored result, and the control step / sim time. The last second holds the final settled state that was scored.</p>
+  </section>
+
+  <section style="display:flex;flex-direction:column;gap:12px">
+    <h2>Rendered replays</h2>
+    <p class="note" id="rendNote"></p>
+    <div id="renders" style="display:flex;flex-direction:column;gap:10px"></div>
+  </section>
+
+  <section class="limits"><h2>Limitations</h2><ul id="limits"></ul></section>
+  <section class="panel"><h3>Underlying files</h3><div class="files" id="files"></div></section>
+</div>
+<div class="tip" id="tip" hidden></div>
+<script>
+const J = id => JSON.parse(document.getElementById("d-" + id).textContent);
+const S = J("summary"), RD = J("render"), META = J("meta");
+const $ = id => document.getElementById(id), NS = "http://www.w3.org/2000/svg";
+const f = (v, d = 3) => v == null || Number.isNaN(v) ? "—" : Number(v).toFixed(d);
+const sg = (v, d = 3) => v == null ? "—" : (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(d);
+const pct = v => v == null ? "—" : Math.round(v * 100) + "%";
+const short = d => String(d).replace("Refrigerator", "R");
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+function el(t, a = {}, p) { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; }
+const tip = $("tip");
+function hov(n, h) { n.addEventListener("mousemove", e => { tip.innerHTML = h; tip.hidden = false; let x = e.clientX + 14, y = e.clientY + 14;
+  if (x + tip.offsetWidth > innerWidth - 8) x = e.clientX - tip.offsetWidth - 14; if (y + tip.offsetHeight > innerHeight - 8) y = e.clientY - tip.offsetHeight - 14;
+  tip.style.left = x + "px"; tip.style.top = y + "px"; }); n.addEventListener("mouseleave", () => tip.hidden = true); }
+const LANES = ["oracle", "recon", "anchor", "gen"];
+const LCOL = {oracle: "var(--ink-2)", recon: "var(--s3)", anchor: "var(--muted)", gen: "var(--s2)"};
+const SPL = Object.keys(S.splits);
+const TR = S.training;
+$("claim").textContent = S.claim; $("tol").textContent = "±" + S.success_tol;
+$("meta").innerHTML = [`run <b>${esc(S.run)}</b>`, `best val_seen epoch <b>${TR.best_val_seen_epoch}</b>`, `trained <b>${TR.last_epoch}</b> epochs`,
+  `dataset hash <b>${(TR.dataset_manifest_hash || "").slice(0, 10)}</b>`, S.freeze ? `freeze <b>${S.freeze.combined_sha256.slice(0, 10)}</b>` : ""].filter(Boolean).map(x => `<span>${x}</span>`).join("");
+const ts = S.splits.test_seen.lanes, uv = (S.splits.unseen_val || {}).lanes || {};
+$("cards").innerHTML = [
+  ...LANES.filter(l => ts[l]).map(l => [`test_seen · ${l}`, f(ts[l].all.mae), `MAE · bias ${sg(ts[l].all.bias)} · success ${pct(ts[l].all.success_rate)} · r ${f(ts[l].all.pearson)}`]),
+  ...(uv.gen ? [["R066 · gen (case study)", f(uv.gen.all.mae), `MAE · success ${pct(uv.gen.all.success_rate)} · r ${f(uv.gen.all.pearson)} · n=${uv.gen.all.n}`]] : []),
+  ["Best checkpoint", `epoch ${TR.best_val_seen_epoch}`, `val_seen total ${f(TR.best_val_seen_total_loss, 4)} · ${TR.status}`],
+].map(([k, v, s]) => `<div class="card"><span class="k">${esc(k)}</span><span class="v">${v}</span><span class="s">${esc(s)}</span></div>`).join("");
+
+/* ladder table */
+(function () {
+  const hdr = `<thead><tr><th>Split</th><th>Lane</th><th class="n">n</th><th class="n">MAE</th><th class="n">Bias</th><th class="n">Success</th><th class="n">Pearson</th>
+    <th class="n">Contact loss</th><th class="n">Not held</th><th class="n">MAE vs requested</th><th class="n">Success vs requested</th><th>Failures</th></tr></thead>`;
+  let b = "";
+  for (const s of SPL) for (const l of LANES) { const m = S.splits[s].lanes[l]; if (!m) continue; const x = m.all, q = m.vs_requested;
+    b += `<tr><td>${s === "unseen_val" ? "R066 (unseen_val)" : s}</td><td><span class="lanesw" style="background:${LCOL[l]}"></span>${l}</td><td class="n">${x.n}</td>
+      <td class="n">${f(x.mae)}</td><td class="n">${sg(x.bias)}</td><td class="n">${pct(x.success_rate)}</td><td class="n">${f(x.pearson)}</td>
+      <td class="n">${pct(x.contact_loss_rate)}</td><td class="n">${pct(x.not_held_rate)}</td><td class="n">${f(q.mae)}</td><td class="n">${pct(q.success_rate)}</td>
+      <td>${esc(Object.entries(x.failures).map(([k, n]) => `${k} ${n}`).join(", "))}</td></tr>`; }
+  $("ladder").innerHTML = hdr + "<tbody>" + b + "</tbody>";
+})();
+
+/* scatter */
+for (const id of ["scSplit", "ptSplit"]) { $(id).innerHTML = SPL.map(s => `<option value="${s}">${s}</option>`).join(""); }
+$("scLane").innerHTML = LANES.map(l => `<option value="${l}">${l}</option>`).join(""); $("scLane").value = "gen";
+function axes(g, X, Y, W, H, m, xl, yl, yt, xt) {
+  for (const t of xt) { el("line", {x1: X(t), x2: X(t), y1: m.t, y2: H - m.b, class: "gridl"}, g); el("text", {x: X(t), y: H - m.b + 16, "text-anchor": "middle"}, g).textContent = t; }
+  for (const t of yt) { el("line", {x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), class: "gridl"}, g); el("text", {x: m.l - 8, y: Y(t) + 3.5, "text-anchor": "end"}, g).textContent = t; }
+  el("line", {x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, class: "axis"}, g);
+  el("text", {x: (m.l + W - m.r) / 2, y: H - 4, "text-anchor": "middle"}, g).textContent = xl;
+  el("text", {x: 12, y: (m.t + H - m.b) / 2, "text-anchor": "middle", transform: `rotate(-90 12 ${(m.t + H - m.b) / 2})`}, g).textContent = yl;
+}
+function drawScatter() {
+  const s = $("scSplit").value, l = $("scLane").value, svg = $("scatter"); svg.innerHTML = "";
+  const rows = S.splits[s].rows.filter(r => r.lane === l && r.achieved != null);
+  const W = 640, H = 400, m = {l: 48, r: 14, t: 10, b: 40}, X = v => m.l + v * (W - m.l - m.r), Y = v => m.t + (1 - v) * (H - m.t - m.b), tol = S.success_tol;
+  const g = el("g", {}, svg);
+  el("polygon", {points: [[0, 0], [0, tol], [1 - tol, 1], [1, 1], [1, 1 - tol], [tol, 0]].map(([a, b]) => `${X(a)},${Y(b)}`).join(" "), fill: "var(--band)"}, g);
+  const tk = [0, 0.2, 0.4, 0.6, 0.8, 1];
+  axes(g, X, Y, W, H, m, l === "oracle" || l === "recon" ? "target = reference achieved openness" : "target = requested o*", "achieved openness (after hold)", tk, tk);
+  el("line", {x1: X(0), y1: Y(0), x2: X(1), y2: Y(1), stroke: "var(--ink-2)", "stroke-width": 1.2}, g);
+  const jit = i => ((i * 9301 + 49297) % 233280) / 233280 * 0.016 - 0.008;
+  rows.forEach((r, i) => { const c = el("circle", {cx: X(Math.min(1, r.target) + jit(i)), cy: Y(Math.min(1, Math.max(0, r.achieved))), r: r.handle_kept ? 3.4 : 4.6,
+      fill: r.handle_kept ? (r.above_ceiling ? "var(--accent)" : "var(--s1)") : "none", "fill-opacity": .6, stroke: r.handle_kept ? "none" : "var(--s2)", "stroke-width": 1.6}, svg);
+    hov(c, `${short(r.door)} · ${l}<br>requested ${f(r.requested, 2)} · target ${f(r.target)}<br>achieved ${f(r.achieved)}<br>${r.failure || "success"}${r.above_ceiling ? "<br>above door ceiling" : ""}`); });
+  $("scN").textContent = `${rows.length} cases`;
+}
+$("scSplit").onchange = drawScatter; $("scLane").onchange = drawScatter;
+
+/* per target */
+function drawPT() {
+  const s = $("ptSplit").value, svg = $("perTarget"); svg.innerHTML = "";
+  const L = S.splits[s].lanes, tg = Object.keys(L.gen.per_target).map(Number);
+  const W = 640, H = 300, m = {l: 48, r: 14, t: 10, b: 40};
+  const ymax = Math.max(0.05, ...LANES.filter(l => L[l]).flatMap(l => tg.map(t => (L[l].per_target[t.toFixed(1)] || {}).mae || 0))) * 1.1;
+  const X = v => m.l + v * (W - m.l - m.r), Y = v => m.t + (1 - v / ymax) * (H - m.t - m.b);
+  const g = el("g", {}, svg);
+  axes(g, X, Y, W, H, m, "requested o*", "MAE (vs target)", [0, +(ymax / 2).toFixed(2), +ymax.toFixed(2)], [0, 0.2, 0.4, 0.6, 0.8, 1]);
+  for (const l of LANES) { if (!L[l]) continue;
+    const pts = tg.map(t => [t, (L[l].per_target[t.toFixed(1)] || {}).mae]).filter(p => p[1] != null);
+    el("polyline", {points: pts.map(([t, v]) => `${X(t)},${Y(v)}`).join(" "), fill: "none", stroke: LCOL[l], "stroke-width": 2.2}, g);
+    pts.forEach(([t, v]) => { const c = el("circle", {cx: X(t), cy: Y(v), r: 3.5, fill: LCOL[l]}, g); hov(c, `${l} o*=${t.toFixed(1)}: MAE ${f(v)}`); }); }
+  $("ptLegend").innerHTML = LANES.filter(l => L[l]).map(l => `<span><span class="lanesw" style="background:${LCOL[l]}"></span>${l}</span>`).join("");
+  $("ptTable").innerHTML = `<thead><tr><th>o*</th>` + LANES.filter(l => L[l]).map(l => `<th class="n">${l} MAE / bias / succ</th>`).join("") + `</tr></thead><tbody>` +
+    tg.map(t => `<tr><td>${t.toFixed(1)}</td>` + LANES.filter(l => L[l]).map(l => { const x = L[l].per_target[t.toFixed(1)] || {};
+      return `<td class="n">${f(x.mae)} / ${sg(x.bias)} / ${pct(x.success_rate)}</td>`; }).join("") + `</tr>`).join("") + "</tbody>";
+}
+$("ptSplit").onchange = drawPT;
+
+/* per door + ceiling */
+(function () {
+  const rows = [];
+  for (const s of SPL) { const L = S.splits[s].lanes; for (const d of Object.keys(L.gen.per_door)) rows.push([s, d, L]); }
+  $("doorTable").innerHTML = `<thead><tr><th>Split</th><th>Door</th><th class="n">Ceiling</th>` + LANES.map(l => `<th class="n">${l}<br>MAE / succ / r</th>`).join("") + `</tr></thead><tbody>` +
+    rows.map(([s, d, L]) => `<tr><td>${s}</td><td class="mono">${short(d)}</td><td class="n">${f(S.ceilings[d])}</td>` + LANES.map(l => { const x = (L[l] || {}).per_door ? L[l].per_door[d] : null;
+      return `<td class="n">${x ? `${f(x.mae)} / ${pct(x.success_rate)} / ${f(x.pearson, 2)}` : "—"}</td>`; }).join("") + `</tr>`).join("") + "</tbody>";
+  let b = "";
+  for (const s of SPL) for (const l of LANES) { const m = S.splits[s].lanes[l]; if (!m) continue;
+    for (const [k, x] of [["below / at ceiling", m.below_ceiling], ["above ceiling", m.above_ceiling]]) {
+      b += `<tr><td>${s}</td><td>${l}</td><td>${k}</td>` + (x ? `<td class="n">${x.n}</td><td class="n">${f(x.mae)}</td><td class="n">${sg(x.bias)}</td><td class="n">${pct(x.success_rate)}</td><td class="n">${pct(x.contact_loss_rate)}</td>` : `<td class="n">0</td><td colspan="4" class="n">—</td>`) + `</tr>`; } }
+  $("ceilTable").innerHTML = `<thead><tr><th>Split</th><th>Lane</th><th>Cases</th><th class="n">n</th><th class="n">MAE</th><th class="n">Bias</th><th class="n">Success</th><th class="n">Contact loss</th></tr></thead><tbody>${b}</tbody>`;
+})();
+
+/* training curves */
+function curve(id, title, series, logy, best) {
+  const svg = $(id); svg.innerHTML = ""; const W = 480, H = 260, m = {l: 52, r: 12, t: 22, b: 34};
+  const all = series.flatMap(s => s.y.filter(v => v != null && (!logy || v > 0)));
+  let lo = Math.min(...all), hi = Math.max(...all); if (logy) { lo = Math.log10(lo); hi = Math.log10(hi); } if (hi === lo) hi = lo + 1;
+  const xmax = Math.max(...series.flatMap(s => s.x));
+  const X = v => m.l + v / xmax * (W - m.l - m.r), Y = v => m.t + (1 - ((logy ? Math.log10(v) : v) - lo) / (hi - lo)) * (H - m.t - m.b);
+  const g = el("g", {}, svg);
+  el("text", {x: m.l, y: 14, style: "fill:var(--ink)"}, g).textContent = title;
+  const tv = [0, 1, 2, 3, 4].map(i => { const v = lo + (hi - lo) * i / 4; return logy ? Math.pow(10, v) : v; });
+  let prec = 3; while (prec < 8 && new Set(tv.map(v => v.toPrecision(prec))).size < tv.length) prec++;
+  for (const yv of tv) { el("line", {x1: m.l, x2: W - m.r, y1: Y(yv), y2: Y(yv), class: "gridl"}, g);
+    el("text", {x: m.l - 6, y: Y(yv) + 3.5, "text-anchor": "end"}, g).textContent = yv < 0.01 || yv > 999 ? yv.toExponential(1) : yv.toPrecision(prec); }
+  for (let i = 0; i <= 4; i++) { const t = Math.round(xmax * i / 4); el("text", {x: X(t), y: H - 12, "text-anchor": "middle"}, g).textContent = t; }
+  el("text", {x: (m.l + W - m.r) / 2, y: H - 1, "text-anchor": "middle"}, g).textContent = "epoch";
+  if (best) el("line", {x1: X(best), x2: X(best), y1: m.t, y2: H - m.b, stroke: "var(--accent)", "stroke-dasharray": "5 4"}, g);
+  for (const s of series) { const pts = s.x.map((x, i) => [x, s.y[i]]).filter(p => p[1] != null && (!logy || p[1] > 0));
+    el("polyline", {points: pts.map(([x, y]) => `${X(x)},${Y(y)}`).join(" "), fill: "none", stroke: s.c, "stroke-width": 1.8}, g); }
+  let lx = m.l + 6; for (const s of series) { el("rect", {x: W - m.r - 150, y: 28 + series.indexOf(s) * 14 - 8, width: 10, height: 3, fill: s.c}, g);
+    el("text", {x: W - m.r - 136, y: 28 + series.indexOf(s) * 14 - 4}, g).textContent = s.n; }
+}
+const C_ = TR.curves;
+curve("lossTotal", "total loss", [{x: C_.epoch, y: C_.train_total, c: "var(--ink-2)", n: "train"}, {x: C_.val_epoch, y: C_.val_total, c: "var(--accent)", n: "val_seen"}], true, TR.best_val_seen_epoch);
+curve("lossRecon", "reconstruction loss", [{x: C_.epoch, y: C_.train_recon, c: "var(--ink-2)", n: "train"}, {x: C_.val_epoch, y: C_.val_recon, c: "var(--accent)", n: "val_seen"}], true, TR.best_val_seen_epoch);
+curve("lossKL", "KL (z1–z31, clamped at free bits)", [{x: C_.epoch, y: C_.train_kl, c: "var(--ink-2)", n: "train"}, {x: C_.val_epoch, y: C_.val_kl, c: "var(--accent)", n: "val_seen"}], false, TR.best_val_seen_epoch);
+curve("gradN", "pre-clip gradient norm", [{x: C_.epoch, y: C_.grad_mean, c: "var(--s1)", n: "mean"}, {x: C_.epoch, y: C_.grad_max, c: "var(--s2)", n: "max"}], true, TR.best_val_seen_epoch);
+$("trainNote").textContent = `status ${TR.status} · ${TR.last_epoch} epochs · ${(TR.duration_s / 60).toFixed(1)} min · lr ${C_.lr[0]} (constant) · best val_seen epoch ${TR.best_val_seen_epoch}`;
+
+/* videos */
+const VD = J("videos");
+const VTITLE = {"gen_0.2": "1 · z0-edited generation, target 0.2", "gen_0.5": "2 · z0-edited generation, target 0.5",
+  "gen_0.9": "3 · z0-edited generation, target 0.9", "anchor_0.9": "4 · anchor only (z0 unchanged), same door and target 0.9",
+  "r066": "5 · R066 unseen door (one-anchor case study)", "fail_087": "6 · R087 high-target failure (contact lost)",
+  "fail_061": "7 · R061 high-target failure (contact lost)"};
+if (VD.cases.length) {
+  const order = Object.keys(VTITLE);
+  const cs = [...VD.cases].sort((a, b) => order.indexOf(a.name) - order.indexOf(b.name));
+  $("vidNote").textContent = `${cs.length} videos (${(VD.embedded_bytes / 1e6).toFixed(2)} MB embedded; ${VD.encoding.codec}, ${VD.encoding.frame_size.join("×")}, ${VD.encoding.fps} fps, every ${VD.encoding.control_steps_per_frame}nd 20 Hz control step = 1.5× real time). ` +
+    `Each case was re-run from the exact stored job (job, checkpoint, dataset and split-manifest hashes match the scored result); the evaluator's own replay reproduced every stored field, and the recorded run's complete per-step openness, grip-site path and finger/handle contact series matched an unrendered replay bit for bit. Videos 3 and 4 are the same door, replica and target: z0 edited vs unchanged. Steps are counted from 1 (step 1 = after the first env.step).`;
+  for (const c of cs) {
+    const d = document.createElement("div"); d.className = "vcard";
+    const t = document.createElement("div"); t.className = "vt"; t.textContent = VTITLE[c.name] || c.name; d.appendChild(t);
+    const v = document.createElement("video"); v.controls = true; v.muted = true; v.loop = true; v.playsInline = true;
+    v.setAttribute("muted", ""); v.setAttribute("playsinline", ""); v.setAttribute("preload", "metadata"); v.poster = c.poster_src;
+    v.setAttribute("aria-label", `${short(c.door)} ${c.lane} replay, requested ${c.requested.toFixed(2)}`);
+    const src = document.createElement("source"); src.src = c.src; src.type = "video/mp4"; v.appendChild(src);
+    v.appendChild(document.createTextNode(`Your browser cannot play this embedded H.264 video. Final state: ${short(c.door)} ${c.lane}, requested ${c.requested.toFixed(2)}, achieved ${c.achieved.toFixed(3)}, ${c.failure || "success"}.`));
+    d.appendChild(v);
+    const s = document.createElement("div"); s.className = "vs";
+    const res = c.failure ? `<span class="vbad">failure: ${esc(c.failure)}</span>` : `<span class="vok">success</span>`;
+    s.innerHTML = `${short(c.door)} · ${c.split === "unseen_val" ? "unseen_val" : "test_seen"} · lane <b>${esc(c.lane)}</b> · requested ${c.requested.toFixed(2)} · achieved <b>${c.achieved.toFixed(3)}</b> · ${res}` +
+      (c.lost_step != null ? ` (contact lost at step ${c.lost_step + 1})` : "") +
+      `<br><span class="mono">${esc(c.scored_for_case || c.ref_id)}</span>${c.lane === "anchor" ? " · anchor replay scored for this case" : ` · anchor ${esc(c.anchor_id)}`}`;
+    d.appendChild(s);
+    $("videos").appendChild(d);
+  }
+} else { $("vidNote").textContent = "No videos recorded."; }
+
+/* renders */
+function imgEl(src, alt) { const im = document.createElement("img"); im.alt = alt; im.decoding = "sync"; im.src = src;
+  im.onerror = () => { const d = document.createElement("div"); d.className = "imgfail"; d.textContent = "Image failed to load: " + alt; im.replaceWith(d); }; return im; }
+$("rendNote").textContent = `${RD.cases.length} replays re-executed from the saved rows (${RD.embedded.images} embedded images, ${(RD.embedded.jpeg_bytes / 1e6).toFixed(2)} MB). Each re-run reproduced its scored openness (max |Δ| ${RD.max_rerun_abs_diff.toExponential(1)}). Final held state shown; green = executed grip-site path, orange = handle.`;
+for (const door of [...new Set(RD.cases.map(c => c.door))]) {
+  const cs = RD.cases.filter(c => c.door === door), lanes = LANES.filter(l => cs.some(c => c.lane === l));
+  const box = document.createElement("div"); box.className = "panel";
+  box.innerHTML = `<h3>${short(door)} ${door.endsWith("066") ? "· unseen_val one-anchor case study" : "· test_seen (training door, held-out seeds)"}</h3>`;
+  for (const t of [...new Set(cs.map(c => c.requested))].sort()) {
+    const lab = document.createElement("div"); lab.className = "rowlab"; lab.textContent = `requested o* = ${t.toFixed(2)}`; box.appendChild(lab);
+    const row = document.createElement("div"); row.className = lanes.length === 4 ? "grid4" : "grid3";
+    for (const l of lanes) { const c = cs.find(x => x.lane === l && x.requested === t); const cell = document.createElement("div"); cell.className = "cell";
+      if (c) { const p = c.panels.find(p => p.stage === "final_held") || c.panels[0]; cell.appendChild(imgEl(p.src, `${short(door)} ${l} o*=${t}`));
+        const cap = document.createElement("div"); cap.className = "cap"; cap.innerHTML = `<b>${l}</b> · achieved ${f(c.achieved)} · ${c.failure || "success"}`; cell.appendChild(cap); }
+      row.appendChild(cell); }
+    box.appendChild(row); }
+  $("renders").appendChild(box);
+}
+/* latent diagnostics */
+const LT = S.latent;
+if (LT) {
+  const KS = Object.keys(LT.splits);
+  for (const id of ["klSplit", "z0Split"]) $(id).innerHTML = KS.map(k => `<option value="${k}">${k === "unseen_val" ? "R066 (unseen_val)" : k}</option>`).join("");
+  $("z0Split").value = "test_seen";
+  function drawKL() {
+    const sp = LT.splits[$("klSplit").value], svg = $("klBars"); svg.innerHTML = "";
+    const v = sp.kl_raw_per_dim, W = 640, H = 280, m = {l: 52, r: 12, t: 12, b: 36}, D = v.length;
+    const lo = -3, hi = Math.log10(Math.max(...v)) + 0.2, bw = (W - m.l - m.r) / D;
+    const Y = x => m.t + (1 - (Math.log10(Math.max(x, 1e-3)) - lo) / (hi - lo)) * (H - m.t - m.b);
+    const g = el("g", {}, svg);
+    for (const t of [0.001, 0.01, 0.1, 1, 10]) { if (Math.log10(t) > hi) continue; el("line", {x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), class: "gridl"}, g);
+      el("text", {x: m.l - 6, y: Y(t) + 3.5, "text-anchor": "end"}, g).textContent = t; }
+    el("line", {x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, class: "axis"}, g);
+    v.forEach((x, d) => { const r = el("rect", {x: m.l + d * bw + 1, y: Y(x), width: bw - 2, height: Math.max(0, H - m.b - Y(x)), rx: 2,
+        fill: d === 0 ? "var(--accent)" : "var(--ink-2)"}, g);
+      hov(r, `z${d}: raw KL ${x.toFixed(4)} nats<br>rows above free bits ${pct(sp.frac_above_free_bits_per_dim[d])}<br>std of μ across rows ${sp.mu_std_per_dim[d].toFixed(3)}`);
+      if (d % 4 === 0) el("text", {x: m.l + (d + 0.5) * bw, y: H - m.b + 14, "text-anchor": "middle"}, g).textContent = "z" + d; });
+    el("line", {x1: m.l, x2: W - m.r, y1: Y(LT.free_bits), y2: Y(LT.free_bits), stroke: "var(--s2)", "stroke-dasharray": "5 4", "stroke-width": 1.4}, g);
+    el("text", {x: W - m.r, y: Y(LT.free_bits) - 5, "text-anchor": "end"}, g).textContent = `free bits ${LT.free_bits}`;
+    el("text", {x: (m.l + W - m.r) / 2, y: H - 4, "text-anchor": "middle"}, g).textContent = "latent dimension (z0 = ranked scale dim, accent)";
+    el("text", {x: 12, y: (m.t + H - m.b) / 2, "text-anchor": "middle", transform: `rotate(-90 12 ${(m.t + H - m.b) / 2})`}, g).textContent = "raw KL (nats, log)";
+  }
+  $("klSplit").onchange = drawKL; drawKL();
+  $("klTable").innerHTML = `<thead><tr><th>Split</th><th class="n">rows</th><th class="n">raw KL z0</th><th class="n">raw KL z1–z31 total</th><th class="n">max dim (z1–z31)</th>
+    <th class="n">trainer-style KL (eval mode, reproduced)</th><th class="n">z0 mean ± std</th><th class="n">z0 p05 / p50 / p95</th><th class="n">σ₀ mean</th>
+    <th class="n">Pearson z0~open</th><th class="n">Spearman</th><th class="n">within-door r (mean / min)</th></tr></thead><tbody>` +
+    KS.map(k => { const x = LT.splits[k], z = x.z0; return `<tr><td>${k === "unseen_val" ? "R066 (unseen_val)" : k}</td><td class="n">${x.n}</td>
+      <td class="n">${f(x.kl_raw_z0, 2)}</td><td class="n">${f(x.kl_raw_rest_total, 3)}</td><td class="n">${f(Math.max(...x.kl_raw_per_dim.slice(1)), 4)}</td>
+      <td class="n">${f(x.trainer_kl_masked_reproduced, 3)}</td><td class="n">${f(z.mean, 2)} ± ${f(z.std, 2)}</td><td class="n">${f(z.q.p05, 2)} / ${f(z.q.p50, 2)} / ${f(z.q.p95, 2)}</td>
+      <td class="n">${f(z.sigma0_mean, 3)}</td><td class="n">${f(z.pearson_vs_achieved, 4)}</td><td class="n">${f(z.spearman_vs_achieved, 4)}</td>
+      <td class="n">${f(z.within_door_pearson_mean, 4)} / ${f(z.within_door_pearson_min, 4)}</td></tr>`; }).join("") + "</tbody>";
+  function drawZ0() {
+    const sp = LT.splits[$("z0Split").value], sc = sp.z0.scatter, svg = $("z0Scatter"); svg.innerHTML = "";
+    const W = 640, H = 360, m = {l: 48, r: 14, t: 10, b: 40};
+    const zl = Math.min(...sc.z0), zh = Math.max(...sc.z0), pad = (zh - zl) * 0.05;
+    const X = v => m.l + (v - zl + pad) / (zh - zl + 2 * pad) * (W - m.l - m.r), Y = v => m.t + (1 - v) * (H - m.t - m.b);
+    const g = el("g", {}, svg); const xt = [0, 1, 2, 3, 4].map(i => +(zl + (zh - zl) * i / 4).toFixed(2));
+    axes(g, X, Y, W, H, m, "z0 = μ₀(x, c)", "achieved openness", [0, 0.2, 0.4, 0.6, 0.8, 1], xt);
+    const lf = sp.z0.linfit_openness_on_z0;
+    el("line", {x1: X(zl), y1: Y(lf.slope * zl + lf.intercept), x2: X(zh), y2: Y(lf.slope * zh + lf.intercept), stroke: "var(--ink-2)", "stroke-width": 1.2, "stroke-dasharray": "4 3"}, g);
+    sc.z0.forEach((z, i) => { const c = el("circle", {cx: X(z), cy: Y(sc.achieved[i]), r: 3, fill: "var(--s1)", "fill-opacity": .55}, svg);
+      hov(c, `${short(sc.door[i])}<br>z0 ${f(z)}<br>achieved ${f(sc.achieved[i])}`); });
+  }
+  $("z0Split").onchange = drawZ0; drawZ0();
+}
+/* run accounting */
+$("runTable").innerHTML = `<thead><tr><th>Split</th><th class="n">replays</th><th class="n">resumed from cache</th><th class="n">newly computed</th><th class="n">workers</th>
+  <th class="n">wall time</th><th class="n">peak process-tree RSS</th><th class="n">min MemAvailable</th><th>stop</th></tr></thead><tbody>` +
+  SPL.map(s => { const r = S.splits[s].run_info; return r ? `<tr><td>${s === "unseen_val" ? "R066 (unseen_val)" : s}</td><td class="n">${r.n_jobs}</td><td class="n">${r.n_reused}</td>
+    <td class="n">${r.n_new}</td><td class="n">${r.workers}</td><td class="n">${(r.wall_s / 60).toFixed(1)} min</td><td class="n">${f(r.max_tree_rss_gb, 1)} GB</td>
+    <td class="n">${f(r.min_mem_avail_gb, 1)} GB</td><td>${esc(r.stop_reason || "completed")}</td></tr>` : `<tr><td>${s}</td><td colspan="8">—</td></tr>`; }).join("") + "</tbody>";
+
+$("limits").innerHTML = [S.claim,
+  "R066 is one unseen door with one anchor per replica: a case study, not evidence of generalisation across doors. R039 (unseen test) has not been used.",
+  "The scripted controller (which produced every training trajectory and every reference) uses privileged hinge/handle geometry.",
+  "Three training doors cannot physically reach full opening in this kitchen (R068 housing contact ≈0.90, R077 / R061 arm reach ≈0.90 / 0.93); targets above a door's ceiling are reported separately.",
+  "Synthetic trajectories from one scripted strategy may not match human diversity; V5 is unchanged (no FiLM, no factorised latent).",
+  "z1–z31 are nearly collapsed (each below the 0.05-nat free-bits floor; see Latent diagnostics), so the same-door anchor probably contributes mainly its timing (native length), handle condition and base frame rather than latent content (inferred from the KL, not causally tested).",
+  "Pearson is an ordering diagnostic; MAE / success are the primary metrics."].map(x => `<li>${esc(x)}</li>`).join("");
+$("files").innerHTML = Object.entries(META.paths).map(([k, p]) => `<div><b>${k}</b>: ${esc(p)}</div>`).join("");
+drawScatter(); drawPT();
+</script>
+</body>
+</html>

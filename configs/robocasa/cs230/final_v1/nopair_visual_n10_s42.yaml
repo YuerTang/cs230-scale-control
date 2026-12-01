@@ -1,0 +1,38 @@
+# 2026-11-29 overnight: nopair_visual_n10_s42. Reduced-trajectory sweep: 10 rollouts per door (140 demonstrations), 110,000 steps. Base: nopair_visual_s42.yaml (edit loss OFF).
+# CS230 final comparison (2026-11-27): nopair_visual_n10_s42, seed 42. Follow-up: visual ranking labels with the cross-pair edit loss OFF (lambda_pair 0). Copy of label_study/label_study_visual.yaml with its own output directory (one run per directory).
+# CS230 label-precision study (2026-11-27): how accurate must ranking labels be? Variant: REAL visual labels (qwen3.8-max direct scoring + quantile mapping; scripts/robocasa/cs230/vlm_label_full.py). No simulator openness in training.
+# Identical to anchor_edit_T_v2.yaml except labels, 5,000 epochs (v2 best checkpoint was at epoch 800) and output paths.
+experiment_config: configs/robocasa/cs230/experiment_v1.yaml
+data:
+  train: data/cs230/cs230_v1/cs230_v1_train.npz
+  val: data/cs230/cs230_v1/cs230_v1_val_seen.npz
+  rollouts_per_door: 10   # nested preregistered subset (train_anchor_edit.subset_rollouts)
+  train_labels: data/cs230/cs230_v1/visual_labels/direct_quantile_qwen3.8-max_train.npz
+  val_labels: data/cs230/cs230_v1/visual_labels/direct_quantile_qwen3.8-max_val_seen.npz
+  label_source: "visual: qwen3.8-max direct score, quantile-mapped with the requested-openness prior"
+model:
+  arm: T
+  latent_dim: 32
+  vis_proj: 32
+  ctx_dim: 16
+  traj_ctx_dim: 16
+  pre_mask_rule: round   # rule these v2 runs were trained with (see train_anchor_edit.pre_pull_mask); new configs: strict
+train:
+  seed: 42
+  epochs: 36666
+  batch_size: 64
+  lr: 0.001
+  beta: 4.0
+  free_bits: 0.05
+  lambda_rank: 1.0
+  alpha: 1.0
+  min_gap: 0.0
+  lambda_pair: 0.0
+  p_pref_anchor: 0.5
+  grad_clip: 1.0
+  val_every: 1466
+  print_every: 7333
+save:
+  dir: models/cs230/final_v1/nopair_visual_n10_s42
+  name: nopair_visual_n10_s42
+log_dir: outputs/cs230/cs230_v1/final_v1

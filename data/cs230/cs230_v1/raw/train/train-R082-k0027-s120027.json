@@ -1,0 +1,162 @@
+{
+ "door": "Refrigerator082",
+ "requested_openness": 0.5174972358931677,
+ "seed": 120027,
+ "params": {
+  "target_openness": 0.5174972358931677,
+  "approach_pitch_deg": 30.0,
+  "grasp_offset_m": -0.007984894815227706,
+  "d_pre_m": 0.06178182434201079,
+  "lateral_wp_m": 0.021154898503440094,
+  "roll_deg": -4.4133917582678075,
+  "pull_steps": 89,
+  "profile": "ease_out",
+  "noise_sigma_m": 0.003,
+  "noise_seed": 346019391,
+  "phase_steps": {
+   "approach_wp": 50,
+   "pre_grasp": 20,
+   "approach": 25,
+   "grasp": 15
+  },
+  "settle_steps": 40
+ },
+ "requested_angle_rad": 0.8128827572674998,
+ "achieved_openness": 0.5146274739287353,
+ "final_angle_rad": 0.8083749457149939,
+ "scale_error": -0.002869761964432338,
+ "success": true,
+ "failure": null,
+ "reason": "achieved 0.515 vs requested 0.517",
+ "last_valid_phase": "hold",
+ "handle_kept": true,
+ "usable": true,
+ "grasp": {
+  "finger1_contact": true,
+  "finger2_contact": true,
+  "finger_width_m": 0.04094540253487024,
+  "site_to_bar_m": 0.0005061554514634171,
+  "by_contact": true,
+  "by_width": true
+ },
+ "first_grasp_step": 96,
+ "lost_step": null,
+ "n_steps": 239,
+ "row_end_step": 199,
+ "track_err_pull_cm": 1.3307463983482728,
+ "track_err_mean_cm": 1.1334994328225474,
+ "max_openness": 0.5146274739287353,
+ "arm_fridge_contact": false,
+ "init_state": {
+  "base_pos": [
+   3.8740381559634995,
+   -1.4190000034663726,
+   0.0
+  ],
+  "base_quat_xyzw": [
+   0.0,
+   0.0,
+   0.7070425393622788,
+   0.7071710171748702
+  ],
+  "arm_qpos": [
+   -0.01612974,
+   -1.03446714,
+   -0.02397936,
+   -2.27550888,
+   0.03932365,
+   1.51639493,
+   0.69615947
+  ],
+  "torso_qpos": [
+   0.0
+  ],
+  "finger_qpos": [
+   0.04,
+   -0.04
+  ],
+  "right_door_q": 0.0,
+  "left_door_q": 0.0,
+  "site_pos": [
+   3.87834320384992,
+   -1.1719049817172307,
+   1.296111182438469
+  ],
+  "site_quat_xyzw": [
+   -0.03261235465506248,
+   0.9895687747571534,
+   0.13868861800542776,
+   -0.021343420185693757
+  ]
+ },
+ "geometry": {
+  "hinge_origin": [
+   4.180617876762674,
+   -0.7925304734013813,
+   1.271316578222449
+  ],
+  "hinge_anchor": [
+   4.180617876762674,
+   -0.7925304734013813,
+   1.292773010213836
+  ],
+  "hinge_axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "hinge_range_rad": 1.5707963267948966,
+  "handle_pos": [
+   3.842766808151062,
+   -0.8666857758434392,
+   1.271316578222449
+  ],
+  "handle_z": 1.271316578222449,
+  "hinge_to_handle_m": 0.3458935579658589,
+  "R_hinge_to_world": [
+   [
+    -0.9767486581665649,
+    0.2143876367000086,
+    0.0
+   ],
+   [
+    -0.2143876367000086,
+    -0.9767486581665649,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "handle_bar_axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "handle_bar_half_len": 0.3706369591007169,
+  "door_width_m": 0.3852,
+  "door_height_m": 0.9642,
+  "handle_pos_base": [
+   0.552308536656581,
+   0.031371700065346564,
+   1.271316578222449
+  ]
+ },
+ "frames": {
+  "world": "MuJoCo world",
+  "base": "mobilebase0_base body frame (pinned)",
+  "hinge": "origin on hinge axis at closed-handle height; +x hinge->handle; +y opening direction; +z hinge axis (up)",
+  "site": "gripper0_right_grip_site"
+ },
+ "runtime_s": 11.26505708694458,
+ "k": 27,
+ "rollout_id": "train-R082-k0027-s120027",
+ "rollout_split": "train",
+ "door_split": "train",
+ "config_version": "cs230_v1",
+ "config_sha1": "afa62c7a8f16605acc88cdbd96caede3ff733d44",
+ "split_sha1": "dbabcd737087175229846f33213f5e8dcacdf9d7",
+ "has_series": true
+}

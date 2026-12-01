@@ -1,0 +1,110 @@
+# CS230 synthetic fridge-door dataset + V5 baseline: the ONE central experiment config.
+# Every cs230 script reads this file (flat YAML, yaml.safe_load, no OmegaConf/Hydra).
+#
+# Held constant: kitchen (ep65's: OpenFridge layout 26 / style 23), robot base pose, arm home
+# pose, door mechanism (right hinge of the French-door fridge), WBIK implementation.
+# Varied: fridge-door instance (robocasa fixture config_name), requested openness, and the
+# scripted policy's controlled variations (policy.* ranges below).
+#
+# Openness convention: 0.0 = closed, 1.0 = right hinge angle pi/2 (the joint's upper limit).
+# Achieved openness = hinge_angle / (pi/2), clipped to [0, 1], read after `settle_steps` of
+# holding the handle (gripper still closed; the hinge is sprung toward closed).
+#
+# Lineage: scripted opener prototyped in scratch/2026-11-09-cs230-scripted-policy (pre-split
+# feasibility on R084/R079/R086). Approach pitch 30 deg chosen there on those three TRAINING
+# doors only: pitch 0 drove wrist joint6 to its 3.75 rad limit (R086 grasp error 8.5 cm);
+# pitch 30 gave 0.7-0.8 cm on all three.
+version: cs230_v1
+
+kitchen:
+  task: OpenFridge
+  layout_id: 26
+  style_id: 23
+  source_episode: 65          # the human demo whose kitchen this is (not used as data)
+  env_seed: 0
+
+robot:
+  name: PandaOmron
+  base_body: mobilebase0_base
+  base_pos_world: [3.874, -1.419, 0.0]   # default spawn of the style-default fridge (R084)
+  base_yaw_rad: 1.5707963267948966
+  # robocasa Kitchen._setup_model PandaOmron init_qpos, applied explicitly after reset
+  arm_home_qpos: [-0.01612974, -1.03446714, -0.02397936, -2.27550888, 0.03932365, 1.51639493, 0.69615947]
+  torso_qpos: 0.0
+  gripper_home: open
+  initialization_noise: null
+
+controller:
+  name: WHOLE_BODY_IK
+  config_file: default_pandaomron_whole_body_ik.json   # robosuite controllers/config/robots/
+  ik_input_ref_frame: world
+  nullspace_gain: 0.0
+  control_freq: 20
+  grip_site: gripper0_right_grip_site
+
+openness:
+  closed: 0.0
+  open_angle_rad: 1.5707963267948966
+  clip: [0.0, 1.0]
+
+settle_steps: 40
+success_tol: 0.10           # |o - o*| <= tol AND handle held
+contact_lost_dist_m: 0.04   # grip site farther than this from the handle bar => contact lost
+pregrasp_tol_m: 0.03        # tracking error at end of pre-grasp/approach above this => unreachable
+reach_tol_m: 0.03           # tracking error at end of pull above this => reach limit
+timeout_s: 600
+
+split_manifest: configs/robocasa/cs230/door_split_v1.yaml
+
+# Disjoint seed ranges per rollout-level split ([lo, hi) ; seed = lo + door_slot*10000 + k; seed_for asserts
+# the seed stays inside its range, so a door whose slot does not fit fails loudly).
+seeds:
+  pilot:        [900000, 1100000]
+  train:        [0, 200000]
+  val_seen:     [200000, 400000]
+  test_seen:    [400000, 600000]
+  unseen_val:   [600000, 800000]
+  unseen_test:  [800000, 900000]
+
+pilot:
+  doors: [Refrigerator084, Refrigerator079, Refrigerator086]
+  targets: [0.0, 0.5, 1.0]
+  seeds_per_target: 3
+
+eval_grid: [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
+eval_seeds_per_target: 3
+
+generation:
+  train_rollouts_per_door: 100
+  val_seen_rollouts_per_door: 15
+  mixture:                    # target openness o* sampling for train / val_seen
+    uniform: 0.70             # U[0, 1]
+    low: 0.15                 # U[0, 0.1]
+    high: 0.15                # U[0.9, 1.0]
+  low_range: [0.0, 0.1]
+  high_range: [0.9, 1.0]
+  exact_endpoints_per_door: 2 # rollouts k=0,1 of each door use o*=0.0 and o*=1.0 exactly
+  workers: 28
+
+policy:
+  approach_pitch_deg: 30.0    # fixed (see lineage note)
+  phase_steps: {approach_wp: 50, pre_grasp: 20, approach: 25, grasp: 15}
+  grasp_offset_m: [-0.02, 0.02]   # along the handle bar
+  d_pre_m: [0.06, 0.12]
+  lateral_wp_m: [-0.03, 0.03]
+  roll_deg: [-5.0, 5.0]
+  pull_steps: [60, 150]
+  profiles: [min_jerk, linear, ease_in, ease_out]
+  target_noise_sigma_m: 0.003     # on commanded positions, every phase except the hold
+
+v5:
+  seq_len: 50
+  feature_layout: pos3_rotvec3_grip1   # base-frame grip-site position, rotvec rel. to t=0, gripper cmd
+  condition_keys: [right_handle_pos_base]
+  row_span: start_to_end_of_pull       # the 40-step hold is NOT in the row; replay adds it back
+  data_dir: data/cs230/cs230_v1
+  train_config: configs/robocasa/cs230/v5_synthetic_v1.yaml
+
+paths:
+  raw_dir: data/cs230/cs230_v1/raw
+  out_dir: outputs/cs230/cs230_v1

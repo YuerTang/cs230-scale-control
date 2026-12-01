@@ -1,0 +1,57 @@
+# CS230 baseline: the UNCHANGED V5 recipe (configs/robocasa/action_chunk/v5_encoder_holdout4.yaml)
+# trained FROM SCRATCH on synthetic scripted rollouts only. Identical model / loss / schedule;
+# only data paths, save dir and wandb names differ. No human demos, no human checkpoint
+# (scripts/train.py has no init-from-checkpoint path).
+# Data: scripts/robocasa/cs230/build_v5_dataset.py --splits train,val_seen,...  (1 row per usable rollout,
+# label = simulator-measured achieved openness after the 40-step hold).
+# val_path = seen-door validation rollouts (train doors, val_seen seeds): used for best-checkpoint selection.
+# test_path points at a file that does not exist on purpose, so train.py never evaluates a held-out split.
+seed: 42
+device: auto
+data:
+  path: data/cs230/cs230_v1/cs230_v1_train.npz
+  val_path: data/cs230/cs230_v1/cs230_v1_val_seen.npz
+  test_path: data/cs230/cs230_v1/__no_test_during_training__.npz
+  batch_size: 64
+  shuffle: true
+  num_workers: 0
+  traj_spec:
+    frame: base_rel
+  condition_keys:
+  - right_handle_pos_base
+  rank_label_separate: true
+model:
+  seq_len: auto
+  feature_dim: auto
+  latent_dim: 32
+  beta: 4.0
+  condition_dim: 3
+train:
+  epochs: 20000
+  lr: 0.001
+  val_every: 200
+  print_every: 1000
+  eval_plot_every: 999999
+  eval_video_every: 999999
+  rank_dim: 0
+  lambda_rank: 1.0
+  rank_loss_type: pairwise
+  alpha: 1.0
+  min_gap: 0.0
+  grad_clip: 1.0
+  kl_warmup_frac: 0.0
+  free_bits: 0.05
+  use_z: false
+  log_every: 200
+save:
+  dir: models/cs230/v5_synthetic_v1
+  name_template: v5_synthetic_v1
+  auto_increment: false
+  variant: cs230
+wandb:
+  entity: null
+  project: robocasa-quantification
+  name: cs230_v5_synthetic_v1
+  tags: [cs230, V5, synthetic, base_rel, handle_base, right]
+  group: cs230
+_why: CS230 baseline. Unchanged V5 on synthetic scripted fridge-door rollouts (14 train doors, ep65 kitchen).
