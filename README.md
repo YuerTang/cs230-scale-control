@@ -58,5 +58,5 @@ Vision-language labels are included as files (`data/cs230/cs230_v1/visual_labels
 
 ## Licenses and attribution
 
-Code in this repository: see `LICENSE` (to be added by the authors).
+Code in this repository: MIT License (see `LICENSE`).
 The dataset is derived from RoboCasa assets (CC BY 4.0, https://github.com/robocasa/robocasa). RoboCasa and robosuite code are MIT licensed; MuJoCo is Apache 2.0.
