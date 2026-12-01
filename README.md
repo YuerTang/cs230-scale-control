@@ -43,9 +43,14 @@ python analysis/aggregate_all.py > analysis/results_all.md
 python analysis/fig_main.py; python analysis/fig_sweep.py; python analysis/fig_dataset.py; python analysis/data_audit.py
 ```
 
-`analysis/fig_curves.py` needs the training logs written by step 3 (`outputs/`), which are not stored here. Model checkpoints are not stored either; step 3 recreates them.
+Stored so that nothing has to be retrained to check a number:
 
-The rendered camera frames (905 MB) are not stored. `python scripts/robocasa/cs230/render_anchor_frames.py --splits train,val_seen,unseen_val` re-executes the stored rollouts and regenerates them; they are needed only to relabel with the vision-language model or to redraw image figures.
+- `models/cs230/`: final-epoch checkpoint and provenance file of every trained model (the fixed evaluation protocol uses the final epoch).
+- `outputs/cs230/cs230_v1/final_v1/`: training curves of every run.
+- `outputs/cs230/cs230_v1/eval/`: per-run summaries of the physical evaluations. `python analysis/aggregate_all.py` rebuilds `analysis/results_all.{json,md}` from them.
+- `data/cs230/cs230_v1/frames/*_frames.npz`: the first and the last camera frame of every rollout (the last one is the image the vision-language model labelled). The full 51-frame files (905 MB) are not stored; `python scripts/robocasa/cs230/render_anchor_frames.py --splits train,val_seen,unseen_val` re-executes the stored rollouts and regenerates them.
+
+Not stored: per-case evaluation logs (about 1 GB) and best-validation checkpoints; steps 2 and 3 recreate them.
 
 Vision-language labels are included as files (`data/cs230/cs230_v1/visual_labels/`), so no API access is needed. To relabel, set `DASHSCOPE_API_KEY` in the environment and run `scripts/robocasa/cs230/vlm_label_full.py`.
 

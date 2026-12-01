@@ -1,0 +1,2884 @@
+{
+ "split": "val_seen",
+ "targets": [
+  0.0,
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6,
+  0.7,
+  0.8,
+  0.9,
+  1.0
+ ],
+ "success_tol": 0.1,
+ "anchors": {
+  "Refrigerator033": {
+   "row": 6,
+   "rollout_id": "val_seen-R033-k0006-s200006",
+   "seed": 200006,
+   "achieved": 0.5016500949859619,
+   "requested": 0.5052227973937988,
+   "native_len": 188
+  },
+  "Refrigerator035": {
+   "row": 27,
+   "rollout_id": "val_seen-R035-k0012-s210012",
+   "seed": 210012,
+   "achieved": 0.389344722032547,
+   "requested": 0.39134451746940613,
+   "native_len": 248
+  },
+  "Refrigerator046": {
+   "row": 36,
+   "rollout_id": "val_seen-R046-k0006-s230006",
+   "seed": 230006,
+   "achieved": 0.6245386004447937,
+   "requested": 0.634064793586731,
+   "native_len": 202
+  },
+  "Refrigerator061": {
+   "row": 54,
+   "rollout_id": "val_seen-R061-k0009-s240009",
+   "seed": 240009,
+   "achieved": 0.5734140276908875,
+   "requested": 0.586105465888977,
+   "native_len": 255
+  },
+  "Refrigerator065": {
+   "row": 62,
+   "rollout_id": "val_seen-R065-k0002-s260002",
+   "seed": 260002,
+   "achieved": 0.5588104724884033,
+   "requested": 0.5580946803092957,
+   "native_len": 193
+  },
+  "Refrigerator068": {
+   "row": 76,
+   "rollout_id": "val_seen-R068-k0002-s280002",
+   "seed": 280002,
+   "achieved": 0.4469040036201477,
+   "requested": 0.45484086871147156,
+   "native_len": 231
+  },
+  "Refrigerator077": {
+   "row": 101,
+   "rollout_id": "val_seen-R077-k0013-s290013",
+   "seed": 290013,
+   "achieved": 0.6856233477592468,
+   "requested": 0.686719536781311,
+   "native_len": 181
+  },
+  "Refrigerator078": {
+   "row": 110,
+   "rollout_id": "val_seen-R078-k0007-s300007",
+   "seed": 300007,
+   "achieved": 0.5193154215812683,
+   "requested": 0.5229898691177368,
+   "native_len": 242
+  },
+  "Refrigerator079": {
+   "row": 132,
+   "rollout_id": "val_seen-R079-k0014-s310014",
+   "seed": 310014,
+   "achieved": 0.5160439610481262,
+   "requested": 0.5201267004013062,
+   "native_len": 238
+  },
+  "Refrigerator082": {
+   "row": 139,
+   "rollout_id": "val_seen-R082-k0006-s320006",
+   "seed": 320006,
+   "achieved": 0.5066824555397034,
+   "requested": 0.5100260972976685,
+   "native_len": 209
+  },
+  "Refrigerator083": {
+   "row": 157,
+   "rollout_id": "val_seen-R083-k0009-s330009",
+   "seed": 330009,
+   "achieved": 0.5691944360733032,
+   "requested": 0.572920560836792,
+   "native_len": 220
+  },
+  "Refrigerator084": {
+   "row": 165,
+   "rollout_id": "val_seen-R084-k0002-s340002",
+   "seed": 340002,
+   "achieved": 0.5270058512687683,
+   "requested": 0.5368260145187378,
+   "native_len": 200
+  },
+  "Refrigerator086": {
+   "row": 182,
+   "rollout_id": "val_seen-R086-k0004-s350004",
+   "seed": 350004,
+   "achieved": 0.6520887017250061,
+   "requested": 0.6593592762947083,
+   "native_len": 245
+  },
+  "Refrigerator087": {
+   "row": 205,
+   "rollout_id": "val_seen-R087-k0012-s360012",
+   "seed": 360012,
+   "achieved": 0.5218055844306946,
+   "requested": 0.5226809978485107,
+   "native_len": 242
+  }
+ },
+ "provenance": {
+  "retrieval_exact": {
+   "method": "nearest-neighbour retrieval from the training library (no learning)",
+   "labels": "simulator openness",
+   "n_library": 42,
+   "rollouts_per_door": 3,
+   "subset_salt": "cs230-rollout-subset-v1",
+   "door_match": "closest mean grasp position (base frame)",
+   "matches": {
+    "Refrigerator033": "Refrigerator033",
+    "Refrigerator035": "Refrigerator035",
+    "Refrigerator046": "Refrigerator046",
+    "Refrigerator061": "Refrigerator061",
+    "Refrigerator065": "Refrigerator065",
+    "Refrigerator068": "Refrigerator068",
+    "Refrigerator077": "Refrigerator077",
+    "Refrigerator078": "Refrigerator078",
+    "Refrigerator079": "Refrigerator083",
+    "Refrigerator082": "Refrigerator082",
+    "Refrigerator083": "Refrigerator079",
+    "Refrigerator084": "Refrigerator084",
+    "Refrigerator086": "Refrigerator086",
+    "Refrigerator087": "Refrigerator087"
+   },
+   "n_doors_matched_to_themselves": 12
+  },
+  "retrieval_visual": {
+   "method": "nearest-neighbour retrieval from the training library (no learning)",
+   "labels": "data/cs230/cs230_v1/visual_labels/direct_quantile_qwen3.8-max_train.npz",
+   "n_library": 42,
+   "rollouts_per_door": 3,
+   "subset_salt": "cs230-rollout-subset-v1",
+   "door_match": "closest mean grasp position (base frame)",
+   "matches": {
+    "Refrigerator033": "Refrigerator033",
+    "Refrigerator035": "Refrigerator035",
+    "Refrigerator046": "Refrigerator046",
+    "Refrigerator061": "Refrigerator061",
+    "Refrigerator065": "Refrigerator065",
+    "Refrigerator068": "Refrigerator068",
+    "Refrigerator077": "Refrigerator077",
+    "Refrigerator078": "Refrigerator078",
+    "Refrigerator079": "Refrigerator083",
+    "Refrigerator082": "Refrigerator082",
+    "Refrigerator083": "Refrigerator079",
+    "Refrigerator084": "Refrigerator084",
+    "Refrigerator086": "Refrigerator086",
+    "Refrigerator087": "Refrigerator087"
+   },
+   "n_doors_matched_to_themselves": 12
+  }
+ },
+ "wall_s": 416.9685502052307,
+ "models": {
+  "retrieval_exact": {
+   "all": {
+    "n": 154,
+    "mae": 0.14006103660893934,
+    "bias": -0.013250365767843513,
+    "success_rate": 0.45454545454545453,
+    "n_success": 70,
+    "pearson": 0.8216187448363046,
+    "spearman": 0.8282118573323762,
+    "contact_loss_rate": 0.0,
+    "not_held_rate": 0.0,
+    "failures": {
+     "scale_error": 80,
+     "none": 70,
+     "reach_limit": 4
+    },
+    "n_decreasing_steps_in_target_order": 2
+   },
+   "per_target": {
+    "0.0": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.15381069441395334,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.3289537846213854,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.01313883727677298,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.08457277863951963,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.3288140829341949,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.2851766874222382,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.0912028397427587,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.0,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.2694815735703045,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.0575444782079239,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.04971083930603077,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.5318782662139454,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.26700503590555796,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.3390448396901456,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     }
+    ],
+    "0.1": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.15381069441395334,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.3289537846213854,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.01313883727677298,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.08457277863951963,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.3288140829341949,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.2851766874222382,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.0912028397427587,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.0,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.2694815735703045,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.0575444782079239,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.04971083930603077,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.5318782662139454,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.26700503590555796,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.3390448396901456,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     }
+    ],
+    "0.2": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.15381069441395334,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.3289537846213854,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.01313883727677298,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.08457277863951963,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.3288140829341949,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.2851766874222382,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.0912028397427587,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.1754651121544971,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.2694815735703045,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.0575444782079239,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.04971083930603077,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.5318782662139454,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.26700503590555796,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.3390448396901456,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     }
+    ],
+    "0.3": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.15381069441395334,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.3289537846213854,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.4963837229351461,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.08457277863951963,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.3288140829341949,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.2851766874222382,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.0912028397427587,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.1754651121544971,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.2694815735703045,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.0575444782079239,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.04971083930603077,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.5318782662139454,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.26700503590555796,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.3390448396901456,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     }
+    ],
+    "0.4": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.5692548431854623,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.3289537846213854,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.4963837229351461,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.5511058879856647,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.3288140829341949,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.38223127267256174,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.5724581400609674,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.1754651121544971,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.2694815735703045,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.6650685777439345,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.04971083930603077,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.5318782662139454,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.26700503590555796,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.3390448396901456,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     }
+    ],
+    "0.5": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.5692548431854623,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.44348908158955386,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.4963837229351461,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.5511058879856647,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.5823949741979536,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.38223127267256174,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.5724581400609674,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.1754651121544971,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.2694815735703045,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.6650685777439345,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.8858290412227904,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.5318782662139454,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.6163072070359197,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.5726375647129305,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     }
+    ],
+    "0.6": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.5613413049271263,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.44348908158955386,
+      "failure": "reach_limit",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.4963837229351461,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.5511058879856647,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.5823949741979536,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.38223127267256174,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.5724581400609674,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.8461748839969128,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.7719871472662353,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.6650685777439345,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.8858290412227904,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.5318782662139454,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.6163072070359197,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.5726375647129305,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     }
+    ],
+    "0.7": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.5613413049271263,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.44348908158955386,
+      "failure": "reach_limit",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.6940040825354906,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.5511058879856647,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.7913590827320992,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.38223127267256174,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.5724581400609674,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.8461748839969128,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.7719871472662353,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.6650685777439345,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.8858290412227904,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.5318782662139454,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.6163072070359197,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.5726375647129305,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     }
+    ],
+    "0.8": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.5613413049271263,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.8744113465009984,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.6940040825354906,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.8948805131439462,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.7913590827320992,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.38223127267256174,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.840853205091972,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.8461748839969128,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.7719871472662353,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.6650685777439345,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.8858290412227904,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.8465574734886773,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.6163072070359197,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.5726375647129305,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     }
+    ],
+    "0.9": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.5613413049271263,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.8744113465009984,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.6940040825354906,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.8948805131439462,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.7913590827320992,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.38223127267256174,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.840853205091972,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.8461748839969128,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.8273499748927766,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.8544990328453186,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.8858290412227904,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.8465574734886773,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.9819855688815172,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.897444812913411,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     }
+    ],
+    "1.0": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.5613413049271263,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.8744113465009984,
+      "failure": "reach_limit",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.6940040825354906,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.8948805131439462,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.7913590827320992,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.38223127267256174,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.840853205091972,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.8461748839969128,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.8273499748927766,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.8544990328453186,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.881583379747737,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.967246992687542,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.9819855688815172,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.897444812913411,
+      "failure": "reach_limit",
+      "handle_kept": true,
+      "success": false
+     }
+    ]
+   },
+   "per_door": {
+    "Refrigerator033": {
+     "n": 11,
+     "mae": 0.1665275601577539,
+     "bias": -0.08541281921251187,
+     "success_rate": 0.36363636363636365,
+     "n_success": 4,
+     "pearson": 0.8308027880217251,
+     "spearman": 0.5835858039503622,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "scale_error": 7,
+      "none": 4
+     },
+     "n_decreasing_steps_in_target_order": 1
+    },
+    "Refrigerator035": {
+     "n": 11,
+     "mae": 0.13472570569040876,
+     "bias": 0.00895183703441671,
+     "success_rate": 0.45454545454545453,
+     "n_success": 5,
+     "pearson": 0.8658252088675997,
+     "spearman": 0.9341987329938277,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "scale_error": 3,
+      "none": 5,
+      "reach_limit": 3
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator046": {
+     "n": 11,
+     "mae": 0.11916771205284225,
+     "bias": -0.06354838784428493,
+     "success_rate": 0.45454545454545453,
+     "n_success": 5,
+     "pearson": 0.9033931088331997,
+     "spearman": 0.943879807448539,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "none": 5,
+      "scale_error": 6
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator061": {
+     "n": 11,
+     "mae": 0.09417944814336493,
+     "bias": -0.024785799460674898,
+     "success_rate": 0.5454545454545454,
+     "n_success": 6,
+     "pearson": 0.942677237680868,
+     "spearman": 0.943879807448539,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "none": 6,
+      "scale_error": 5
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator065": {
+     "n": 11,
+     "mae": 0.11852037121258058,
+     "bias": 0.04311788127229805,
+     "success_rate": 0.5454545454545454,
+     "n_success": 6,
+     "pearson": 0.9268394740517838,
+     "spearman": 0.9268715709799872,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "scale_error": 5,
+      "none": 6
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator068": {
+     "n": 11,
+     "mae": 0.2540667696487768,
+     "bias": -0.15306130378210137,
+     "success_rate": 0.2727272727272727,
+     "n_success": 3,
+     "pearson": 0.8366600265340756,
+     "spearman": 0.8366600265340756,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "scale_error": 8,
+      "none": 3
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator077": {
+     "n": 11,
+     "mae": 0.09788555594750094,
+     "bias": -0.029345133228107226,
+     "success_rate": 0.5454545454545454,
+     "n_success": 6,
+     "pearson": 0.9362260807179502,
+     "spearman": 0.943879807448539,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "none": 6,
+      "scale_error": 5
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator078": {
+     "n": 11,
+     "mae": 0.13130131230717496,
+     "bias": -0.051569557399767985,
+     "success_rate": 0.45454545454545453,
+     "n_success": 5,
+     "pearson": 0.9088224856681355,
+     "spearman": 0.9268715709799872,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "none": 5,
+      "scale_error": 6
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator079": {
+     "n": 11,
+     "mae": 0.128844290680062,
+     "bias": 0.00795916663691692,
+     "success_rate": 0.45454545454545453,
+     "n_success": 5,
+     "pearson": 0.8821441833733759,
+     "spearman": 0.9045340337332909,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "scale_error": 6,
+      "none": 5
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator082": {
+     "n": 11,
+     "mae": 0.12190741414885906,
+     "bias": -0.021407375705272267,
+     "success_rate": 0.45454545454545453,
+     "n_success": 5,
+     "pearson": 0.9017017508796634,
+     "spearman": 0.9268715709799872,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "none": 5,
+      "scale_error": 6
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator083": {
+     "n": 11,
+     "mae": 0.1751610205456856,
+     "bias": 0.005389343853803882,
+     "success_rate": 0.36363636363636365,
+     "n_success": 4,
+     "pearson": 0.8652884477789907,
+     "spearman": 0.753778361444409,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "none": 4,
+      "scale_error": 7
+     },
+     "n_decreasing_steps_in_target_order": 1
+    },
+    "Refrigerator084": {
+     "n": 11,
+     "mae": 0.18729691565165807,
+     "bias": 0.12867164267058726,
+     "success_rate": 0.45454545454545453,
+     "n_success": 5,
+     "pearson": 0.782836898645975,
+     "spearman": 0.7833494518006403,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "scale_error": 6,
+      "none": 5
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator086": {
+     "n": 11,
+     "mae": 0.10609136690050529,
+     "bias": 0.024020467766773,
+     "success_rate": 0.5454545454545454,
+     "n_success": 6,
+     "pearson": 0.9187092140173219,
+     "spearman": 0.9268715709799872,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "scale_error": 5,
+      "none": 6
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator087": {
+     "n": 11,
+     "mae": 0.12517906943797763,
+     "bias": 0.02551491664811564,
+     "success_rate": 0.45454545454545453,
+     "n_success": 5,
+     "pearson": 0.9041206466888426,
+     "spearman": 0.9268715709799872,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "scale_error": 5,
+      "none": 5,
+      "reach_limit": 1
+     },
+     "n_decreasing_steps_in_target_order": 0
+    }
+   }
+  },
+  "retrieval_visual": {
+   "all": {
+    "n": 154,
+    "mae": 0.17540019144891789,
+    "bias": 0.014187732731883741,
+    "success_rate": 0.36363636363636365,
+    "n_success": 56,
+    "pearson": 0.7098926987886344,
+    "spearman": 0.7031693105149963,
+    "contact_loss_rate": 0.0,
+    "not_held_rate": 0.0,
+    "failures": {
+     "scale_error": 96,
+     "none": 56,
+     "reach_limit": 2
+    },
+    "n_decreasing_steps_in_target_order": 2
+   },
+   "per_target": {
+    "0.0": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.15381069441395334,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.3289537846213854,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.01313883727677298,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.08457277863951963,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.3288140829341949,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.38223127267256174,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.0912028397427587,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.1754651121544971,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.2694815735703045,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.0575444782079239,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.04971083930603077,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.8465574734886773,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.26700503590555796,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.5726375647129305,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     }
+    ],
+    "0.1": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.15381069441395334,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.3289537846213854,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.01313883727677298,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.08457277863951963,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.3288140829341949,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.38223127267256174,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.0912028397427587,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.1754651121544971,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.2694815735703045,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.0575444782079239,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.04971083930603077,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.8465574734886773,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.26700503590555796,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.5726375647129305,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     }
+    ],
+    "0.2": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.15381069441395334,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.3289537846213854,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.01313883727677298,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.08457277863951963,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.3288140829341949,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.38223127267256174,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.0912028397427587,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.1754651121544971,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.2694815735703045,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.0575444782079239,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.04971083930603077,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.8465574734886773,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.26700503590555796,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.5726375647129305,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     }
+    ],
+    "0.3": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.15381069441395334,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.3289537846213854,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.4963837229351461,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.5511058879856647,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.3288140829341949,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.38223127267256174,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.0912028397427587,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.1754651121544971,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.2694815735703045,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.6650685777439345,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.04971083930603077,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.8465574734886773,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.26700503590555796,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.5726375647129305,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     }
+    ],
+    "0.4": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.5692548431854623,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.3289537846213854,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.4963837229351461,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.5511058879856647,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.3288140829341949,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.38223127267256174,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.0912028397427587,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.1754651121544971,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.2694815735703045,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.6650685777439345,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.04971083930603077,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.8465574734886773,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.26700503590555796,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.5726375647129305,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     }
+    ],
+    "0.5": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.5692548431854623,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.3289537846213854,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.4963837229351461,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.5511058879856647,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.3288140829341949,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.38223127267256174,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.5724581400609674,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.8461748839969128,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.2694815735703045,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.6650685777439345,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.8858290412227904,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.8465574734886773,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.26700503590555796,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.5726375647129305,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     }
+    ],
+    "0.6": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.5692548431854623,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.3289537846213854,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.4963837229351461,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.5511058879856647,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.3288140829341949,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.38223127267256174,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.5724581400609674,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.8461748839969128,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.7719871472662353,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.6650685777439345,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.8858290412227904,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.8465574734886773,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.6163072070359197,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.5726375647129305,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     }
+    ],
+    "0.7": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.5692548431854623,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.8744113465009984,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.6940040825354906,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.5511058879856647,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.5823949741979536,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.38223127267256174,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.5724581400609674,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.8461748839969128,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.7719871472662353,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.6650685777439345,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.8858290412227904,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.8465574734886773,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.6163072070359197,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.5726375647129305,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     }
+    ],
+    "0.8": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.5613413049271263,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.8744113465009984,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.6940040825354906,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.8948805131439462,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.5823949741979536,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.38223127267256174,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.5724581400609674,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.8461748839969128,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.7719871472662353,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.6650685777439345,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.8858290412227904,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.967246992687542,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.6163072070359197,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.5726375647129305,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     }
+    ],
+    "0.9": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.5613413049271263,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.8744113465009984,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.6940040825354906,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.8948805131439462,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.7913590827320992,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.38223127267256174,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.840853205091972,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.8461748839969128,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.8273499748927766,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.6650685777439345,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.8858290412227904,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.967246992687542,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.9819855688815172,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.897444812913411,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     }
+    ],
+    "1.0": [
+     {
+      "door": "Refrigerator033",
+      "achieved": 0.5613413049271263,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator035",
+      "achieved": 0.8744113465009984,
+      "failure": "reach_limit",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator046",
+      "achieved": 0.6940040825354906,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator061",
+      "achieved": 0.8948805131439462,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator065",
+      "achieved": 0.7913590827320992,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator068",
+      "achieved": 0.38223127267256174,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator077",
+      "achieved": 0.840853205091972,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator078",
+      "achieved": 0.8461748839969128,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator079",
+      "achieved": 0.8273499748927766,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator082",
+      "achieved": 0.6650685777439345,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator083",
+      "achieved": 0.881583379747737,
+      "failure": "scale_error",
+      "handle_kept": true,
+      "success": false
+     },
+     {
+      "door": "Refrigerator084",
+      "achieved": 0.967246992687542,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator086",
+      "achieved": 0.9819855688815172,
+      "failure": null,
+      "handle_kept": true,
+      "success": true
+     },
+     {
+      "door": "Refrigerator087",
+      "achieved": 0.897444812913411,
+      "failure": "reach_limit",
+      "handle_kept": true,
+      "success": false
+     }
+    ]
+   },
+   "per_door": {
+    "Refrigerator033": {
+     "n": 11,
+     "mae": 0.16508873501987464,
+     "bias": -0.0839739940746326,
+     "success_rate": 0.36363636363636365,
+     "n_success": 4,
+     "pearson": 0.8296706189661774,
+     "spearman": 0.5393598899705937,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "scale_error": 7,
+      "none": 4
+     },
+     "n_decreasing_steps_in_target_order": 1
+    },
+    "Refrigerator035": {
+     "n": 11,
+     "mae": 0.14808670769285326,
+     "bias": 0.02730198894124468,
+     "success_rate": 0.36363636363636365,
+     "n_success": 4,
+     "pearson": 0.8366600265340755,
+     "spearman": 0.8366600265340756,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "scale_error": 6,
+      "none": 4,
+      "reach_limit": 1
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator046": {
+     "n": 11,
+     "mae": 0.11916771205284225,
+     "bias": -0.06354838784428493,
+     "success_rate": 0.45454545454545453,
+     "n_success": 5,
+     "pearson": 0.9033931088331997,
+     "spearman": 0.943879807448539,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "none": 5,
+      "scale_error": 6
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator061": {
+     "n": 11,
+     "mae": 0.09742296329110899,
+     "bias": 0.017626301388974655,
+     "success_rate": 0.5454545454545454,
+     "n_success": 6,
+     "pearson": 0.9293636071340623,
+     "spearman": 0.9341987329938277,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "none": 6,
+      "scale_error": 5
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator065": {
+     "n": 11,
+     "mae": 0.1710278153703718,
+     "bias": -0.04098120960004819,
+     "success_rate": 0.18181818181818182,
+     "n_success": 2,
+     "pearson": 0.8512512368236037,
+     "spearman": 0.858116330321033,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "scale_error": 9,
+      "none": 2
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator068": {
+     "n": 11,
+     "mae": 0.28666419836202867,
+     "bias": -0.11776872732743827,
+     "success_rate": 0.18181818181818182,
+     "n_success": 2,
+     "pearson": -3.1916667896151826e-17,
+     "spearman": NaN,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "scale_error": 9,
+      "none": 2
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator077": {
+     "n": 11,
+     "mae": 0.12725170822416773,
+     "bias": -0.0974951664416721,
+     "success_rate": 0.45454545454545453,
+     "n_success": 5,
+     "pearson": 0.9258621340606008,
+     "spearman": 0.9268715709799872,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "none": 5,
+      "scale_error": 6
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator078": {
+     "n": 11,
+     "mae": 0.1469895141672117,
+     "bias": 0.041306805886723814,
+     "success_rate": 0.36363636363636365,
+     "n_success": 4,
+     "pearson": 0.8660254037844383,
+     "spearman": 0.8660254037844386,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "scale_error": 7,
+      "none": 4
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator079": {
+     "n": 11,
+     "mae": 0.128844290680062,
+     "bias": 0.00795916663691692,
+     "success_rate": 0.45454545454545453,
+     "n_success": 5,
+     "pearson": 0.8821441833733759,
+     "spearman": 0.9045340337332909,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "scale_error": 6,
+      "none": 5
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator082": {
+     "n": 11,
+     "mae": 0.1674959565265524,
+     "bias": -0.0006198130386138741,
+     "success_rate": 0.36363636363636365,
+     "n_success": 4,
+     "pearson": 0.7745966692414831,
+     "spearman": 0.7745966692414835,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "none": 4,
+      "scale_error": 7
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator083": {
+     "n": 11,
+     "mae": 0.1751610205456856,
+     "bias": 0.005389343853803882,
+     "success_rate": 0.36363636363636365,
+     "n_success": 4,
+     "pearson": 0.8652884477789907,
+     "spearman": 0.753778361444409,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "none": 4,
+      "scale_error": 7
+     },
+     "n_decreasing_steps_in_target_order": 1
+    },
+    "Refrigerator084": {
+     "n": 11,
+     "mae": 0.3854278891451781,
+     "bias": 0.37947279690654945,
+     "success_rate": 0.18181818181818182,
+     "n_success": 2,
+     "pearson": 0.7745966692414832,
+     "spearman": 0.7745966692414835,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "scale_error": 9,
+      "none": 2
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator086": {
+     "n": 11,
+     "mae": 0.11669934481491641,
+     "bias": -0.007734275063259885,
+     "success_rate": 0.5454545454545454,
+     "n_success": 6,
+     "pearson": 0.8926413661200318,
+     "spearman": 0.9045340337332909,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "scale_error": 5,
+      "none": 6
+     },
+     "n_decreasing_steps_in_target_order": 0
+    },
+    "Refrigerator087": {
+     "n": 11,
+     "mae": 0.22027482439199722,
+     "bias": 0.13169342802210873,
+     "success_rate": 0.2727272727272727,
+     "n_success": 3,
+     "pearson": 0.6708203932499369,
+     "spearman": 0.6708203932499368,
+     "contact_loss_rate": 0.0,
+     "not_held_rate": 0.0,
+     "failures": {
+      "scale_error": 7,
+      "none": 3,
+      "reach_limit": 1
+     },
+     "n_decreasing_steps_in_target_order": 0
+    }
+   }
+  }
+ }
+}

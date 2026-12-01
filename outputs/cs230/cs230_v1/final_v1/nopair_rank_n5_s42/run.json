@@ -1,0 +1,10 @@
+{
+ "status": "completed",
+ "best_epoch": 6600,
+ "best_val_total": 6.272972583770752,
+ "last_epoch": 55000,
+ "wall_s": 13931.775930643082,
+ "checkpoint_best": "models/cs230/final_v1/nopair_rank_n5_s42/nopair_rank_n5_s42_best.pt",
+ "checkpoint_last": "models/cs230/final_v1/nopair_rank_n5_s42/nopair_rank_n5_s42_last.pt",
+ "finished": "2026-11-29 15:27:52"
+}

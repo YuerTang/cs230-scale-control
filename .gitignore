@@ -1,8 +1,6 @@
 .env
 __pycache__/
 *.pyc
-*.pt
-models/
-outputs/
 wandb/
 *.egg-info/
+models/**/smoke/
