@@ -103,7 +103,7 @@ The KL term leaves $z_0$ free, so $z_0$ is shaped only by reconstruction and ran
 \paragraph{Protocol.} Every number is a physical execution in RoboCasa/MuJoCo. A case succeeds if $|o_{\text{achieved}}-o^\ast|\le 0.10$ after a 2\,s hold with the handle still held; all failures count. Seen-door validation has 14 doors $\times$ 11 requests (154 cases; these doors, but not these rollouts, are in training), and the unseen validation door R066 has 11. Learned methods use seeds 42, 43, 44. The anchor for each door is a validation demonstration whose \emph{measured} openness is closest to 0.5; this choice is part of the evaluation protocol and is the only place a measurement touches the visual setting. With 154 cases one seed has a standard error of about 3.5 points. \textbf{Held-out test.} All design choices were made on validation data. We then froze the 15 checkpoints, code and protocol (recorded with file hashes) and ran the seen-door test split (154 cases, same construction) and the unseen test door R039 (11 cases) once, with no change afterwards. R039 had never been generated or evaluated before. The seen-door test split had been executed once, earlier, with a baseline model that does not appear in this report; none of the models here had touched it.
 
 \begin{table}[t]
-  \caption{Physical execution, mean success over three seeds. Val: 154 seen-door validation cases. Test: 154 held-out seen-door cases (range over seeds; MAE = mean absolute openness error). R066/R039: successes on the unseen validation/test door, pooled over seeds (retrieval and the unedited anchor have no seed). Bold marks the proposed method, not the best value.}
+  \caption{Physical execution, mean success over three seeds. Val: 154 seen-door validation cases. Test: 154 held-out seen-door cases (range over seeds; MAE = mean absolute openness error). R066/R039: successes on the unseen validation/test door, pooled over seeds (retrieval and the unedited anchor have no seed). $^\dagger$Image-input baseline: the same model with frozen ResNet-18 features of the final frame as an extra input; one seed, validation only (not part of the frozen test set of models). Bold marks the proposed method, not the best value.}
   \label{tab:main}
   \centering
   \small
@@ -118,6 +118,7 @@ The KL term leaves $z_0$ free, so $z_0$ is shaped only by reconstruction and ran
     Direct prediction, VLM labels & 67.7 & 73.8 (68.2--77.3) & 0.085 & 29/33 & 21/33 \\
     \textbf{Ranking + lookup, VLM labels (ours)} & \textbf{73.6} & \textbf{73.2} (67.5--77.9) & \textbf{0.078} & \textbf{30/33} & \textbf{24/33} \\
     No ranking loss + lookup, VLM labels & 77.9 & 80.3 (70.8--87.0) & 0.071 & 28/33 & 27/33 \\
+    Ours + ResNet-18 image input$^\dagger$ & 76.0 & -- & -- & 2/11 & -- \\
     \midrule
     \multicolumn{6}{l}{\emph{Measured outcome labels (privileged references)}}\\
     Retrieval & 98.7 & 98.7 & 0.026 & 11/11 & 6/11 \\
