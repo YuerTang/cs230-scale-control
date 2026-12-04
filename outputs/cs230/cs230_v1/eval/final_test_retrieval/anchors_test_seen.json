@@ -1,0 +1,119 @@
+{
+ "rule": "same rule as eval_anchor_edit.choose_anchors",
+ "split": "test_seen",
+ "anchors": {
+  "Refrigerator033": {
+   "row": 17,
+   "rollout_id": "test_seen-R033-k0052-s400052",
+   "seed": 400052,
+   "achieved": 0.4939935505390167,
+   "requested": 0.5,
+   "native_len": 218
+  },
+  "Refrigerator035": {
+   "row": 49,
+   "rollout_id": "test_seen-R035-k0051-s410051",
+   "seed": 410051,
+   "achieved": 0.49738043546676636,
+   "requested": 0.5,
+   "native_len": 181
+  },
+  "Refrigerator046": {
+   "row": 82,
+   "rollout_id": "test_seen-R046-k0051-s430051",
+   "seed": 430051,
+   "achieved": 0.4972366392612457,
+   "requested": 0.5,
+   "native_len": 195
+  },
+  "Refrigerator061": {
+   "row": 114,
+   "rollout_id": "test_seen-R061-k0050-s440050",
+   "seed": 440050,
+   "achieved": 0.4922497272491455,
+   "requested": 0.5,
+   "native_len": 172
+  },
+  "Refrigerator065": {
+   "row": 148,
+   "rollout_id": "test_seen-R065-k0051-s460051",
+   "seed": 460051,
+   "achieved": 0.4980413317680359,
+   "requested": 0.5,
+   "native_len": 210
+  },
+  "Refrigerator068": {
+   "row": 181,
+   "rollout_id": "test_seen-R068-k0051-s480051",
+   "seed": 480051,
+   "achieved": 0.496591717004776,
+   "requested": 0.5,
+   "native_len": 216
+  },
+  "Refrigerator077": {
+   "row": 211,
+   "rollout_id": "test_seen-R077-k0051-s490051",
+   "seed": 490051,
+   "achieved": 0.4995972812175751,
+   "requested": 0.5,
+   "native_len": 187
+  },
+  "Refrigerator078": {
+   "row": 245,
+   "rollout_id": "test_seen-R078-k0052-s500052",
+   "seed": 500052,
+   "achieved": 0.500106155872345,
+   "requested": 0.5,
+   "native_len": 176
+  },
+  "Refrigerator079": {
+   "row": 278,
+   "rollout_id": "test_seen-R079-k0052-s510052",
+   "seed": 510052,
+   "achieved": 0.49911412596702576,
+   "requested": 0.5,
+   "native_len": 225
+  },
+  "Refrigerator082": {
+   "row": 311,
+   "rollout_id": "test_seen-R082-k0052-s520052",
+   "seed": 520052,
+   "achieved": 0.49828988313674927,
+   "requested": 0.5,
+   "native_len": 253
+  },
+  "Refrigerator083": {
+   "row": 344,
+   "rollout_id": "test_seen-R083-k0052-s530052",
+   "seed": 530052,
+   "achieved": 0.49660244584083557,
+   "requested": 0.5,
+   "native_len": 182
+  },
+  "Refrigerator084": {
+   "row": 377,
+   "rollout_id": "test_seen-R084-k0052-s540052",
+   "seed": 540052,
+   "achieved": 0.49905040860176086,
+   "requested": 0.5,
+   "native_len": 243
+  },
+  "Refrigerator086": {
+   "row": 408,
+   "rollout_id": "test_seen-R086-k0050-s550050",
+   "seed": 550050,
+   "achieved": 0.4988905191421509,
+   "requested": 0.5,
+   "native_len": 221
+  },
+  "Refrigerator087": {
+   "row": 441,
+   "rollout_id": "test_seen-R087-k0050-s560050",
+   "seed": 560050,
+   "achieved": 0.5001338720321655,
+   "requested": 0.5,
+   "native_len": 224
+  }
+ },
+ "written": "2026-12-01 04:14:45"
+}

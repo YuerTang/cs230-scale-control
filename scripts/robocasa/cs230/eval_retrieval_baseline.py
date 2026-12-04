@@ -33,7 +33,9 @@ from quantification_mit.envs.robocasa.cs230 import config as C  # noqa: E402
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default=C.DEFAULT_CONFIG)
-    ap.add_argument("--split", required=True, choices=["unseen_val", "val_seen"])
+    ap.add_argument("--split", required=True, choices=["unseen_val", "val_seen", "test_seen", "unseen_test"])
+    ap.add_argument("--i-confirm-frozen", action="store_true",
+                    help="required for the held-out splits (test_seen, unseen_test), together with <out_dir>/FROZEN.json")
     ap.add_argument("--run", required=True)
     ap.add_argument("--lane", action="append", required=True, help="NAME or NAME=labels.npz (rollout_id, label)")
     ap.add_argument("--rollouts_per_door", type=int, default=None)
@@ -54,10 +56,11 @@ def main():
         sys.exit(f"REFUSING: {od} already holds results for {a.split}; use a separate --run")
     targets = [float(x) for x in a.targets.split(",")]
     assert len({f"{t:.1f}" for t in targets}) == len(targets), "targets must be distinct at 0.1 resolution"
+    C.require_frozen(cfg, a.split, a.i_confirm_frozen)
     z = np.load(os.path.join(vd, f"{cfg['version']}_{a.split}.npz"), allow_pickle=True)
     tr = np.load(os.path.join(vd, f"{cfg['version']}_train.npz"), allow_pickle=True)
     unseen = set(cfg["_split"]["unseen_val"]) | set(cfg["_split"]["unseen_test"])
-    assert not (set(map(str, z["meta_door"])) & set(cfg["_split"]["unseen_test"]))
+    C.check_split_doors(cfg, a.split, z["meta_door"])
     assert not (set(map(str, tr["meta_door"])) & unseen), "library must contain training doors only"
     anchors = choose_anchors(z, tol)
     ap_path = os.path.join(od, f"anchors_{a.split}.json")

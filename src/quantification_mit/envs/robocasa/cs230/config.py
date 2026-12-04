@@ -122,3 +122,26 @@ def dump_cfg_snapshot(cfg):
 
 def jsonable(x):
     return json.loads(json.dumps(x, default=lambda o: o.tolist() if hasattr(o, "tolist") else float(o)))
+
+
+HELD_OUT_SPLITS = ("test_seen", "unseen_test")
+
+
+def require_frozen(cfg, split, confirmed):
+    """Held-out splits may be evaluated only after the protocol freeze (<out_dir>/FROZEN.json) and with an explicit flag."""
+    if split in HELD_OUT_SPLITS:
+        p = os.path.join(cfg["paths"]["out_dir"], "FROZEN.json")
+        if not (confirmed and os.path.exists(p)):
+            raise SystemExit(f"refusing {split}: needs --i-confirm-frozen AND {p}")
+
+
+def check_split_doors(cfg, split, doors):
+    """The unseen-test door may appear only in the unseen_test split; every other split must not contain it."""
+    doors = set(map(str, doors))
+    test = set(cfg["_split"]["unseen_test"])
+    if split == "unseen_test":
+        assert doors == test, f"unseen_test must contain exactly {sorted(test)}, got {sorted(doors)}"
+    elif split == "test_seen":
+        assert doors == set(cfg["_split"]["train"]), "test_seen must contain exactly the training doors"
+    else:
+        assert not (doors & test), f"{split} contains the unseen-test door"

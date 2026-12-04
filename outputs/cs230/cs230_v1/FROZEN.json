@@ -1,0 +1,181 @@
+{
+ "frozen_at": "2026-12-01 03:46:06 EST",
+ "approved_by": "author approval in session, 2026-12-01",
+ "protocol": {
+  "methods": "unedited anchor; retrieval (visual / measured labels); direct conditional prediction (visual / measured); ranking + lookup (visual = proposed / measured); no ranking loss + visual lookup",
+  "model_settings": "no cross-reconstruction loss (lambda_pair 0); final-epoch checkpoint (<name>_last.pt); standard window-median lookup; visual methods use VLM labels for training and lookup",
+  "seeds": [
+   42,
+   43,
+   44
+  ],
+  "splits": {
+   "test_seen": "14 training doors x 11 requests (0.0..1.0), one anchor per door from the test_seen rollouts",
+   "unseen_test": "door R039, 33 scripted reference rollouts generated after this freeze, 11 requests, one anchor"
+  },
+  "success": "|achieved - requested| <= 0.10 after the hold AND handle held; every failure counts",
+  "anchor_rule": "eval_anchor_edit.choose_anchors: scripted success, measured openness closest to 0.5, lowest seed on ties",
+  "rule": "run once; report every number; no method, hyper-parameter, checkpoint or lookup change after these results"
+ },
+ "unseen_test_door": "Refrigerator039",
+ "checkpoints": {
+  "direct_visual_s42": {
+   "path": "models/cs230/final_v1/direct_visual_s42/direct_visual_s42_last.pt",
+   "sha256": "01db39efb8456d8defbf64a60c95655ab2f7d2b5d053843a7821984ae5e57dc5",
+   "epoch": 5000,
+   "seed": 42,
+   "lambda_rank": 0.0,
+   "train_labels": "data/cs230/cs230_v1/visual_labels/direct_quantile_qwen3.8-max_train.npz",
+   "config_sha256": "dafee71ab30df4164331671dbeedfdeb8fff674c45131b46c595e4342e40e589"
+  },
+  "direct_exact_s42": {
+   "path": "models/cs230/final_v1/direct_exact_s42/direct_exact_s42_last.pt",
+   "sha256": "fec9507600503ae7525b83238f521073f96b6eaf4b6ad43bcbf117557752ca5e",
+   "epoch": 5000,
+   "seed": 42,
+   "lambda_rank": 0.0,
+   "train_labels": "simulator",
+   "config_sha256": "a30fddf672fdf17f0a589ebfe167e29f8e14763c66f2dc4ab70c04983a672e1c"
+  },
+  "nopair_visual_s42": {
+   "path": "models/cs230/final_v1/nopair_visual_s42/nopair_visual_s42_last.pt",
+   "sha256": "1e68f4634a7c7a7a46d74e93c4628c89c5ef5268408529879459c61b5ecb9975",
+   "epoch": 5000,
+   "seed": 42,
+   "lambda_rank": 1.0,
+   "train_labels": "data/cs230/cs230_v1/visual_labels/direct_quantile_qwen3.8-max_train.npz",
+   "config_sha256": "e2175b97a4b9fa275f0a011fcc37c4aaa1469ac8657a29f37cad66a4e6b401b0"
+  },
+  "nopair_rank_s42": {
+   "path": "models/cs230/final_v1/nopair_rank_s42/nopair_rank_s42_last.pt",
+   "sha256": "340acbfdc86a944867946d07e916fbbf17fad04749617c4370d49f196ee6ee0e",
+   "epoch": 5000,
+   "seed": 42,
+   "lambda_rank": 1.0,
+   "train_labels": "simulator",
+   "config_sha256": "73cc70c7ee47ede830275072d4f161767da273ae44d22b9f45d1c9cfda005160"
+  },
+  "nopair_norank_s42": {
+   "path": "models/cs230/final_v1/nopair_norank_s42/nopair_norank_s42_last.pt",
+   "sha256": "10bce80907536d6ee5f8c216bd3a8ad4c5404c50468dc69c4477f845b4c93116",
+   "epoch": 5000,
+   "seed": 42,
+   "lambda_rank": 0.0,
+   "train_labels": "simulator",
+   "config_sha256": "c309f16e59ef5f3b519094ec7eff07ab323dad1de68f0b2a30c7a37d1510df9c"
+  },
+  "direct_visual_s43": {
+   "path": "models/cs230/final_v1/direct_visual_s43/direct_visual_s43_last.pt",
+   "sha256": "0e0b0cf7cc90f576ae53d04730b7f27d15626a76aab8e825ff9f7e9c37b883a9",
+   "epoch": 5000,
+   "seed": 43,
+   "lambda_rank": 0.0,
+   "train_labels": "data/cs230/cs230_v1/visual_labels/direct_quantile_qwen3.8-max_train.npz",
+   "config_sha256": "6cac30a65474266f1831adbd5eac5b8a02275925eead21229db28f9596abdf22"
+  },
+  "direct_exact_s43": {
+   "path": "models/cs230/final_v1/direct_exact_s43/direct_exact_s43_last.pt",
+   "sha256": "f4a4c3496f0d4875164d19216392352a74d7dcadc6dd4c4fa338de8b70899214",
+   "epoch": 5000,
+   "seed": 43,
+   "lambda_rank": 0.0,
+   "train_labels": "simulator",
+   "config_sha256": "a91d0c9b95dcd5f279a507a3fa91b9a1c44d9d94fe4c4d042deaa7ddcbac8482"
+  },
+  "nopair_visual_s43": {
+   "path": "models/cs230/final_v1/nopair_visual_s43/nopair_visual_s43_last.pt",
+   "sha256": "206c16541e219c6af03693524331594818950e6a08852a2253bc356bd2fbfc68",
+   "epoch": 5000,
+   "seed": 43,
+   "lambda_rank": 1.0,
+   "train_labels": "data/cs230/cs230_v1/visual_labels/direct_quantile_qwen3.8-max_train.npz",
+   "config_sha256": "62282253e87f5566e9ff87252cc29fc7d2de598e30a152c18809b800547adbe8"
+  },
+  "nopair_rank_s43": {
+   "path": "models/cs230/final_v1/nopair_rank_s43/nopair_rank_s43_last.pt",
+   "sha256": "efe89c0deedd8e5dd85960aad9340ff6982cbb2f71c88a2fb22869d1e28c7ec3",
+   "epoch": 5000,
+   "seed": 43,
+   "lambda_rank": 1.0,
+   "train_labels": "simulator",
+   "config_sha256": "324b67a486b04a14c626281b4b9d54d594f54fdb20c237f21007130f2a31109f"
+  },
+  "nopair_norank_s43": {
+   "path": "models/cs230/final_v1/nopair_norank_s43/nopair_norank_s43_last.pt",
+   "sha256": "d25202eaa2b49cc5d6257e72ae7300e37e8351a000db54a2361783e3a7f5b751",
+   "epoch": 5000,
+   "seed": 43,
+   "lambda_rank": 0.0,
+   "train_labels": "simulator",
+   "config_sha256": "e1cc2e6ed014ea04704388870612705b68ee95d27a343597e3f2e3332543b09f"
+  },
+  "direct_visual_s44": {
+   "path": "models/cs230/final_v1/direct_visual_s44/direct_visual_s44_last.pt",
+   "sha256": "a35b23e1233b7d5bbd9f29a6160fa4d374db80d29991491df6ccfac7b9f79614",
+   "epoch": 5000,
+   "seed": 44,
+   "lambda_rank": 0.0,
+   "train_labels": "data/cs230/cs230_v1/visual_labels/direct_quantile_qwen3.8-max_train.npz",
+   "config_sha256": "270cd0bda0b90c68eefc0b518e07e2cfb8c88c45cf551ab9bde002274ac95591"
+  },
+  "direct_exact_s44": {
+   "path": "models/cs230/final_v1/direct_exact_s44/direct_exact_s44_last.pt",
+   "sha256": "850b8ca662e906af94843cc4724d875d95feb703d387a45fdc9f724018e6d713",
+   "epoch": 5000,
+   "seed": 44,
+   "lambda_rank": 0.0,
+   "train_labels": "simulator",
+   "config_sha256": "fa6269bb3af840dd5150559bc984d0b7abe308a752d1c3558a6cd2e3066d67e1"
+  },
+  "nopair_visual_s44": {
+   "path": "models/cs230/final_v1/nopair_visual_s44/nopair_visual_s44_last.pt",
+   "sha256": "2f2f73d445c995d1ad4642d8fa4e65e8f6bef34e2a6d5fcff1dbf6e3502388c6",
+   "epoch": 5000,
+   "seed": 44,
+   "lambda_rank": 1.0,
+   "train_labels": "data/cs230/cs230_v1/visual_labels/direct_quantile_qwen3.8-max_train.npz",
+   "config_sha256": "f9ff11f8eaae6dd7bb5c535d722fcbb7ff18efcca0507929b2d2bd4e1fa4c06e"
+  },
+  "nopair_rank_s44": {
+   "path": "models/cs230/final_v1/nopair_rank_s44/nopair_rank_s44_last.pt",
+   "sha256": "1472ef0fb1ea10060cdd3932494318646538d681704c1a2cf0b55d974a9c41bd",
+   "epoch": 5000,
+   "seed": 44,
+   "lambda_rank": 1.0,
+   "train_labels": "simulator",
+   "config_sha256": "08710fb64491d52618466e3d61a903f36c417868154833e2b88047fd330552b5"
+  },
+  "nopair_norank_s44": {
+   "path": "models/cs230/final_v1/nopair_norank_s44/nopair_norank_s44_last.pt",
+   "sha256": "7d6cc553ad0d2c0bf646de41865c9df5dfc1fd48ced934b0ea9ae8be935edb47",
+   "epoch": 5000,
+   "seed": 44,
+   "lambda_rank": 0.0,
+   "train_labels": "simulator",
+   "config_sha256": "0a200187705e60d55c119aa0dd14f093c33c4ad49154b19717b1e1849b8f950d"
+  }
+ },
+ "files": {
+  "scripts/robocasa/cs230/eval_anchor_edit.py": "d6aaf6d9128a2bf16c1fc170c952de4f4fdc04b946f8065eec4673c625a9a806",
+  "scripts/robocasa/cs230/eval_retrieval_baseline.py": "4076e2a75dd40fa9e119bf50737c93b65c2c711f57f2474c6a15f5da0fd3acd7",
+  "scripts/launchers/cs230_final_test.sh": "07371041f9edcb8f534a7552d114e67f99fbfc005b04fbdf25c01c4eadd27f07",
+  "src/quantification_mit/envs/robocasa/cs230/config.py": "25089a8acb1f05427ad51f16ca8e8625a5139fda02eea15655230263a0b48c38",
+  "src/quantification_mit/envs/robocasa/cs230/opener.py": "5f31d5317328d366c1f48a36ccbe3a51274c182033dfee7633ebb24aaf2b72ee",
+  "src/quantification_mit/model_anchor.py": "1e9a420ac04b018be142565a026f88355efcde7a434bd9646eee77b9fb7872ba",
+  "scripts/robocasa/cs230/eval_ladder.py": "d59d4cff7db7cf509eda65cdae7ce2818071b40ad6c7fc6459cc6ae278364d48",
+  "scripts/robocasa/cs230/train_anchor_edit.py": "cd6ea8a7ec857c8d84dcfe2f971a8ef11e8690c2bb2124d1e95a33408dddd913",
+  "scripts/robocasa/cs230/run_rollouts.py": "f271e93d997b90e8ce923ac87f40ad7d936eb61594c841c4c8eab224a1edbf94",
+  "scripts/robocasa/cs230/build_v5_dataset.py": "08beeba6e0bdf7fd9b598ccdd44df18738f27a5f65c115d1c5b46bdb6d40c955",
+  "src/quantification_mit/envs/robocasa/cs230/v5_adapter.py": "63bb0d10eec55a895f411336c21cd125343dfccbebe959b44008859f71beccf9",
+  "src/quantification_mit/envs/robocasa/cs230/records.py": "a371e01ba665c4de265c2eccf0e6fff093137f2b46062cf4c2d4f57445d90872",
+  "src/quantification_mit/envs/robocasa/whole_body_ik.py": "7a060aeeeadc7ef6c2224bd89f4732f799456d0e629c2620d1ccdeaf13e97f49",
+  "src/quantification_mit/trainer_anchor.py": "e0961a68d33ed30ad9d6ce1967621da494a78bbbfd77613b11358cf31adc3fd5",
+  "/home/yuertang/Quantification-MIT/configs/robocasa/cs230/experiment_v1.yaml": "ff823d94df2b9fd3111cd6a95ea2e9e7ef601133f17cd9fa4d866be11525e08e",
+  "configs/robocasa/cs230/door_split_v1.yaml": "80283b94456191d5f8992b07711d3b0e53ec482788272c3587bb1f187f096467",
+  "data/cs230/cs230_v1/cs230_v1_train.npz": "213ed85849b6f8dcc26c959e97ddb8e7813bd574184261600b621a847418310d",
+  "data/cs230/cs230_v1/cs230_v1_test_seen.npz": "a849ea4c91c04a68c33916bbff72b354efc4ec41c2185ce1f0d180cfcd89473b",
+  "data/cs230/cs230_v1/visual_labels/direct_quantile_qwen3.8-max_train.npz": "c6ea3d386c82b3bbe8f22368915850de0ff8f3a2af5fc204674a37cc1e89d364"
+ },
+ "git_commit": "85b0515620858912e495c0b25ce46d675502360e",
+ "note": "working tree has uncommitted CS230 files; the sha256 values above identify the exact contents"
+}

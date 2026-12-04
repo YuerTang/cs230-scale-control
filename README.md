@@ -65,3 +65,15 @@ Vision-language labels are included as files (`data/cs230/cs230_v1/visual_labels
 
 Code in this repository: MIT License (see `LICENSE`).
 The dataset is derived from RoboCasa assets (CC BY 4.0, https://github.com/robocasa/robocasa). RoboCasa and robosuite code are MIT licensed; MuJoCo is Apache 2.0.
+
+## Final report and held-out evaluation (added 2026-12-04)
+
+- `report/` — LaTeX source of the final report (`main.tex`, NeurIPS style file, figures).
+- Held-out test, run once after freezing (`outputs/cs230/cs230_v1/FROZEN.json` records the protocol and file hashes):
+  `scripts/launchers/cs230_final_test.sh`; results in `outputs/cs230/cs230_v1/eval/final_test*/` and `outputs/cs230/cs230_v1/final_test_eval.log`.
+- Subset-only label calibration (validation only, after the test): `scripts/robocasa/cs230/make_subset_labels.py`,
+  `scripts/launchers/cs230_sublab.sh`; results in `outputs/cs230/cs230_v1/eval/sublab_v1/` and `outputs/cs230/cs230_v1/sublab_v1.log`.
+- Latent intervention study: `analysis/intervene.py`, `analysis/latent_intervention.md`.
+- Figures: `analysis/dataset_pipeline.py`, `analysis/architecture.py`, `analysis/failure_frames.md`.
+
+Per-case evaluation records (`*.jsonl`) are not included because of their size.

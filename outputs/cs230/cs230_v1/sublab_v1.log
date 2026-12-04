@@ -1,0 +1,21 @@
+2026-12-03 08:00:39 start sublab_visual_n10_s42 (gpu 0)
+2026-12-03 08:00:39 start sublab_visual_n30_s42 (gpu 0)
+2026-12-03 08:00:39 start sublab_visual_n50_s42 (gpu 0)
+2026-12-03 08:23:20 end sublab_visual_n50_s42 (exit 0)
+2026-12-03 08:23:22 end sublab_visual_n30_s42 (exit 0)
+2026-12-03 08:23:31 end sublab_visual_n10_s42 (exit 0)
+val_seen finished
+val_seen   sublab_visual_n10_s42 n=154 MAE 0.115 bias -0.058 success 90/154 r 0.861 rho 0.855 contact-loss 0.15 decreasing steps 11
+val_seen   nopair_norank_n10_s42_sublab n=154 MAE 0.114 bias -0.065 success 103/154 r 0.828 rho 0.8 contact-loss 0.10 decreasing steps 12
+val_seen   sublab_visual_n30_s42 n=154 MAE 0.076 bias -0.023 success 118/154 r 0.943 rho 0.941 contact-loss 0.03 decreasing steps 6
+val_seen   nopair_norank_n30_s42_sublab n=154 MAE 0.074 bias -0.054 success 120/154 r 0.954 rho 0.951 contact-loss 0.01 decreasing steps 7
+val_seen   sublab_visual_n50_s42 n=154 MAE 0.090 bias -0.065 success 100/154 r 0.966 rho 0.969 contact-loss 0.00 decreasing steps 4
+val_seen   nopair_norank_n50_s42_sublab n=154 MAE 0.076 bias -0.057 success 107/154 r 0.977 rho 0.975 contact-loss 0.00 decreasing steps 2
+unseen_val finished
+unseen_val sublab_visual_n10_s42 n= 11 MAE 0.047 bias -0.009 success 9/11 r 0.982 rho 0.995 contact-loss 0.00 decreasing steps 0
+unseen_val nopair_norank_n10_s42_sublab n= 11 MAE 0.067 bias -0.033 success 9/11 r 0.977 rho 0.995 contact-loss 0.00 decreasing steps 0
+unseen_val sublab_visual_n30_s42 n= 11 MAE 0.052 bias -0.020 success 10/11 r 0.986 rho 0.995 contact-loss 0.00 decreasing steps 0
+unseen_val nopair_norank_n30_s42_sublab n= 11 MAE 0.076 bias -0.051 success 7/11 r 0.981 rho 0.995 contact-loss 0.00 decreasing steps 0
+unseen_val sublab_visual_n50_s42 n= 11 MAE 0.070 bias -0.046 success 9/11 r 0.98 rho 0.986 contact-loss 0.00 decreasing steps 1
+unseen_val nopair_norank_n50_s42_sublab n= 11 MAE 0.084 bias -0.073 success 7/11 r 0.983 rho 0.995 contact-loss 0.00 decreasing steps 0
+CHAIN DONE

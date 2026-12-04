@@ -1,0 +1,15 @@
+{
+ "rule": "same rule as eval_anchor_edit.choose_anchors",
+ "split": "unseen_test",
+ "anchors": {
+  "Refrigerator039": {
+   "row": 16,
+   "rollout_id": "unseen_test-R039-k0051-s820051",
+   "seed": 820051,
+   "achieved": 0.49588242173194885,
+   "requested": 0.5,
+   "native_len": 209
+  }
+ },
+ "written": "2026-12-01 04:20:38"
+}

@@ -154,7 +154,9 @@ def metrics(rows, tol):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default=C.DEFAULT_CONFIG)
-    ap.add_argument("--split", required=True, choices=["unseen_val", "val_seen"])
+    ap.add_argument("--split", required=True, choices=["unseen_val", "val_seen", "test_seen", "unseen_test"])
+    ap.add_argument("--i-confirm-frozen", action="store_true",
+                    help="required for the held-out splits (test_seen, unseen_test), together with <out_dir>/FROZEN.json")
     ap.add_argument("--run", required=True)
     ap.add_argument("--model", action="append", required=True, help="NAME=ckpt (NAME V5ref uses the V5 loader)")
     ap.add_argument("--targets", default=",".join(f"{x / 10:.1f}" for x in range(11)))
@@ -192,8 +194,9 @@ def main():
     targets = [float(x) for x in a.targets.split(",")]
     assert len({f"{t:.2f}" for t in targets}) == len(targets) and len({f"{t:.1f}" for t in targets}) == len(targets), \
         "targets must be distinct at 0.1 resolution (keys use 1 and 2 decimals)"
+    C.require_frozen(cfg, a.split, a.i_confirm_frozen)
     z = np.load(os.path.join(vd, f"{cfg['version']}_{a.split}.npz"), allow_pickle=True)
-    assert not (set(map(str, z["meta_door"])) & set(cfg["_split"]["unseen_test"]))
+    C.check_split_doors(cfg, a.split, z["meta_door"])
     anchors = choose_anchors(z, tol)
     ap_path = os.path.join(od, f"anchors_{a.split}.json")
     if os.path.exists(ap_path):

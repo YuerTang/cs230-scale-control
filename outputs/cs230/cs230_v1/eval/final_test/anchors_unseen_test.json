@@ -1,0 +1,15 @@
+{
+ "rule": "scripted success (|achieved-requested|<=success_tol, handle held), achieved closest to 0.5, lowest seed on ties; one anchor per door, used for every target",
+ "split": "unseen_test",
+ "anchors": {
+  "Refrigerator039": {
+   "row": 16,
+   "rollout_id": "unseen_test-R039-k0051-s820051",
+   "seed": 820051,
+   "achieved": 0.49588242173194885,
+   "requested": 0.5,
+   "native_len": 209
+  }
+ },
+ "written": "2026-12-01 04:18:22"
+}
