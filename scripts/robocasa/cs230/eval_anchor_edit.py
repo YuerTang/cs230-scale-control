@@ -68,6 +68,13 @@ def z0_quantile(mu0_tr, y_tr, t, prior_q):
     return float(np.quantile(mu0_tr, q if sign > 0 else 1 - q)), "quantile", sign
 
 
+def z0_linear(mu0_tr, y_tr, t):
+    """Global linear calibration (--calib_linear): one least-squares line z0 = a * label + b over all calibration rows
+    (all doors), evaluated at the target. No search of training rows at request time. Uses only the calibration labels."""
+    a, b = np.polyfit(y_tr, mu0_tr, 1)
+    return float(a * t + b), "linear", int(len(y_tr))
+
+
 def z0_interp(mu0_tr, y_tr, t, min_n=10):
     """Level-interpolated lookup for labels with few distinct values (--calib_interp): the median z0 of every
     label level with >= min_n training rows, linearly interpolated in the label; targets outside the levels take
@@ -170,7 +177,11 @@ def main():
                     help="NAME: use the level-interpolated lookup (z0_interp) for model NAME instead of the window median")
     ap.add_argument("--calib_quantile", action="append", default=[],
                     help="NAME: use the quantile-matched lookup (z0_quantile, needs the requested-openness prior file)")
+    ap.add_argument("--calib_linear", action="append", default=[],
+                    help="NAME: use one global least-squares line z0 = a*label + b (z0_linear) instead of the window median")
     a = ap.parse_args()
+    calib_linear = set(a.calib_linear)
+    assert calib_linear <= {m.split("=", 1)[0] for m in a.model} and not (calib_linear & (set(a.calib_interp) | set(a.calib_quantile)))
     calib_quantile = set(a.calib_quantile)
     assert calib_quantile <= {m.split("=", 1)[0] for m in a.model} and not (calib_quantile & set(a.calib_interp))
     prior_q = None
@@ -288,6 +299,12 @@ def main():
         if name in calib_quantile:
             prov[name]["calibration_rule"] = ("quantile matching: target quantile in the requested-openness prior -> "
                                               "same quantile of training z0; labels give the direction only")
+        if name in calib_linear:
+            assert not direct, f"{name}: a direct-condition model has no lookup to calibrate"
+            lookup = z0_linear
+            a_, b_ = np.polyfit(y_tr, mu_tr[:, 0], 1)
+            prov[name].update(calibration_rule="one global line z0 = a*label + b fitted on the calibration rows",
+                              calibration_line=dict(slope=float(a_), intercept=float(b_)))
         if direct:                                   # baseline: the requested openness IS the decoder's scale input
             lookup = lambda m, y, t: (float(t), "direct", 0)   # noqa: E731
             prov[name].update(calibration_rule="none: requested openness is written into the decoder's scale slot",

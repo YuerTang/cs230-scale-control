@@ -1,0 +1,21 @@
+val_seen finished
+val_seen   nopair_visual_s42_lin n=154 MAE 0.088 bias -0.066 success 100/154 r 0.962 rho 0.975 contact-loss 0.00 decreasing steps 1
+val_seen   nopair_rank_s42_lin n=154 MAE 0.043 bias -0.039 success 152/154 r 0.996 rho 0.996 contact-loss 0.01 decreasing steps 1
+val_seen   nopair_norank_s42_vislin n=154 MAE 0.059 bias -0.016 success 133/154 r 0.974 rho 0.974 contact-loss 0.00 decreasing steps 14
+val_seen   nopair_visual_s43_lin n=154 MAE 0.089 bias -0.066 success 100/154 r 0.96 rho 0.973 contact-loss 0.00 decreasing steps 1
+val_seen   nopair_rank_s43_lin n=154 MAE 0.039 bias -0.034 success 153/154 r 0.996 rho 0.996 contact-loss 0.01 decreasing steps 1
+val_seen   nopair_norank_s43_vislin n=154 MAE 0.063 bias -0.021 success 126/154 r 0.966 rho 0.96 contact-loss 0.00 decreasing steps 25
+val_seen   nopair_visual_s44_lin n=154 MAE 0.087 bias -0.065 success 96/154 r 0.958 rho 0.972 contact-loss 0.01 decreasing steps 2
+val_seen   nopair_rank_s44_lin n=154 MAE 0.041 bias -0.035 success 152/154 r 0.983 rho 0.984 contact-loss 0.01 decreasing steps 2
+val_seen   nopair_norank_s44_vislin n=154 MAE 0.080 bias -0.030 success 107/154 r 0.947 rho 0.946 contact-loss 0.00 decreasing steps 13
+unseen_val finished
+unseen_val nopair_visual_s42_lin n= 11 MAE 0.057 bias -0.034 success 9/11 r 0.984 rho 1.0 contact-loss 0.00 decreasing steps 0
+unseen_val nopair_rank_s42_lin n= 11 MAE 0.034 bias -0.030 success 11/11 r 0.998 rho 1.0 contact-loss 0.00 decreasing steps 0
+unseen_val nopair_norank_s42_vislin n= 11 MAE 0.063 bias +0.028 success 9/11 r 0.968 rho 0.982 contact-loss 0.00 decreasing steps 2
+unseen_val nopair_visual_s43_lin n= 11 MAE 0.061 bias -0.036 success 9/11 r 0.985 rho 1.0 contact-loss 0.00 decreasing steps 0
+unseen_val nopair_rank_s43_lin n= 11 MAE 0.033 bias -0.028 success 11/11 r 0.998 rho 1.0 contact-loss 0.00 decreasing steps 0
+unseen_val nopair_norank_s43_vislin n= 11 MAE 0.057 bias +0.001 success 9/11 r 0.974 rho 0.982 contact-loss 0.00 decreasing steps 2
+unseen_val nopair_visual_s44_lin n= 11 MAE 0.064 bias -0.022 success 10/11 r 0.978 rho 0.982 contact-loss 0.00 decreasing steps 2
+unseen_val nopair_rank_s44_lin n= 11 MAE 0.032 bias -0.022 success 11/11 r 0.996 rho 1.0 contact-loss 0.00 decreasing steps 0
+unseen_val nopair_norank_s44_vislin n= 11 MAE 0.073 bias -0.031 success 8/11 r 0.969 rho 0.973 contact-loss 0.00 decreasing steps 1
+CHAIN DONE
